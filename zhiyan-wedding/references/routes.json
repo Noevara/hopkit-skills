@@ -1,0 +1,9 @@
+[
+{"stage": "请柬", "need": "做婚礼请柬、电子请柬，每位宾客写好名字", "say": ["请柬", "电子请柬", "邀请函"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "写稿", "need": "新郎致辞、家长致辞、证婚词", "say": ["新郎致辞", "家长致辞", "证婚词", "答谢词"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "写稿", "need": "婚礼主持词、串词", "say": ["主持词", "婚礼主持词", "串词"], "skill": "hopkit-host-script", "key": "none"},
+{"stage": "做图", "need": "领证照换红底、2 寸照", "say": ["领证照", "红底照片", "2寸照"], "skill": "hopkit-portrait-photo", "key": "none"},
+{"stage": "做图", "need": "婚纱照修图、换背景、消除路人", "say": ["修图", "换背景", "消除路人"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、加字", "paid": "AI 改图"},
+{"stage": "礼物", "need": "伴手礼、回礼、给伴郎伴娘的礼物", "say": ["伴手礼", "回礼", "送什么礼物"], "skill": "hopkit-gift", "key": "none"},
+{"stage": "祝福", "need": "给新人的祝福语、婚礼贺卡", "say": ["新婚祝福", "祝福语", "贺卡"], "skill": "hopkit-greetings", "key": "none"}
+]

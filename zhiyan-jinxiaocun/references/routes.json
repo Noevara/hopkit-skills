@@ -1,0 +1,5 @@
+[
+{"stage": "认表", "need": "把进货单、库存截图、手写盘点表认成能算的 Excel", "say": ["进货单", "库存截图", "盘点表", "拍照", "截图", "识别", "OCR", "扫描件", "图片转表格"], "skill": "hopkit-table-scan", "key": "all", "paid": "图片、PDF、截图认成表格"},
+{"stage": "做汇报", "need": "把库存报告做成月度库存会、季度盘点复盘的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "库存会", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "库存分析表里加公式、做透视、多仓多表合并", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格清洗", "库存分析表"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机整理表格、写公式"}
+]

@@ -1,0 +1,8 @@
+[
+{"stage": "评语", "need": "期末评语、操行评语", "say": ["评语", "期末评语"], "skill": "hopkit-teacher-comment", "key": "none"},
+{"stage": "教案", "need": "教案、说课稿", "say": ["教案", "说课稿"], "skill": "hopkit-lesson-plan", "key": "none"},
+{"stage": "出题", "need": "试卷、练习题", "say": ["出题", "试卷"], "skill": "hopkit-quiz-maker", "key": "none"},
+{"stage": "育儿", "need": "家长问的育儿问题", "say": ["育儿", "孩子睡眠"], "skill": "hopkit-parenting-coach", "key": "none"},
+{"stage": "演讲稿", "need": "演讲稿、竞聘发言", "say": ["演讲稿", "竞聘"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "祝福语", "need": "节日祝福语", "say": ["祝福语", "节日祝福"], "skill": "hopkit-greetings", "key": "none"}
+]

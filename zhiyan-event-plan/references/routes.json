@@ -1,0 +1,8 @@
+[
+{"stage": "宣传", "need": "活动海报、邀请函图片、朋友圈宣传图", "say": ["海报", "邀请函", "宣传图"], "skill": "hopkit-social-poster", "key": "some"},
+{"stage": "请示报批", "need": "活动请示、通知按公文格式排版", "say": ["请示", "通知", "公文"], "skill": "hopkit-official-doc", "key": "none"},
+{"stage": "筹备会", "need": "筹备会录音整理成纪要和待办", "say": ["会议纪要", "录音整理"], "skill": "hopkit-meeting-minutes", "key": "some"},
+{"stage": "出行", "need": "团建、外出的行程和路线", "say": ["行程", "路线", "攻略"], "skill": "hopkit-travel-plan", "key": "none"},
+{"stage": "复盘", "need": "活动结束写总结、复盘", "say": ["活动总结", "复盘", "工作总结"], "skill": "hopkit-work-summary", "key": "none"},
+{"stage": "主持词", "need": "主持词、致辞稿、串词", "say": ["主持词", "致辞", "串词", "发言稿"], "skill": "hopkit-writing-assistant", "key": "none"}
+]

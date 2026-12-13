@@ -1,0 +1,5 @@
+[
+{"stage": "整理", "need": "下载、桌面乱了要分类归档、批量改名，照片按日期整理（只移动不删，能撤销）", "say": ["整理文件", "整理下载"], "skill": "hopkit-file-butler", "key": "none"},
+{"stage": "PDF", "need": "PDF 太大要压缩", "say": ["PDF压缩"], "skill": "hopkit-pdf-tools", "key": "none"},
+{"stage": "图片", "need": "照片太大要压缩、改尺寸", "say": ["图片压缩"], "skill": "hopkit-image-edit", "key": "none"}
+]

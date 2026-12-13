@@ -1,0 +1,8 @@
+[
+{"stage": "调研", "need": "做市场调研问卷、出调研报告", "say": ["调研报告", "问卷", "市场调研"], "skill": "hopkit-research-report", "key": "none"},
+{"stage": "路演", "need": "路演、答辩 PPT", "say": ["PPT", "路演", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none"},
+{"stage": "表格", "need": "Excel 公式怎么写、公式报错", "say": ["公式", "函数", "VLOOKUP"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "写稿", "need": "改稿、润色、压字数", "say": ["润色", "改稿", "精简"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "写稿", "need": "发言稿、路演讲稿", "say": ["发言稿", "讲稿", "演讲"], "skill": "hopkit-writing-assistant", "key": "none"},
+{"stage": "活动", "need": "发布会、推广活动方案", "say": ["活动方案", "策划", "发布会"], "skill": "hopkit-event-plan", "key": "none"}
+]

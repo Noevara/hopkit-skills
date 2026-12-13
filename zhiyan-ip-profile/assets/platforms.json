@@ -1,0 +1,57 @@
+{
+  "_说明": "各平台名字、简介的上限和头像、背景图要求，decor 生成账号装修.md、check 核对字数时用。来源和核对日期见 references/platforms.md。name_cjk2 为 true 表示名字按「汉字算 2 个字符」数；null 表示没核实到怎么算，按汉字算 1 个（宽松）。verified 为 false 的上限没有官方出处，超了照样报，但提示以 App 里的提示为准。",
+  "checked": "2026-10-29",
+  "platforms": {
+    "小红书": {
+      "aliases": ["xhs", "红书"],
+      "name_max": 24, "name_cjk2": true, "name_change": "30 天内可改 4 次",
+      "bio_max": 100, "bio_change": "7 天内可改 3 次",
+      "avatar": "正方形，400×400 以上，手机上看是小圆圈：脸或主体要大、背景干净",
+      "background": "主页背景图，常见做法 1000×800（5:4）；左边是头像和名字、下半部分盖着简介，字放右上；上传后会变暗、边缘虚化。用 zhiyan-cover-card 的 profile-bg 出图",
+      "verified": false
+    },
+    "视频号": {
+      "aliases": ["微信视频号"],
+      "name_max": 20, "name_cjk2": true, "name_change": "一年 5 次，每年 1 月 1 日恢复",
+      "bio_max": 400, "bio_change": "",
+      "avatar": "正方形，500×500 以上；和微信头像、公众号头像尽量一致，读者在聊天转发里认得出",
+      "background": "主页背景图常见做法 1080×1080，下半部分盖着头像和简介；有的版本没有入口，没有就不用管。用 zhiyan-cover-card 的 profile-bg 出图",
+      "verified": false
+    },
+    "抖音": {
+      "aliases": ["douyin", "tiktok国内版"],
+      "name_max": 20, "name_cjk2": null, "name_change": "30 天内可改 4 次",
+      "bio_max": 242, "bio_change": "",
+      "avatar": "正方形，500×500 以上；头像会被裁成圆形",
+      "background": "主页头图 1125×633；手机上只露出中间一条，重要的字放中间",
+      "verified": false
+    },
+    "公众号": {
+      "aliases": ["微信公众号", "订阅号", "服务号"],
+      "name_max": 30, "name_min": 4, "name_cjk2": true, "name_change": "个人主体每个自然年 2 次",
+      "bio_max": 120, "bio_min": 4, "bio_change": "每个自然月 5 次",
+      "avatar": "正方形，2M 以内，系统会压到约 240×240：图里不要放小字；每个月可改 5 次",
+      "background": "没有背景图",
+      "bio_label": "功能介绍",
+      "verified": true
+    },
+    "知乎": {
+      "aliases": ["zhihu"],
+      "name_max": null, "name_cjk2": null, "name_change": "180 天改一次（盐选会员 60 天）",
+      "bio_max": null, "bio_change": "随时可改",
+      "avatar": "正方形，脸清楚；知乎看重专业感，生活照不如半身照",
+      "background": "个人主页封面图横图，没核实到尺寸，不放也可以",
+      "bio_label": "一句话介绍",
+      "verified": false
+    },
+    "B站": {
+      "aliases": ["b站", "哔哩哔哩", "bilibili", "B 站"],
+      "name_max": 16, "name_cjk2": null, "name_change": "改名要花 6 硬币，频率说法不一",
+      "bio_max": 70, "bio_change": "",
+      "avatar": "正方形，400×400 以上",
+      "background": "空间头图 2560×400，很扁，窄屏和手机只露中间一段：只放一行字；自定义头图要大会员。用 zhiyan-cover-card 的 profile-bg 出图",
+      "bio_label": "个人签名",
+      "verified": false
+    }
+  }
+}

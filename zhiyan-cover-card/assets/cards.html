@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+:root { /*THEME*/ }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body { font-family: var(--font); color: var(--ink); -webkit-font-smoothing: antialiased; letter-spacing: .3px; }
+.page { position: relative; overflow: hidden; }
+.bgimg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shade { position: absolute; inset: 0; }
+.wx .shade { background: linear-gradient(90deg, var(--veil) 0%, var(--veil) 38%, var(--veil0) 72%); }
+.wx.center .shade { background: radial-gradient(closest-side, var(--veil) 55%, var(--veil0) 100%) center / 640px 383px no-repeat; }
+.xc .shade { background: linear-gradient(180deg, var(--veil) 0%, var(--veil) 48%, var(--veil0) 100%); }
+.grid::before { content: ""; position: absolute; inset: 0; background-size: 28px 28px;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); }
+.pill { display: inline-block; align-self: flex-start; font-weight: 700; font-size: 14px; line-height: 1; padding: 7px 13px;
+  border-radius: 999px; background: var(--pill-bg); color: var(--pill-fg); }
+.title { font-weight: 900; line-height: 1.25; letter-spacing: 1px; text-wrap: balance; width: 100%; }
+.title .hl { color: var(--accent); }
+.light .title .hl { background: linear-gradient(transparent 62%, var(--mark) 62%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.brand { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.avatar { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; flex: none; }
+.dot { width: 14px; height: 14px; border-radius: 4px; flex: none; background: linear-gradient(135deg, var(--primary), var(--primary2)); }
+.ailabel { position: absolute; right: 10px; bottom: 8px; font-size: 11px; padding: 2px 7px; border-radius: 4px; background: rgba(0,0,0,.4); color: #fff; z-index: 3; }
+
+/* 公众号封面 900×383：标题放在 1:1 能裁到的正方形里 */
+.wx { width: 900px; height: 383px; background: var(--hero-bg); color: var(--hero-fg); }
+.wx > * { position: relative; z-index: 1; }
+.wx > .bgimg, .wx > .shade { position: absolute; z-index: 0; }
+.wx .sq { position: absolute; top: 0; bottom: 0; width: 383px; display: flex; flex-direction: column; justify-content: center; }
+.wx.left .sq { left: 0; padding: 32px 26px 32px 46px; }
+.wx.left .band { position: absolute; left: 0; top: 0; bottom: 0; width: 8px; background: var(--primary); }
+.wx.center .sq { left: 258.5px; padding: 28px 22px; align-items: center; text-align: center; }
+.wx.center .pill { align-self: center; }
+.wx .title { margin-top: 14px; }
+.wx .acct { margin-top: 16px; font-size: 14px; font-weight: 600; color: var(--hero-fg2); }
+.wx .sq .sub { margin-top: 10px; line-height: 1.55; color: var(--hero-fg2); font-weight: 500; width: 100%; }
+.wx .side { position: absolute; left: 383px; right: 0; top: 0; bottom: 0; padding: 36px 52px 36px 34px;
+  display: flex; flex-direction: column; justify-content: center; gap: 12px; }
+.wx .side::before { content: ""; position: absolute; left: 0; top: 48px; bottom: 48px; border-left: 1px solid var(--hero-line); }
+.wx .side .sub { line-height: 1.6; color: var(--hero-fg2); font-weight: 600; }
+.wx .pt { display: flex; gap: 12px; align-items: baseline; padding: 8px 0; border-bottom: 1px dashed var(--hero-line); font-size: 19px; font-weight: 700; white-space: nowrap; overflow: hidden; }
+.wx .pt:last-child { border-bottom: 0; }
+.wx .pt i { font-style: normal; font-weight: 800; color: var(--accent); width: 26px; flex: none; }
+.wx .ring { position: absolute; border-radius: 50%; border: 2px solid var(--primary2); opacity: .35; z-index: 0; }
+.wx.center .r1 { width: 260px; height: 260px; left: -90px; top: -80px; }
+.wx.center .r2 { width: 320px; height: 320px; right: -110px; bottom: -150px; }
+.wx.left .r1 { width: 260px; height: 260px; right: -120px; top: -150px; }
+
+/* 小红书封面 540×720 */
+.xc { width: 540px; height: 720px; padding: 44px 40px 0; display: flex; flex-direction: column; background: var(--hero-bg); color: var(--hero-fg); }
+.xc > * { position: relative; z-index: 1; }
+.xc > .bgimg, .xc > .shade { position: absolute; z-index: 0; }
+.xc .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 30px; }
+.xc .title { margin-top: 54px; }
+.xc .sub { margin-top: 18px; line-height: 1.6; color: var(--hero-fg2); font-weight: 600; }
+.xc .rows { margin-top: 30px; display: flex; flex-direction: column; gap: 12px; }
+.xc .row { display: flex; align-items: center; gap: 14px; background: #fff; color: var(--ink); border-radius: 14px; padding: 13px 18px; border: 1px solid var(--line); }
+.xc.hasbg .row { background: rgba(255,255,255,.92); border-color: transparent; }
+.num { flex: none; width: 32px; height: 32px; border-radius: 9px; background: var(--soft); color: var(--primary); font-weight: 900; font-size: 17px;
+  display: flex; align-items: center; justify-content: center; }
+.xc .txt { font-weight: 700; white-space: nowrap; overflow: hidden; flex: 1; min-width: 0; }
+.xc .bottom { margin-top: auto; padding: 0 0 28px; display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: var(--hero-fg2); }
+
+/* 小红书内页卡片 540×720 */
+.card { width: 540px; height: 720px; background: var(--bg); padding: 40px 38px 0; display: flex; flex-direction: column; }
+.card .hd { display: flex; align-items: flex-start; gap: 12px; flex: none; }
+.card .no { flex: none; font-weight: 900; font-size: 15px; color: #fff; background: var(--primary); border-radius: 8px; padding: 6px 8px; line-height: 1; margin-top: 6px; }
+.card .ct { font-weight: 800; line-height: 1.35; font-size: 28px; text-wrap: balance; min-width: 0; flex: 1; }
+.card .ct small { font-size: 16px; color: var(--ink3); font-weight: 600; margin-left: 4px; }
+.card .content { flex: 1; min-height: 0; overflow: hidden; margin-top: 22px; padding-bottom: 10px; font-size: 18px; --lh: 30.6px; }
+.card .content > :first-child { margin-top: 0; }
+.card b { color: var(--primary); font-weight: 800; }
+.card .p { font-size: 1em; line-height: 1.85; margin-top: 14px; text-align: justify; }
+.card .li { display: flex; gap: 12px; margin-top: 12px; font-size: 1em; line-height: 1.7; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+.card .mk { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--soft); color: var(--primary); font-weight: 800; font-size: 14px;
+  display: flex; align-items: center; justify-content: center; margin-top: calc((var(--lh) - 26px) / 2); }
+.card .mk.bullet { width: 8px; height: 8px; margin: calc((var(--lh) - 8px) / 2) 6px 0; background: var(--primary); }
+.card .tx { min-width: 0; }
+.card .quote { margin-top: 16px; background: var(--soft); border-left: 5px solid var(--primary); border-radius: 10px; padding: 14px 18px; font-size: 1em; line-height: 1.8; font-weight: 600; }
+.card .ft { height: 56px; flex: none; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); color: var(--ink2); font-size: 13px; }
+.card .pager { font-weight: 800; color: var(--primary); }
+</style></head>
+<body><div id="root"></div>
+<script>window.ZY = /*DATA*/;</script>
+<script>
+window.__zyReady = (async () => {
+  await document.fonts.ready;
+  const D = window.ZY, root = document.getElementById("root"), warn = [], shots = [];
+  const h = (tag, cls, parent) => { const e = document.createElement(tag); if (cls) e.className = cls; if (parent) parent.appendChild(e); return e; };
+  const inline = (el, s) => {
+    for (const p of String(s).split(/(\*\*[^*]+?\*\*)/)) {
+      if (!p) continue;
+      if (p.length > 4 && p.startsWith("**") && p.endsWith("**")) h("b", "", el).textContent = p.slice(2, -2);
+      else el.appendChild(document.createTextNode(p));
+    }
+  };
+  // 标题里的「|」是手动换行；重点（hl）在某一行里换色
+  const titleText = (el, s, hl) => {
+    // 中英文之间的空格不当换行点，免得「AI」单独占一行
+    String(s).replace(/(?<=[A-Za-z0-9%+.]) (?=[^\s|｜])|(?<=[^\s|｜]) (?=[A-Za-z0-9])/g, "\u00a0").split(/\s*[|｜]\s*/).forEach((seg, k) => {
+      if (k) h("br", "", el);
+      const i = hl ? seg.indexOf(hl) : -1;
+      if (i < 0) { el.append(seg); return; }
+      el.append(seg.slice(0, i)); h("span", "hl", el).textContent = hl; el.append(seg.slice(i + hl.length));
+    });
+  };
+  const fit = (el, max, min, lines, what, quiet) => {
+    for (let f = max; f >= min; f -= 1) {
+      el.style.fontSize = f + "px";
+      const lh = parseFloat(getComputedStyle(el).lineHeight) || f * 1.3;
+      if (el.scrollHeight <= lh * lines + 2 && el.scrollWidth <= el.clientWidth + 1) return f;
+    }
+    if (quiet) return 0;
+    warn.push(["⚠", `${what}太长：缩到 ${min} 号字还超过 ${lines} 行，请改短`]);
+    return min;
+  };
+  // 标题先只在标点和空格处换行，放不下再允许词中间断开
+  const fitTitle = (el, max, min, lines, what) => {
+    el.style.wordBreak = "keep-all";
+    if (fit(el, max, Math.max(min, Math.round(max * 0.72)), lines, what, true)) return;
+    el.style.wordBreak = "normal";
+    fit(el, max, min, lines, what);
+  };
+  const bgLayer = (pg, src) => { if (!src) return; const im = h("img", "bgimg", pg); im.src = src; h("div", "shade", pg); pg.classList.add("hasbg"); };
+  const brand = (parent) => {
+    const b = h("div", "brand", parent);
+    if (!D.account && !D.avatar) return b;  // 没署名就不画孤零零的圆点
+    if (D.avatar) { const a = h("img", "avatar", b); a.src = D.avatar; } else h("span", "dot", b);
+    h("span", "", b).textContent = D.account || "";
+    return b;
+  };
+  const rect = (el) => { const r = el.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }; };
+  const c = D.cover;
+
+  if (D.mode === "wechat") {
+    const pg = h("div", `page wx ${D.crop === "center" ? "center" : "left"} ${D.light && !c.bg ? "light" : ""}`, root);
+    bgLayer(pg, c.bg);
+    if (!c.bg && D.grid) pg.classList.add("grid");
+    if (!c.bg) { h("div", "ring r1", pg); if (D.crop === "center") h("div", "ring r2", pg); }
+    if (D.crop !== "center") h("div", "band", pg);
+    const sq = h("div", "sq", pg);
+    if (c.tag) h("div", "pill", sq).textContent = c.tag;
+    const t = h("div", "title", sq); titleText(t, c.title, c.hl); fitTitle(t, 46, 26, 3, "公众号封面标题");
+    if (D.crop === "center") {
+      if (c.sub) { const s = h("div", "sub", sq); s.textContent = c.sub; fit(s, 17, 13, 2, "公众号封面副标题"); }
+      h("div", "acct", sq).textContent = D.wechatAccount || "";
+    } else {
+      h("div", "acct", sq).textContent = D.wechatAccount || "";
+      const side = h("div", "side", pg);
+      if (c.sub) { const s = h("div", "sub", side); s.textContent = c.sub; fit(s, c.points.length ? 18 : 24, 14, c.points.length ? 2 : 3, "公众号封面副标题"); }
+      c.points.slice(0, 4).forEach((p, i) => { const r = h("div", "pt", side); h("i", "", r).textContent = String(i + 1).padStart(2, "0"); h("span", "", r).textContent = p; });
+      if (!c.sub && !c.points.length) side.remove();
+      if (side.isConnected && side.scrollHeight > side.clientHeight + 1) warn.push(["✗", "公众号封面右侧放不下：要点删几条，或副标题改短"]);
+    }
+    if (sq.scrollHeight > sq.clientHeight + 1) warn.push(["✗", "公众号封面正方形区域放不下：标题或副标题改短，或去掉角标"]);
+    // 标在正方形里，1:1 裁出来也带着
+    if (c.bg && D.aiLabel) h("div", "ailabel", sq).textContent = "AI 生成配图";
+    const r = rect(pg);
+    shots.push({ file: D.out.cover, ...r });
+    shots.push({ file: D.out.square, x: r.x + (D.crop === "center" ? (r.w - r.h) / 2 : 0), y: r.y, w: r.h, h: r.h });
+  } else {
+    const pages = [];
+    if (D.withCover) {
+      const pg = h("div", `page xc ${D.light && !c.bg ? "light" : ""}`, root);
+      bgLayer(pg, c.bg);
+      if (!c.bg && D.grid) pg.classList.add("grid");
+      const top = h("div", "top", pg);
+      if (c.tag) h("div", "pill", top).textContent = c.tag; else h("span", "", top);
+      brand(top);
+      const t = h("div", "title", pg); titleText(t, c.title, c.hl); fitTitle(t, 60, 34, 4, "小红书封面标题");
+      let last = t;
+      if (c.sub) { const s = h("div", "sub", pg); s.textContent = c.sub; fit(s, 22, 15, 3, "小红书封面副标题"); last = s; }
+      if (c.points.length) {
+        const L = h("div", "rows", pg);
+        c.points.slice(0, 4).forEach((p, i) => { const r = h("div", "row", L); h("div", "num", r).textContent = i + 1; const tx = h("div", "txt", r); tx.textContent = p; fit(tx, 22, 15, 1, `封面要点「${p}」`); });
+        last = L;
+      }
+      const bt = h("div", "bottom", pg);
+      h("span", "", bt).textContent = c.bg && D.aiLabel ? "AI 生成配图" : "";
+      h("span", "", bt).textContent = D.cards.length ? "左滑看 →" : "";
+      if (last.getBoundingClientRect().bottom > bt.getBoundingClientRect().top - 6) warn.push(["✗", "小红书封面内容太多放不下：删掉一两条要点，或副标题改短"]);
+      pages.push({ pg, pager: null });
+    }
+    const block = (bk) => {
+      if (bk.type === "li") { const r = h("div", "li"); const m = h("span", bk.mark ? "mk" : "mk bullet", r); m.textContent = bk.mark || ""; inline(h("span", "tx", r), bk.text); return r; }
+      const e = h("div", bk.type === "quote" ? "quote" : "p"); inline(e, bk.text); return e;
+    };
+    const over = (el) => el.scrollHeight > el.clientHeight + 1;
+    D.cards.forEach((cd, ci) => {
+      const newPage = (cont) => {
+        const pg = h("div", "page card", root);
+        const hd = h("div", "hd", pg);
+        h("div", "no", hd).textContent = String(ci + 1).padStart(2, "0");
+        const t = h("div", "ct", hd); t.textContent = cd.title;
+        if (cont) h("small", "", t).textContent = "（续）";
+        else fit(t, 28, 20, 2, `卡片「${cd.title}」的标题`);
+        const content = h("div", "content", pg);
+        const ft = h("div", "ft", pg); brand(ft);
+        pages.push({ pg, pager: h("div", "pager", ft), content });
+        return content;
+      };
+      let content = newPage(false);
+      for (const bk of cd.blocks) {
+        const el = block(bk); content.appendChild(el);
+        if (over(content) && content.children.length > 1) { content.removeChild(el); content = newPage(true); content.appendChild(el); }
+        if (over(content)) warn.push(["✗", `卡片「${cd.title}」有一段太长，一张放不下：拆成几段`]);
+      }
+    });
+    // 字少的卡片把正文放大一点，免得下半张空着（只在放得下时放大，不影响分页）
+    for (const p of pages) {
+      if (!p.content || over(p.content)) continue;
+      for (let f = 22; f > 18; f -= 1) {
+        p.content.style.fontSize = f + "px"; p.content.style.setProperty("--lh", f * 1.7 + "px");
+        const last = p.content.lastElementChild;
+        if (last && last.getBoundingClientRect().bottom - p.content.getBoundingClientRect().top <= p.content.clientHeight * 0.8) break;
+        p.content.style.fontSize = ""; p.content.style.removeProperty("--lh");
+      }
+    }
+    pages.forEach((p, i) => { if (p.pager) p.pager.textContent = `${i + 1} / ${pages.length}`; });
+    pages.forEach((p, i) => shots.push({ file: D.out.xhs.replace("NN", String(i + 1).padStart(2, "0")), ...rect(p.pg) }));
+  }
+  for (const im of document.images) {
+    try { await im.decode(); } catch { warn.push(["✗", `图片打不开：${decodeURI(im.src).replace(/^file:\/\/\/?/, "")}`]); }
+  }
+  return { shots, warn, height: document.documentElement.scrollHeight };
+})();
+</script></body></html>

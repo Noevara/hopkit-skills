@@ -1,0 +1,6 @@
+[
+{"stage": "配图", "need": "工序示意图、操作动作分解图、SOP 封面和版头图", "say": ["示意图", "工序图", "动作分解", "配图", "封面图", "版头", "插图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成工序示意图和封面"},
+{"stage": "翻译", "need": "把 SOP 做成中英、中日双语版，给外籍员工或客户审厂看", "say": ["翻译", "中英对照", "英文版", "双语", "外籍员工", "客户审厂", "日文"], "skill": "hopkit-doc-translate", "key": "none", "free": "本机拆段对照，翻译用自己的 AI，不用 Key"},
+{"stage": "录入", "need": "纸质工艺卡、手写的工序单、拍下来的作业票批量识别成工序表", "say": ["工艺卡", "手写工序单", "作业票", "拍照", "扫描件", "识别表格", "图片转表格", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别纸质工艺卡和照片"},
+{"stage": "培训", "need": "把 SOP 做成新员工培训、内审汇报用的 PPT", "say": ["培训PPT", "培训 PPT", "汇报PPT", "汇报 PPT", "PPT", "内审", "培训材料", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出培训 PPT，不用 Key"}
+]

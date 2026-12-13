@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "拍照、扫描的盘点表和手写点钞单识别成电子表格", "say": ["盘点表照片", "拍照", "扫描件", "截图", "识别表格", "图片转表格", "OCR", "手写"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别盘点表和手写单据"},
+{"stage": "整理表", "need": "盘点表加公式、多月盘点汇总、和日记账合并", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "汇总表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"},
+{"stage": "做汇报", "need": "盘点情况和差异分析做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "月报", "差异分析", "盘点汇报", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

@@ -1,0 +1,8 @@
+[
+{"stage": "策划", "need": "婚礼、年会、发布会流程策划", "say": ["策划", "流程", "活动方案", "婚礼流程"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "写稿", "need": "致辞、主持词、答谢词", "say": ["致辞", "主持词", "答谢词", "发言稿"], "skill": "hopkit-writing-assistant", "key": "none"},
+{"stage": "写稿", "need": "文字润色", "say": ["润色", "改稿"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "照片", "need": "证件照、形象照", "say": ["证件照", "形象照", "换底色"], "skill": "hopkit-portrait-photo", "key": "none"},
+{"stage": "会议", "need": "会议议程、汇报 PPT", "say": ["PPT", "议程", "幻灯片"], "skill": "hopkit-ppt-maker", "key": "none"},
+{"stage": "表格", "need": "宾客名单整理、Excel 公式", "say": ["名单", "Excel", "公式"], "skill": "hopkit-excel-formula", "key": "none"}
+]

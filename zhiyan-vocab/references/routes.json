@@ -1,0 +1,7 @@
+[
+{"stage": "备考", "need": "考研、考公、四六级的学习计划和错题本", "say": ["考研", "考公", "四六级", "雅思", "托福", "备考", "学习计划", "真题", "阅读理解"], "skill": "hopkit-exam-prep", "key": "some", "free": "学习计划、错题本、练习卷、作文批改", "paid": "照片和扫描件识别"},
+{"stage": "备考", "need": "英语作文批改", "say": ["作文", "英语作文", "写作"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "上学", "need": "孩子的作业、错题和试卷", "say": ["作业", "错题", "试卷", "听写"], "skill": "hopkit-homework-review", "key": "some", "free": "错题本、薄弱点", "paid": "照片识别"},
+{"stage": "工具", "need": "单词书、照片里的单词变成文字", "say": ["拍照", "照片", "扫描", "单词书", "图片"], "skill": "hopkit-ocr-word", "key": "all"},
+{"stage": "声音", "need": "单词、课文的朗读音频", "say": ["发音", "读音", "朗读", "音频", "听力", "念出来"], "skill": "hopkit-voiceover", "key": "some", "paid": "配音"}
+]

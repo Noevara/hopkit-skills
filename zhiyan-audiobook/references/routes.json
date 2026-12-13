@@ -1,0 +1,7 @@
+[
+{"stage": "声音", "need": "用自己的声音配音（声音克隆）、短视频口播配音", "say": ["我的声音", "自己的声音", "克隆", "声音克隆", "口播", "短视频配音", "旁白稿"], "skill": "hopkit-voiceover", "key": "some", "paid": "配音、声音克隆"},
+{"stage": "音乐", "need": "背景音乐", "say": ["背景音乐", "配乐", "bgm", "垫音乐"], "skill": "hopkit-bgm", "key": "some", "free": "把自己的音乐混进视频", "paid": "生成 2 首纯音乐"},
+{"stage": "音乐", "need": "垫雨声、白噪音（睡前故事）", "say": ["白噪音", "雨声", "助眠", "睡前"], "skill": "hopkit-sleep-sound", "key": "none", "free": "全部"},
+{"stage": "视频", "need": "做成带字幕的视频", "say": ["字幕", "视频", "做成视频"], "skill": "hopkit-video-subs", "key": "some", "free": "拼接、烧字幕", "paid": "语音转字幕"},
+{"stage": "素材", "need": "封面", "say": ["封面", "专辑封面", "标题图"], "skill": "hopkit-cover-card", "key": "some", "free": "按卡片文字排版出图", "paid": "AI 背景图"}
+]

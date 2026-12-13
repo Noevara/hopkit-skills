@@ -1,0 +1,10 @@
+[
+{"stage": "申报", "need": "国自然申请书初稿", "say": ["国自然", "青年基金", "面上", "基金本子"], "skill": "hopkit-grant-draft", "key": "none"},
+{"stage": "申报", "need": "基金申请书格式和模板对照", "say": ["国自然格式", "申请书模板", "社科基金格式"], "skill": "hopkit-grant-format", "key": "none"},
+{"stage": "申报", "need": "写研究现状、文献综述", "say": ["综述", "文献综述", "研究现状"], "skill": "hopkit-lit-review", "key": "some"},
+{"stage": "申报", "need": "技术路线图", "say": ["技术路线", "路线图", "研究框架图"], "skill": "hopkit-roadmap", "key": "none"},
+{"stage": "申报", "need": "研究进度甘特图", "say": ["甘特图", "进度图"], "skill": "hopkit-org-chart", "key": "none"},
+{"stage": "开题", "need": "开题报告 PPT", "say": ["开题", "开题答辩", "开题 PPT"], "skill": "hopkit-proposal-ppt", "key": "none"},
+{"stage": "结题", "need": "中期报告、结题报告", "say": ["中期", "结题", "结题报告"], "skill": "hopkit-mid-report", "key": "none"},
+{"stage": "研究", "need": "问卷数据分析", "say": ["问卷", "信效度", "SPSS"], "skill": "hopkit-survey-stats", "key": "none"}
+]

@@ -1,0 +1,79 @@
+{
+  "稿件信息": {
+    "稿件编号": "ECOL-2026-0318",
+    "题目": "Nitrogen addition alters soil microbial diversity in a temperate grassland",
+    "期刊": "",
+    "通讯作者": ""
+  },
+  "不需回应的段": [4],
+  "作者提供的新数据": [
+    {"编号": "R1-1", "内容": "土壤 pH 测了，对照组 6.8±0.2，高氮组 5.9±0.3，每组 6 个样方"}
+  ],
+  "意见": [
+    {
+      "编号": "R1-1",
+      "审稿人": "Reviewer 1",
+      "意见段": [5],
+      "意见要点": "氮添加可能通过降低土壤 pH 间接影响微生物，要求报告各处理的土壤 pH",
+      "类型": "必改",
+      "新实验或新数据": "各处理的土壤 pH",
+      "修改位置": [
+        {"段": 14, "原文": "Soil samples were collected from the top 10 cm in each plot", "改法": "后面加一句土壤 pH 的测定方法（【待补充：测定方法和水土比】）"},
+        {"段": 22, "原文": "Bacterial richness declined with increasing nitrogen input", "改法": "补上各处理的 pH，并说明 pH 可能是中介因素"}
+      ],
+      "依据": [],
+      "回应思路": "作者已经测了 pH，直接补进方法和结果",
+      "回应草稿": "We thank the reviewer for this important suggestion. Soil pH has now been reported for each treatment: 6.8 ± 0.2 in the control plots and 5.9 ± 0.3 under high nitrogen (n = 6 plots per treatment). The measurement method is described in Section 2.2 (【待补充：测定方法】), and the possible mediating role of soil acidification is now discussed in Section 4.",
+      "待作者决定": ""
+    },
+    {
+      "编号": "R1-2",
+      "审稿人": "Reviewer 1",
+      "意见段": [6],
+      "意见要点": "建议把采样扩展到另外两个季节",
+      "类型": "可商榷",
+      "新实验或新数据": "",
+      "修改位置": [
+        {"段": 31, "原文": "Our sampling was restricted to the peak growing season", "改法": "在局限里写明只采了一个季节，季节变化留待后续研究"}
+      ],
+      "依据": [
+        {"段": 9, "原文": "Sampling was timed to the peak growing season, when microbial activity is highest", "说明": "稿件已说明只在生长旺季采样的理由"}
+      ],
+      "回应思路": "补采要等一年，本轮做不了；说明采样时间的理由，并在局限里写清",
+      "回应草稿": "We agree that seasonal dynamics are of interest. Sampling was deliberately timed to the peak growing season, when microbial activity is highest (Section 2.1). Additional seasonal sampling would require a further year of fieldwork; we have therefore stated this limitation explicitly in Section 4 and identified it as a direction for future work.",
+      "待作者决定": ""
+    },
+    {
+      "编号": "R2-1",
+      "审稿人": "Reviewer 2",
+      "意见段": [8],
+      "意见要点": "认为稿件没有说明 OTU 聚类阈值",
+      "类型": "审稿人误解",
+      "新实验或新数据": "",
+      "修改位置": [
+        {"段": 16, "原文": "Sequences were clustered into OTUs at 97% similarity", "改法": "把这句移到 2.3 节第一句，并加上所用软件和版本"}
+      ],
+      "依据": [
+        {"段": 16, "原文": "Sequences were clustered into OTUs at 97% similarity", "说明": "2.3 节已写明 97% 阈值"}
+      ],
+      "回应思路": "稿件已经写了，礼貌指出位置，同时把这句挪到更显眼的地方",
+      "回应草稿": "We apologize for the lack of clarity. The clustering threshold (97% similarity) is given in Section 2.3. To make this easier to find, we have moved the sentence to the beginning of that section and added the software used (【待补充：软件名称和版本】).",
+      "待作者决定": ""
+    },
+    {
+      "编号": "R2-2",
+      "审稿人": "Reviewer 2",
+      "意见段": [9],
+      "意见要点": "推荐引用两篇关于氮沉降与真菌群落的文献",
+      "类型": "需作者判断",
+      "新实验或新数据": "",
+      "修改位置": [],
+      "依据": [
+        {"意见段": 9, "原文": "the authors should consider recent work on fungal responses to nitrogen deposition", "说明": "审稿人推荐的是真菌方面的工作，本文只测了细菌"}
+      ],
+      "回应思路": "本文只测细菌；作者读过推荐文献后决定是否引用，以及放在讨论的哪里",
+      "回应草稿": "We thank the reviewer for these suggestions. 【待补充：作者决定后填写——引用的，说明在第几节加了什么；不引用的，说明本文只研究细菌群落】",
+      "待作者决定": "要不要引用审稿人推荐的两篇真菌文献"
+    }
+  ]
+}

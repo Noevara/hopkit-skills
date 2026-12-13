@@ -1,0 +1,137 @@
+{
+  "稿件概况": {
+    "题目": "Manifold Topological Deep Learning for Biomedical Data",
+    "研究问题": "把拓扑深度学习从点云扩展到可微流形上的数据（如医学图像）",
+    "主要贡献": "提出 MTDL：用离散 Hodge 分解把图像向量场拆成三个正交分量，再输入 CNN/Transformer，在 MedMNIST v2 上评测",
+    "稿件类型": "方法、数据或资源",
+    "学科": "计算生物学 / 医学图像 / 拓扑数据分析",
+    "证据": [
+      {
+        "段": "8",
+        "原文": "We address this challenge by introducing manifold topological deep learning (MTDL) for the first time."
+      },
+      {
+        "段": "8",
+        "原文": "The performance of MTDL is evaluated using the MedMNIST v2 benchmark database, which comprises 717,287 biomedical images from eleven 2D and six 3D datasets."
+      }
+    ]
+  },
+  "推荐": [
+    {
+      "期刊": "J4",
+      "分层": "冲刺",
+      "对口理由": "多学科综合刊，覆盖生物、健康和数学方向；刊内近年有用拓扑工具分析生物医学空间数据的论文",
+      "范围原文": [
+        "Nature Communications is an open access, multidisciplinary journal dedicated to publishing high-quality research in all areas of the biological, health, physical, chemical, Earth, social, mathematical, applied, and engineering sciences."
+      ],
+      "相近论文": [
+        "L14",
+        "L28"
+      ],
+      "档次对比": "L14 是有完整生物学应用的工具包；本稿目前只在 MedMNIST 基准上比分类精度，缺少生物学发现，冲这本要补应用案例",
+      "稿件证据": [
+        {
+          "段": "15",
+          "原文": "MTDL integrates the discrete Hodge theory from differential topology, the Transformer encoder architecture, and convolutional operations"
+        }
+      ],
+      "风险与注意": "APC 约 $6,990，超过 $4,000 预算；审稿中位 250 天",
+      "文章类型": "Article",
+      "要改的地方": "补一个具体生物医学应用和可解释性分析"
+    },
+    {
+      "期刊": "J3",
+      "分层": "匹配",
+      "对口理由": "PLoS CB 明确接收用计算方法（含 AI/ML）研究生物系统的论文，并有 Methods 类型",
+      "范围原文": [
+        "PLOS Computational Biology publishes three types of research articles: Research, Methods, and Software."
+      ],
+      "相近论文": [
+        "L3",
+        "L376"
+      ],
+      "档次对比": "L3、L376 都是 TDA 用于细胞/组织数据，方法新颖度与本稿相当，但都给出了生物学解释",
+      "稿件证据": [
+        {
+          "段": "8",
+          "原文": "MTDL significantly outperforms other competing methods, extending TDL to a wide range of data on smooth manifolds."
+        }
+      ],
+      "风险与注意": "需选 Methods 类型并声明所属 section",
+      "文章类型": "Methods",
+      "要改的地方": "按 Methods 要求补软件可用性和对比实验细节"
+    },
+    {
+      "期刊": "J15",
+      "分层": "保底",
+      "对口理由": "Bulletin of Mathematical Biology 收数学工具用于生物问题的研究，Hodge 理论属于数学方法",
+      "范围原文": [
+        "Original research articles focused on new biological insights gained with the help of tools from the mathematical sciences or new mathematical tools and methods with demonstrated applicability to biological investigations"
+      ],
+      "相近论文": [
+        "L270",
+        "L1"
+      ],
+      "档次对比": "L270 用持续同调分析肿瘤微环境的合成数据，L1 把持续同调用于空间组学特征选择；两篇都偏数学方法、验证规模中等。本稿在 17 个数据集上做了基准比较，验证规模更大，但数学推导部分篇幅少于这两篇，放在这本刊里属于中上水平",
+      "稿件证据": [
+        {
+          "段": "9",
+          "原文": "Keywords Biomedical Data Analysis, Differentiable Manifold, Hodge Decomposition, Topological Deep Learning"
+        }
+      ],
+      "风险与注意": "读者偏数学生物学，深度学习部分要写清楚",
+      "文章类型": "Original Article",
+      "要改的地方": "加强数学推导部分"
+    }
+  ],
+  "不推荐": [
+    {
+      "期刊": "J5",
+      "理由": "OpenAlex 里没有出版社信息，期刊资质不明"
+    },
+    {
+      "期刊": "J2",
+      "理由": "偏生物信息学工具和组学数据，图像分类方法不是主要方向"
+    },
+    {
+      "期刊": "J6",
+      "理由": "Elsevier 医学计算刊，可投但与 PLoS CB 定位重叠，且官网范围原文未取到"
+    }
+  ],
+  "投稿计划": {
+    "顺序": [
+      "J4",
+      "J3",
+      "J15"
+    ],
+    "说明": "先冲 Nature Communications，被拒后转 PLoS CB，再转 BMB"
+  },
+  "推荐审稿人": [
+    {
+      "姓名": "Heather A. Harrington",
+      "依据": [
+        "L270"
+      ],
+      "说明": "做持续同调在生物数据上的应用，适合审拓扑部分"
+    },
+    {
+      "姓名": "Joshua A. Bull",
+      "依据": [
+        "L14",
+        "L270"
+      ],
+      "说明": "MuSpAn 作者，熟悉生物医学图像的多尺度拓扑分析"
+    },
+    {
+      "姓名": "Vipul Periwal",
+      "依据": [
+        "L376"
+      ],
+      "说明": "用几何与拓扑刻画胰岛结构，适合审方法的生物学解释"
+    }
+  ],
+  "Cover letter": {
+    "期刊": "J4",
+    "正文": "Dear Editor,\n\nWe are pleased to submit our manuscript entitled \"Manifold Topological Deep Learning for Biomedical Data\" for consideration as an Article in Nature Communications.\n\nTopological deep learning has so far been limited to point-cloud data. We introduce manifold topological deep learning (MTDL), which represents images as smooth manifolds with vector fields and decomposes them with discrete Hodge theory. Evaluated on MedMNIST v2 (717,287 images across 17 datasets), MTDL outperforms competing methods.\n\nWe believe this work will interest the broad readership of Nature Communications.\n\nSincerely,\nThe authors"
+  }
+}

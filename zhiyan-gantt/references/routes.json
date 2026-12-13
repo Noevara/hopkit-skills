@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把排期和关键路径做成项目周会、立项会的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "做汇报", "排期汇报", "项目汇报", "周会", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "项目计划图、甘特图配图、封面图、路线示意图", "say": ["配图", "计划图", "甘特图配图", "项目计划图", "封面图", "信息图", "插图", "示意图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成计划图和封面图"},
+{"stage": "整理表", "need": "任务表清洗、去重、合并多张表、加公式和透视", "say": ["Excel 公式", "公式", "表格清洗", "清洗表格", "任务表清洗", "任务表整理", "透视表", "合并表格"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机处理 Excel 和公式，不用 Key"}
+]

@@ -1,0 +1,11 @@
+[
+{"stage": "封面", "need": "小红书封面、文字卡片", "say": ["小红书封面", "封面", "文字卡片"], "skill": "hopkit-cover-card", "key": "none"},
+{"stage": "发布", "need": "发布前查违禁词、隐私、AI 声明", "say": ["违禁词", "广告法", "发布前检查"], "skill": "hopkit-publish-check", "key": "none"},
+{"stage": "改写", "need": "一篇稿子改成公众号、知乎、口播稿", "say": ["一稿多发", "改成公众号"], "skill": "hopkit-multi-platform", "key": "none"},
+{"stage": "写作", "need": "按自己的风格仿写", "say": ["仿写", "我的风格"], "skill": "hopkit-style-writer", "key": "none"},
+{"stage": "定位", "need": "账号定位、人设", "say": ["账号定位", "人设"], "skill": "hopkit-ip-profile", "key": "none"},
+{"stage": "视频", "need": "短视频口播稿", "say": ["口播稿", "短视频文案"], "skill": "hopkit-talk-script", "key": "none"},
+{"stage": "带货", "need": "直播脚本、带货话术", "say": ["直播脚本", "直播话术"], "skill": "hopkit-live-script", "key": "none"},
+{"stage": "开店", "need": "小店的团购文案、差评回复", "say": ["团购文案", "差评回复"], "skill": "hopkit-shop-kit", "key": "none"},
+{"stage": "改稿", "need": "查错别字、病句", "say": ["错别字", "病句"], "skill": "hopkit-polish-cn", "key": "none"}
+]

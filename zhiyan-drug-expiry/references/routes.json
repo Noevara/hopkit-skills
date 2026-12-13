@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "药房盘点表、纸质库存表和货架照片批量识别成库存表", "say": ["盘点表", "药房照片", "货架照片", "扫描件", "图片转表格", "识别表格", "OCR", "纸质库存"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别盘点表和货架照片"},
+{"stage": "做汇报", "need": "效期分析、报损金额和近效期趋势做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "月报", "效期分析", "报损分析", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "库存表加公式、做透视、多月盘点表合并成一张", "say": ["Excel 公式", "公式", "透视表", "合并表格", "表格清洗", "汇总表"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"}
+]

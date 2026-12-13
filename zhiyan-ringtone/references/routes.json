@@ -1,0 +1,6 @@
+[
+{"stage": "剪视频", "need": "剪视频片段、加字幕、拼接", "say": ["视频剪辑", "剪视频"], "skill": "hopkit-video-clip", "key": "none"},
+{"stage": "配乐", "need": "给视频找背景音乐、按时长配乐", "say": ["背景音乐", "配乐"], "skill": "hopkit-bgm", "key": "none"},
+{"stage": "写歌", "need": "自己写一首歌（比如生日歌）再剪成铃声", "say": ["写歌", "生日歌"], "skill": "hopkit-song-writer", "key": "none"},
+{"stage": "助眠", "need": "雨声、白噪音、助眠音乐（也能做闹钟铃声）", "say": ["白噪音", "助眠音乐"], "skill": "hopkit-sleep-sound", "key": "none"}
+]

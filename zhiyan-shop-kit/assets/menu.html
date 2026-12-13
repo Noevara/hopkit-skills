@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>{{title}}</title>
+<style>
+:root { --ink:#2b2420; --sub:#7a6a5d; --line:#e4d8cb; --accent:#b5452b; --paper:#fbf7f1; --tag:#f3e4d6; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif;
+       color:var(--ink); background:var(--paper); -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.hd { text-align:center; padding:0 0 14px; border-bottom:2px solid var(--accent); margin-bottom:14px; }
+.hd h1 { font-size:30px; letter-spacing:4px; font-weight:800; }
+.hd .kind { color:var(--sub); font-size:14px; margin-top:4px; letter-spacing:2px; }
+.sec { margin-bottom:14px; }
+.sec h2 { font-size:17px; color:var(--accent); padding:4px 0 6px; border-bottom:1px solid var(--line); margin-bottom:6px; letter-spacing:2px; }
+.it { padding:6px 0; border-bottom:1px dashed var(--line); break-inside:avoid; }
+.row { display:flex; align-items:baseline; gap:6px; }
+.nm { font-size:16px; font-weight:600; }
+.unit { color:var(--sub); font-size:13px; white-space:nowrap; }
+.dots { flex:1; border-bottom:1px dotted #c9b8a6; transform:translateY(-4px); min-width:12px; }
+.pr { font-size:17px; font-weight:700; white-space:nowrap; }
+.pr small { font-size:12px; font-weight:400; color:var(--sub); margin-left:1px; }
+.orig { color:var(--sub); font-size:12px; text-decoration:line-through; white-space:nowrap; }
+.tg { display:inline-block; font-size:11px; line-height:16px; padding:0 5px; border-radius:3px; background:var(--tag); color:var(--accent); margin-left:4px; vertical-align:2px; }
+.tg.hot { background:var(--accent); color:#fff; }
+.note { color:var(--sub); font-size:12px; margin-top:2px; }
+.out .nm, .out .pr { text-decoration:line-through; color:#a99a8c; }
+.ft { color:var(--sub); font-size:12px; line-height:1.8; text-align:center; border-top:1px solid var(--line); padding-top:10px; margin-top:6px; }
+
+body.a4 { padding:0; background:#fff; }
+body.a4 .cols { column-count:2; column-gap:28px; }
+body.a4 .sec h2 { break-after:avoid; }
+@page { size:A4; margin:16mm 14mm 14mm; }
+
+body.phone { width:540px; }
+body.phone #src { display:none; }
+body.phone .pg { width:540px; padding:28px 26px 22px; background:var(--paper); }
+body.phone .hd h1 { font-size:28px; }
+body.phone .pgno { text-align:right; color:var(--sub); font-size:12px; margin-top:8px; }
+</style>
+</head>
+<body class="{{mode}}">
+<div id="src">
+<div class="hd"><h1>{{title}}</h1>{{kind}}</div>
+<div class="cols">{{body}}</div>
+<div class="ft">{{footer}}</div>
+</div>
+<script>
+if (document.body.classList.contains("phone")) {
+  window.__zyReady = (async () => {
+    await document.fonts.ready;
+    const MAXH = 1500, src = document.getElementById("src");
+    const pages = [];
+    const newPage = (first) => {
+      const pg = document.createElement("div");
+      pg.className = "pg";
+      if (first) pg.appendChild(src.querySelector(".hd").cloneNode(true));
+      else {
+        const h = document.createElement("div");
+        h.className = "hd";
+        h.innerHTML = "<div class='kind'>" + src.querySelector(".hd h1").textContent + "（续）</div>";
+        pg.appendChild(h);
+      }
+      document.body.appendChild(pg);
+      pages.push(pg);
+      return pg;
+    };
+    let pg = newPage(true);
+    const fits = () => pg.offsetHeight <= MAXH;
+    for (const sec of src.querySelectorAll(".sec")) {
+      const title = sec.querySelector("h2").textContent;
+      let box = document.createElement("div");
+      box.className = "sec";
+      box.innerHTML = "<h2></h2>";
+      box.firstChild.textContent = title;
+      pg.appendChild(box);
+      for (const it of sec.querySelectorAll(".it")) {
+        const c = it.cloneNode(true);
+        box.appendChild(c);
+        if (fits()) continue;
+        const n = box.querySelectorAll(".it").length;
+        if (n <= 2 && pg.children.length > 2) {
+          box.remove();
+          pg = newPage(false);
+          pg.appendChild(box);
+        } else if (n > 1) {
+          c.remove();
+          pg = newPage(false);
+          box = document.createElement("div");
+          box.className = "sec";
+          box.innerHTML = "<h2></h2>";
+          box.firstChild.textContent = title + "（续）";
+          pg.appendChild(box);
+          box.appendChild(c);
+        }
+      }
+    }
+    const ft = src.querySelector(".ft").cloneNode(true);
+    pg.appendChild(ft);
+    if (!fits() && pg.children.length > 2) { ft.remove(); pg = newPage(false); pg.appendChild(ft); }
+    const warn = [];
+    if (pages.length > 1) {
+      pages.forEach((p, i) => {
+        const n = document.createElement("div");
+        n.className = "pgno";
+        n.textContent = (i + 1) + " / " + pages.length;
+        p.appendChild(n);
+      });
+    }
+    const shots = pages.map((p, i) => {
+      const r = p.getBoundingClientRect();
+      if (r.height > MAXH + 80) warn.push("第 " + (i + 1) + " 张有一样东西的说明太长，图比较长");
+      return { file: "{{stem}}" + (pages.length > 1 ? "-" + (i + 1) : "") + ".png",
+               x: 0, y: Math.round(r.top + window.scrollY), w: 540, h: Math.ceil(r.height) };
+    });
+    return { shots, warn, height: Math.ceil(document.body.scrollHeight) };
+  })();
+}
+</script>
+</body>
+</html>

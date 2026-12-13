@@ -1,0 +1,5 @@
+[
+{"stage": "翻译润色", "need": "把报价单、PI、装箱单翻译成英文或润色单证措辞", "say": ["翻译", "英文单证", "单证翻译", "润色", "中译英", "报价单英文", "PI 英文", "英文措辞"], "skill": "hopkit-doc-translate", "key": "none", "free": "本机翻译、润色单证措辞，不用 Key"},
+{"stage": "做汇报", "need": "把报价、成本和利润做成给老板、客户的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "演示", "幻灯片", "报价汇报"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "识别单据", "need": "把报关单、发票、箱单的图片或 PDF 认成表", "say": ["报关单", "发票识别", "箱单识别", "图片转表", "PDF 转表", "OCR", "扫描件", "单据识别"], "skill": "hopkit-table-scan", "key": "all", "paid": "识别报关单、发票、箱单的图片和 PDF"}
+]

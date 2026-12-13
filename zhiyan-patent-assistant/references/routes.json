@@ -1,0 +1,14 @@
+[
+{"stage": "申请前", "need": "技术想法快查", "say": ["想法", "撞车", "有没有人做过"], "skill": "hopkit-patent-idea", "key": "all"},
+{"stage": "申请前", "need": "专利查新", "say": ["查新", "新颖性", "检索", "专利检索"], "skill": "hopkit-patent-check", "key": "all"},
+{"stage": "申请前", "need": "外观专利检索", "say": ["外观", "以图搜"], "skill": "hopkit-patent-design", "key": "all"},
+{"stage": "申请", "need": "起草技术交底书", "say": ["交底书", "撰写", "写专利", "申请专利"], "skill": "hopkit-patent-disclosure", "key": "all"},
+{"stage": "申请", "need": "技术难题求解", "say": ["难题", "TRIZ", "创新方案"], "skill": "hopkit-patent-solution", "key": "all"},
+{"stage": "申请", "need": "研发降本方案", "say": ["降本", "成本"], "skill": "hopkit-patent-cost", "key": "all"},
+{"stage": "审查", "need": "答复审查意见", "say": ["审查意见", "答复", "OA", "驳回", "意见陈述"], "skill": "hopkit-patent-oa", "key": "all"},
+{"stage": "授权后", "need": "查法律状态与同族", "say": ["法律状态", "同族", "专利查询", "有效吗"], "skill": "hopkit-patent-status", "key": "all"},
+{"stage": "授权后", "need": "专利价值评估", "say": ["估值", "价值", "值多少"], "skill": "hopkit-patent-value", "key": "all"},
+{"stage": "风险", "need": "防侵权检索", "say": ["侵权", "FTO", "自由实施", "上市前"], "skill": "hopkit-patent-fto", "key": "all"},
+{"stage": "风险", "need": "无效分析", "say": ["无效", "打掉", "对方专利"], "skill": "hopkit-patent-invalid", "key": "all"},
+{"stage": "布局", "need": "专利地图", "say": ["地图", "布局", "趋势", "竞争对手"], "skill": "hopkit-patent-map", "key": "all"}
+]

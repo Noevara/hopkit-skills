@@ -1,0 +1,7 @@
+[
+{"stage": "家居", "need": "装修完做乔迁请柬、邀请函", "say": ["乔迁请柬", "乔迁宴"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "家居", "need": "全屋家电、家具清单做成表格和公式", "say": ["Excel公式", "清单表格"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "家居", "need": "养花、阳台绿植怎么养", "say": ["养花", "绿植"], "skill": "hopkit-plant-id", "key": "none"},
+{"stage": "家居", "need": "买车、算车贷", "say": ["买车", "车贷"], "skill": "hopkit-buy-car", "key": "none"},
+{"stage": "家居", "need": "装修进度排成甘特图", "say": ["甘特图", "装修进度"], "skill": "hopkit-org-chart", "key": "none"}
+]

@@ -1,0 +1,4 @@
+pillow>=10.0
+fonttools>=4.40
+pypinyin>=0.50
+numpy>=1.24

@@ -1,0 +1,188 @@
+{
+  "名称": "通用版",
+  "说明": "按国内多数高校学位论文的常见要求设定。学校有具体规定时，在排版方案的 format 里只写不同的项。",
+  "page": {
+    "size": "A4",
+    "margin_top": 2.5,
+    "margin_bottom": 2.5,
+    "margin_left": 3.0,
+    "margin_right": 2.5,
+    "header_distance": 1.5,
+    "footer_distance": 1.75,
+    "gutter": 0
+  },
+  "body": {
+    "font_cn": "宋体",
+    "font_en": "Times New Roman",
+    "size": "小四",
+    "line_spacing": 1.5,
+    "space_before": 0,
+    "space_after": 0,
+    "first_indent": 2,
+    "align": "两端对齐"
+  },
+  "abstract": {},
+  "abstract_en": {},
+  "heading1": {
+    "font_cn": "黑体",
+    "font_en": "Times New Roman",
+    "size": "三号",
+    "bold": false,
+    "align": "居中",
+    "line_spacing": 1.5,
+    "space_before": 24,
+    "space_after": 18
+  },
+  "heading2": {
+    "font_cn": "黑体",
+    "font_en": "Times New Roman",
+    "size": "四号",
+    "bold": false,
+    "align": "左对齐",
+    "line_spacing": 1.5,
+    "space_before": 12,
+    "space_after": 6
+  },
+  "heading3": {
+    "font_cn": "黑体",
+    "font_en": "Times New Roman",
+    "size": "小四",
+    "bold": false,
+    "align": "左对齐",
+    "line_spacing": 1.5,
+    "space_before": 6,
+    "space_after": 6
+  },
+  "heading4": {
+    "font_cn": "黑体",
+    "font_en": "Times New Roman",
+    "size": "小四",
+    "bold": false,
+    "align": "左对齐",
+    "line_spacing": 1.5,
+    "space_before": 0,
+    "space_after": 0
+  },
+  "title": {
+    "font_cn": "黑体",
+    "font_en": "Times New Roman",
+    "size": "三号",
+    "bold": false,
+    "align": "居中",
+    "line_spacing": 1.5,
+    "space_before": 24,
+    "space_after": 18,
+    "letter_spacing_two_chars": false
+  },
+  "title_abstract": {},
+  "title_en": {
+    "font_en": "Times New Roman",
+    "bold": true
+  },
+  "keywords": {
+    "label_bold": true,
+    "label_font_cn": "黑体",
+    "first_indent": 0,
+    "space_before": 12
+  },
+  "figure": {
+    "align": "居中",
+    "line_spacing": 1.0,
+    "space_before": 6,
+    "space_after": 0
+  },
+  "caption": {
+    "font_cn": "宋体",
+    "font_en": "Times New Roman",
+    "size": "五号",
+    "bold": false,
+    "align": "居中",
+    "line_spacing": 1.0,
+    "space_before": 0,
+    "space_after": 6,
+    "table_space_before": 6,
+    "table_space_after": 0,
+    "separator": "保持",
+    "space_after_word": false,
+    "gap_spaces": 1,
+    "use_fields": true
+  },
+  "table": {
+    "font_cn": "宋体",
+    "font_en": "Times New Roman",
+    "size": "五号",
+    "line_spacing": 1.0,
+    "align": "居中",
+    "three_line": true,
+    "outer_line_width": 1.5,
+    "header_line_width": 0.75,
+    "repeat_header": true
+  },
+  "table_note": {
+    "font_cn": "宋体",
+    "font_en": "Times New Roman",
+    "size": "小五",
+    "align": "左对齐",
+    "line_spacing": 1.0,
+    "space_before": 0,
+    "space_after": 6
+  },
+  "equation": {
+    "separator": "保持",
+    "brackets": "半角",
+    "line_spacing": 1.5,
+    "space_before": 6,
+    "space_after": 6
+  },
+  "references": {
+    "font_cn": "宋体",
+    "font_en": "Times New Roman",
+    "size": "五号",
+    "line_spacing": 1.5,
+    "hanging_indent": 2,
+    "align": "两端对齐"
+  },
+  "toc": {
+    "enabled": true,
+    "levels": 3,
+    "font_cn": "宋体",
+    "font_en": "Times New Roman",
+    "size": "小四",
+    "line_spacing": 1.5,
+    "heading1_bold": false,
+    "indent_step": 2
+  },
+  "toc1": {},
+  "toc2": {},
+  "toc3": {},
+  "toc4": {},
+  "header": {
+    "enabled": true,
+    "text": "保持原文",
+    "odd_pages": "同上",
+    "start_from": "前置部分",
+    "font_cn": "宋体",
+    "font_en": "Times New Roman",
+    "size": "五号",
+    "align": "居中",
+    "line_below": true
+  },
+  "footer": {
+    "font_cn": "宋体",
+    "font_en": "Times New Roman",
+    "size": "小五",
+    "align": "居中",
+    "format": "{page}",
+    "front_style": "小写罗马"
+  },
+  "footnote": {},
+  "structure": {
+    "chapter_start": "另起一页",
+    "front_title_start": "另起一页",
+    "heading_numbering": "自动",
+    "cross_references": true,
+    "remove_empty_paragraphs": true,
+    "shrink_wide_images": true,
+    "update_fields_on_open": true
+  }
+}

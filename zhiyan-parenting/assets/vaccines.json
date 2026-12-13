@@ -1,0 +1,40 @@
+{
+  "source": "国家疾控局、国家卫生健康委《关于印发国家免疫规划疫苗儿童免疫程序及说明（2026年版）的通知》（国疾控卫免发〔2026〕16号，2026-06-17）所附《国家免疫规划疫苗儿童免疫程序表（2026年版）》",
+  "url": "https://www.maiji.gov.cn/info/7671/625272.htm",
+  "checked": "2026-11-09",
+  "note": "表里的月龄、岁是可以接种这一剂的最小年龄（起始年龄）。日期按出生日期加整月算；那个月没有这一天的（如 1 月 31 日出生加 1 个月），顺延到下个月 1 日。只列 0～6 岁的；13 岁女孩的 HPV 疫苗不在本表。具体哪天打以接种门诊的通知为准。",
+  "options": {
+    "je": {"减毒": ["JE-L"], "灭活": ["JE-I"]},
+    "hepa": {"减毒": ["HepA-L"], "灭活": ["HepA-I"]}
+  },
+  "doses": [
+    {"code": "HepB-1", "name": "乙肝疫苗", "disease": "乙型病毒性肝炎", "dose": 1, "months": 0, "when": "出生时（出生后 24 小时内）"},
+    {"code": "BCG-1", "name": "卡介苗", "disease": "结核病", "dose": 1, "months": 0, "when": "出生时"},
+    {"code": "HepB-2", "name": "乙肝疫苗", "disease": "乙型病毒性肝炎", "dose": 2, "months": 1, "when": "1 月龄"},
+    {"code": "IPV-1", "name": "脊灰灭活疫苗", "disease": "脊髓灰质炎", "dose": 1, "months": 2, "when": "2 月龄"},
+    {"code": "DTaP-1", "name": "百白破疫苗", "disease": "百日咳、白喉、破伤风", "dose": 1, "months": 2, "when": "2 月龄"},
+    {"code": "IPV-2", "name": "脊灰灭活疫苗", "disease": "脊髓灰质炎", "dose": 2, "months": 3, "when": "3 月龄"},
+    {"code": "bOPV-3", "name": "脊灰减毒活疫苗", "disease": "脊髓灰质炎", "dose": 3, "months": 4, "when": "4 月龄"},
+    {"code": "DTaP-2", "name": "百白破疫苗", "disease": "百日咳、白喉、破伤风", "dose": 2, "months": 4, "when": "4 月龄"},
+    {"code": "HepB-3", "name": "乙肝疫苗", "disease": "乙型病毒性肝炎", "dose": 3, "months": 6, "when": "6 月龄"},
+    {"code": "DTaP-3", "name": "百白破疫苗", "disease": "百日咳、白喉、破伤风", "dose": 3, "months": 6, "when": "6 月龄"},
+    {"code": "MPSV-A-1", "name": "A 群流脑多糖疫苗", "disease": "流行性脑脊髓膜炎", "dose": 1, "months": 6, "when": "6 月龄"},
+    {"code": "MMR-1", "name": "麻腮风疫苗", "disease": "麻疹、风疹、流行性腮腺炎", "dose": 1, "months": 8, "when": "8 月龄"},
+    {"code": "JE-L-1", "name": "乙脑减毒活疫苗", "disease": "流行性乙型脑炎", "dose": 1, "months": 8, "when": "8 月龄", "option": "JE-L"},
+    {"code": "JE-I-1", "name": "乙脑灭活疫苗", "disease": "流行性乙型脑炎", "dose": 1, "months": 8, "when": "8 月龄", "option": "JE-I"},
+    {"code": "JE-I-2", "name": "乙脑灭活疫苗", "disease": "流行性乙型脑炎", "dose": 2, "months": 8, "days_after": "JE-I-1", "gap_days": 7, "when": "8 月龄，和第 1 剂间隔 7～10 天", "option": "JE-I"},
+    {"code": "MPSV-A-2", "name": "A 群流脑多糖疫苗", "disease": "流行性脑脊髓膜炎", "dose": 2, "months": 9, "when": "9 月龄"},
+    {"code": "DTaP-4", "name": "百白破疫苗", "disease": "百日咳、白喉、破伤风", "dose": 4, "months": 18, "when": "18 月龄"},
+    {"code": "MMR-2", "name": "麻腮风疫苗", "disease": "麻疹、风疹、流行性腮腺炎", "dose": 2, "months": 18, "when": "18 月龄"},
+    {"code": "HepA-L-1", "name": "甲肝减毒活疫苗", "disease": "甲型病毒性肝炎", "dose": 1, "months": 18, "when": "18 月龄", "option": "HepA-L"},
+    {"code": "HepA-I-1", "name": "甲肝灭活疫苗", "disease": "甲型病毒性肝炎", "dose": 1, "months": 18, "when": "18 月龄", "option": "HepA-I"},
+    {"code": "JE-L-2", "name": "乙脑减毒活疫苗", "disease": "流行性乙型脑炎", "dose": 2, "months": 24, "when": "2 岁", "option": "JE-L"},
+    {"code": "JE-I-3", "name": "乙脑灭活疫苗", "disease": "流行性乙型脑炎", "dose": 3, "months": 24, "when": "2 岁", "option": "JE-I"},
+    {"code": "HepA-I-2", "name": "甲肝灭活疫苗", "disease": "甲型病毒性肝炎", "dose": 2, "months": 24, "when": "2 岁", "option": "HepA-I"},
+    {"code": "MPSV-AC-3", "name": "A 群 C 群流脑多糖疫苗", "disease": "流行性脑脊髓膜炎", "dose": 3, "months": 36, "when": "3 岁"},
+    {"code": "bOPV-4", "name": "脊灰减毒活疫苗", "disease": "脊髓灰质炎", "dose": 4, "months": 48, "when": "4 岁"},
+    {"code": "DTaP-5", "name": "百白破疫苗", "disease": "百日咳、白喉、破伤风", "dose": 5, "months": 72, "when": "6 岁"},
+    {"code": "MPSV-AC-4", "name": "A 群 C 群流脑多糖疫苗", "disease": "流行性脑脊髓膜炎", "dose": 4, "months": 72, "when": "6 岁"},
+    {"code": "JE-I-4", "name": "乙脑灭活疫苗", "disease": "流行性乙型脑炎", "dose": 4, "months": 72, "when": "6 岁", "option": "JE-I"}
+  ]
+}

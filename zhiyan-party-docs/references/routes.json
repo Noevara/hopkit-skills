@@ -1,0 +1,7 @@
+[
+{"stage": "改稿", "need": "查错别字、病句、标点", "say": ["错别字", "病句", "校对", "润色"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "工作", "need": "年终总结、述职报告、个人总结", "say": ["年终总结", "述职", "个人总结", "工作总结"], "skill": "hopkit-work-summary", "key": "none"},
+{"stage": "上台", "need": "表态发言、竞聘演讲、党日活动讲话", "say": ["发言稿", "讲话稿", "竞聘", "表态发言"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "上台", "need": "党课、主题汇报的 PPT", "say": ["PPT", "幻灯片", "党课课件"], "skill": "hopkit-ppt-maker", "key": "none"},
+{"stage": "写作", "need": "通知、邮件、其他公文", "say": ["通知", "邮件", "公文", "请示"], "skill": "hopkit-writing-assistant", "key": "none"}
+]

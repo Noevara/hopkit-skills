@@ -1,0 +1,6 @@
+[
+{"stage": "作文", "need": "作文批改、作文辅导", "say": ["作文", "批改作文"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "出题", "need": "练习题、试卷排版", "say": ["出题", "组卷"], "skill": "hopkit-quiz-maker", "key": "none"},
+{"stage": "写诗", "need": "藏头诗、格律检查", "say": ["写诗", "藏头诗"], "skill": "hopkit-poem-writer", "key": "none"},
+{"stage": "教案", "need": "教案、说课稿", "say": ["教案", "说课稿"], "skill": "hopkit-lesson-plan", "key": "none"}
+]

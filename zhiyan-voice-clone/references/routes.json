@@ -1,0 +1,6 @@
+[
+{"stage": "克隆", "need": "用自己的声音配音、克隆声音", "say": ["克隆声音", "复刻声音", "我的声音", "声音克隆"], "skill": "hopkit-voiceover", "key": "all", "paid": "克隆和合成声音"},
+{"stage": "配音", "need": "普通文字转语音、多角色配音", "say": ["配音", "文字转语音", "多角色"], "skill": "hopkit-voiceover", "key": "all", "paid": "配音"},
+{"stage": "录音", "need": "录有声书、播客", "say": ["有声书", "播客", "录音"], "skill": "hopkit-audiobook", "key": "some", "free": "分章、认角色、估价", "paid": "配音"},
+{"stage": "视频", "need": "给视频配字幕和声音", "say": ["字幕", "视频配音"], "skill": "hopkit-video-subs", "key": "some", "free": "读字幕、烧字幕", "paid": "转字幕"}
+]

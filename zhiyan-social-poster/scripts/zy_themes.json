@@ -1,0 +1,55 @@
+{
+  "_说明": "自媒体技能共用的配色主题。源文件在 _shared/zy_themes.json，打包时复制进 scripts/ 里已有同名文件的技能。cover 是封面版式，crop 是 1:1 分享图从 2.35:1 封面的哪一侧裁。",
+  "themes": {
+    "classic": {
+      "label": "电光蓝·科技", "fit": "AI、科技、工具类", "cover": "grid", "crop": "center",
+      "ink": "#1D2129", "ink_2": "#4E5969", "ink_3": "#86909C",
+      "primary": "#1A6DFF", "primary_2": "#6FA3FF", "primary_soft": "#E8F0FF", "bg": "#F4F7FD", "line": "#E5EAF3",
+      "dark": "#1F2330", "dark_hl": "#8AB4FF",
+      "hero_bg": "radial-gradient(120% 90% at 20% 0%, #3D86FF 0%, #1A6DFF 45%, #0B3FAF 100%)",
+      "hero_fg": "#FFFFFF", "hero_accent": "#FFE066", "hero_grid": "rgba(255,255,255,.1)"
+    },
+    "paper": {
+      "label": "纸本·靛青", "fit": "读书、人文、长文", "cover": "paper", "crop": "left",
+      "ink": "#1C2333", "ink_2": "#4A5163", "ink_3": "#8A8F9C",
+      "primary": "#3451B2", "primary_2": "#8395D8", "primary_soft": "#E9ECF8", "bg": "#F7F5F0", "line": "#E7E2D8",
+      "dark": "#1F2433", "dark_hl": "#AFBDF2",
+      "hero_bg": "#F3EFE7", "hero_fg": "#1C2333", "hero_accent": "#3451B2", "hero_grid": "transparent"
+    },
+    "night": {
+      "label": "深空·紫蓝", "fit": "前沿科技、观点", "cover": "night", "crop": "center",
+      "ink": "#1D2129", "ink_2": "#4E5969", "ink_3": "#86909C",
+      "primary": "#4F5BD5", "primary_2": "#9AA3F0", "primary_soft": "#ECEDFB", "bg": "#F5F6FA", "line": "#E4E6F0",
+      "dark": "#141826", "dark_hl": "#A9B2FF",
+      "hero_bg": "radial-gradient(60% 45% at 15% 5%, rgba(99,102,241,.55), transparent 70%), radial-gradient(55% 40% at 95% 100%, rgba(20,184,166,.35), transparent 70%), #0B1020",
+      "hero_fg": "#FFFFFF", "hero_accent": "#A9B2FF", "hero_grid": "rgba(255,255,255,.05)"
+    },
+    "mist": {
+      "label": "雾蓝·沉稳", "fit": "职场、行业分析", "cover": "mist", "crop": "left",
+      "ink": "#1B2633", "ink_2": "#4B5869", "ink_3": "#8793A1",
+      "primary": "#2D5B8A", "primary_2": "#86A8CB", "primary_soft": "#E6EEF6", "bg": "#F3F6F9", "line": "#E1E8EF",
+      "dark": "#1E2B3A", "dark_hl": "#9CC3EA",
+      "hero_bg": "linear-gradient(160deg, #345F8C 0%, #1F3C5C 100%)",
+      "hero_fg": "#FFFFFF", "hero_accent": "#BFD8F2", "hero_grid": "transparent"
+    },
+    "teal": {
+      "label": "青瓷·学术", "fit": "科研、读博、学术方法", "cover": "teal", "crop": "left",
+      "ink": "#18272A", "ink_2": "#46585A", "ink_3": "#869395",
+      "primary": "#0F766E", "primary_2": "#62B5AA", "primary_soft": "#E2F2EF", "bg": "#F3F7F6", "line": "#DFE9E6",
+      "dark": "#14302C", "dark_hl": "#86DDCF",
+      "hero_bg": "#EEF5F3", "hero_fg": "#18272A", "hero_accent": "#0F766E", "hero_grid": "transparent"
+    },
+    "warm": {
+      "label": "暖橙·活力", "fit": "生活、成长、个人故事", "cover": "warm", "crop": "center",
+      "ink": "#211A16", "ink_2": "#5C534D", "ink_3": "#9A908A",
+      "primary": "#E4600F", "primary_2": "#F6A66B", "primary_soft": "#FDEDE2", "bg": "#FBF6F2", "line": "#F0E4DA",
+      "dark": "#2A2320", "dark_hl": "#FFB27A",
+      "hero_bg": "linear-gradient(165deg, #FFE7D4 0%, #FFCFAE 100%)",
+      "hero_fg": "#211A16", "hero_accent": "#E4600F", "hero_grid": "transparent"
+    }
+  },
+  "fonts": {
+    "sans": "黑体（无衬线，清爽，适合大多数内容）",
+    "serif": "宋体（衬线，书卷气，适合读书、人文、长文）"
+  }
+}

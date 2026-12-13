@@ -1,0 +1,6 @@
+[
+{"stage": "作文", "need": "版块里要写的读后感、小作文，先列提纲、改一改", "say": ["作文", "读后感"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "海报", "need": "节日海报、电子版手抄报效果图（彩色成品图）", "say": ["节日海报", "电子手抄报"], "skill": "hopkit-festival-poster", "key": "none"},
+{"stage": "春联", "need": "春节手抄报配一副春联", "say": ["春联", "对联"], "skill": "hopkit-spring-couplet", "key": "none"},
+{"stage": "绘本", "need": "画成小绘本、连环画", "say": ["绘本", "连环画"], "skill": "hopkit-picture-book", "key": "none"}
+]

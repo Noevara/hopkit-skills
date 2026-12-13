@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "纸质条款、保单拍照或截图识别成条款要点表", "say": ["条款照片", "保单照片", "拍照", "截图", "识别表格", "图片转表格", "扫描件", "OCR", "PDF 转表格"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别条款和保单"},
+{"stage": "整理表", "need": "条款表加公式、按险种做透视、几份对比表合并成一张", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "汇总表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"},
+{"stage": "做汇报", "need": "条款对比结论做成给家人或团队看的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "对比报告", "条款汇报", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

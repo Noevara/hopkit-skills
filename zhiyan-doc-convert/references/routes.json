@@ -1,0 +1,5 @@
+[
+{"stage": "翻译", "need": "转出来的 Markdown 或原文档要译成英文、做中英对照", "say": ["翻译", "译成", "英文版", "中英对照", "双语", "translate"], "skill": "hopkit-doc-translate", "key": "none", "free": "本机拆段、按原排版填回，翻译由 AI 做，不用 Key"},
+{"stage": "转成表", "need": "PDF、截图、扫描件里的表格要抽成 Excel，扫描件先做 OCR", "say": ["表格识别", "识别表格", "扫描件", "图片转表格", "PDF 转 Excel", "OCR"], "skill": "hopkit-table-scan", "key": "some", "free": "电子版 PDF 里的表格直接抽成 Excel，不联网、不用 Key", "paid": "拍照、扫描件的 OCR 识别，约 ¥0.01 一张，先报价"},
+{"stage": "出正式文档", "need": "转出来的文字或乱格式的 Word 要排成规范文档、加目录页码", "say": ["排版", "统一字体", "加目录", "页码", "规范文档", "word 格式"], "skill": "hopkit-word-format", "key": "none", "free": "本机排版，不用 Key"}
+]

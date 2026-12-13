@@ -1,0 +1,6 @@
+[
+{"stage": "绘本", "need": "做成绘本、带拼音", "say": ["绘本", "拼音"], "skill": "hopkit-picture-book", "key": "none"},
+{"stage": "育儿", "need": "睡眠、情绪、育儿问题", "say": ["育儿", "哄睡"], "skill": "hopkit-parenting-coach", "key": "none"},
+{"stage": "续写", "need": "续写、扩写", "say": ["续写", "扩写"], "skill": "hopkit-continue-write", "key": "none"},
+{"stage": "手抄报", "need": "手抄报、黑板报", "say": ["手抄报"], "skill": "hopkit-handwritten-paper", "key": "none"}
+]

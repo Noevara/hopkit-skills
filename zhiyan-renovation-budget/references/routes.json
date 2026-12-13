@@ -1,0 +1,6 @@
+[
+{"stage": "做汇报", "need": "把装修预算做成给家人、合伙人看的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "ppt", "汇报", "演示", "幻灯片", "装修方案"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "装修效果图、风格示意图、配色参考", "say": ["效果图", "配图", "示意图", "配色", "风格图", "信息图", "渲染"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成效果图和风格示意图"},
+{"stage": "识别报价", "need": "把装修公司报价单的截图或 PDF 转成能对量的表", "say": ["报价单", "截图", "PDF", "pdf", "识别", "扫描", "转表格", "OCR", "对量"], "skill": "hopkit-table-scan", "key": "all", "paid": "AI 识别报价单截图 / PDF 里的项目和单价"},
+{"stage": "整理表", "need": "给报价单加公式、多份报价合并对比", "say": ["Excel 公式", "公式", "合并表格", "对比表", "透视表", "excel"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机写公式、合并对比"}
+]

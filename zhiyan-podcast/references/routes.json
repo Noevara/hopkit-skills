@@ -1,0 +1,6 @@
+[
+{"stage": "有声书", "need": "小说做成有声书", "say": ["有声书", "小说配音"], "skill": "hopkit-audiobook", "key": "none"},
+{"stage": "声音", "need": "AI 配音、用自己的声音配音", "say": ["配音", "我的声音", "声音克隆"], "skill": "hopkit-voiceover", "key": "some", "paid": "配音、声音克隆"},
+{"stage": "短视频", "need": "短视频口播稿、分镜", "say": ["短视频脚本", "分镜"], "skill": "hopkit-video-script", "key": "none"},
+{"stage": "逐字稿", "need": "采访录音整理成逐字稿", "say": ["逐字稿", "录音转文字", "采访稿"], "skill": "hopkit-interview", "key": "some", "free": "已有文字稿整理成逐字稿", "paid": "录音转文字"}
+]

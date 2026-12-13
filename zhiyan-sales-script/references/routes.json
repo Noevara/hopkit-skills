@@ -1,0 +1,8 @@
+[
+{"stage": "朋友圈", "need": "朋友圈文案、发圈计划", "say": ["朋友圈", "发圈"], "skill": "hopkit-moments-copy", "key": "none"},
+{"stage": "商品文案", "need": "商品详情页、卖点", "say": ["详情页", "卖点"], "skill": "hopkit-product-copy", "key": "none"},
+{"stage": "直播", "need": "直播带货话术、流程", "say": ["直播话术", "直播脚本"], "skill": "hopkit-live-script", "key": "none"},
+{"stage": "商务邮件", "need": "报价、跟进的商务邮件", "say": ["报价邮件", "跟进邮件"], "skill": "hopkit-biz-email", "key": "none"},
+{"stage": "合同", "need": "合同、收条", "say": ["合同", "收条"], "skill": "hopkit-contract-draft", "key": "none"},
+{"stage": "社群", "need": "客户微信群、群规、社群活动", "say": ["社群", "微信群"], "skill": "hopkit-community-ops", "key": "none"}
+]

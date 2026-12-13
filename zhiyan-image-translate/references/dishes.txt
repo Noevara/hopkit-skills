@@ -1,0 +1,237 @@
+# 常见中餐菜名英文译法（整菜名）。一行一条：中文<TAB>English。可以自己往后加，同名以后加的为准。
+宫保鸡丁	Kung Pao Chicken
+鱼香肉丝	Yu-Shiang Shredded Pork
+麻婆豆腐	Mapo Tofu
+回锅肉	Twice-Cooked Pork
+红烧肉	Braised Pork Belly in Brown Sauce
+东坡肉	Dongpo Braised Pork
+糖醋里脊	Sweet and Sour Pork Tenderloin
+糖醋排骨	Sweet and Sour Spare Ribs
+锅包肉	Guobao Pork (Crispy Sweet and Sour Pork)
+京酱肉丝	Shredded Pork in Sweet Bean Sauce
+木须肉	Moo Shu Pork
+青椒肉丝	Shredded Pork with Green Pepper
+农家小炒肉	Farmhouse Stir-Fried Pork with Chili
+小炒肉	Stir-Fried Pork with Chili
+小炒黄牛肉	Stir-Fried Beef with Chili
+梅菜扣肉	Steamed Pork Belly with Preserved Vegetables
+粉蒸肉	Steamed Pork with Rice Flour
+狮子头	Braised Pork Meatballs (Lion's Head)
+红烧狮子头	Braised Pork Meatballs in Brown Sauce
+蒜泥白肉	Sliced Pork with Garlic Sauce
+水煮肉片	Poached Sliced Pork in Hot Chili Oil
+水煮牛肉	Poached Sliced Beef in Hot Chili Oil
+水煮鱼	Poached Fish in Hot Chili Oil
+酸菜鱼	Fish with Pickled Mustard Greens
+毛血旺	Spicy Duck Blood Stew (Mao Xue Wang)
+辣子鸡	Spicy Chicken with Dried Chili
+口水鸡	Mouth-Watering Chicken (Chicken in Chili Oil)
+白切鸡	Poached Chicken
+白斩鸡	Poached Chicken
+三杯鸡	Three-Cup Chicken
+大盘鸡	Big Plate Chicken
+黄焖鸡	Braised Chicken
+黄焖鸡米饭	Braised Chicken with Rice
+可乐鸡翅	Coca-Cola Chicken Wings
+盐焗鸡	Salt-Baked Chicken
+叫花鸡	Beggar's Chicken
+啤酒鸭	Braised Duck with Beer
+北京烤鸭	Peking Roast Duck
+烤鸭	Roast Duck
+盐水鸭	Salted Duck
+樟茶鸭	Tea-Smoked Duck
+地三鲜	Sautéed Potato, Green Pepper and Eggplant
+西红柿炒鸡蛋	Scrambled Eggs with Tomatoes
+番茄炒蛋	Scrambled Eggs with Tomatoes
+西红柿炒蛋	Scrambled Eggs with Tomatoes
+番茄鸡蛋面	Tomato and Egg Noodles
+西红柿鸡蛋面	Tomato and Egg Noodles
+鱼香茄子	Yu-Shiang Eggplant
+红烧茄子	Braised Eggplant
+干煸四季豆	Dry-Fried Green Beans
+干煸豆角	Dry-Fried Green Beans
+手撕包菜	Hand-Torn Cabbage Stir-Fry
+酸辣土豆丝	Hot and Sour Shredded Potatoes
+醋溜白菜	Sautéed Chinese Cabbage with Vinegar
+蒜蓉西兰花	Broccoli with Garlic
+清炒时蔬	Stir-Fried Seasonal Vegetables
+蚝油生菜	Lettuce with Oyster Sauce
+家常豆腐	Home-Style Tofu
+皮蛋豆腐	Tofu with Preserved Eggs
+铁板豆腐	Sizzling Tofu
+清蒸鲈鱼	Steamed Sea Bass
+清蒸鱼	Steamed Fish
+红烧鱼	Braised Fish in Brown Sauce
+剁椒鱼头	Steamed Fish Head with Diced Hot Red Peppers
+松鼠桂鱼	Squirrel-Shaped Mandarin Fish
+松鼠鳜鱼	Squirrel-Shaped Mandarin Fish
+西湖醋鱼	West Lake Fish in Vinegar Sauce
+油焖大虾	Braised Prawns
+白灼虾	Blanched Shrimp
+油爆虾	Quick-Fried Shrimp
+麻辣小龙虾	Spicy Crayfish
+十三香小龙虾	Thirteen-Spice Crayfish
+小龙虾	Crayfish
+蒜蓉粉丝蒸扇贝	Steamed Scallops with Garlic and Vermicelli
+辣炒花蛤	Stir-Fried Clams with Chili
+葱爆羊肉	Stir-Fried Lamb with Scallion
+手抓羊肉	Hand-Pulled Mutton
+羊肉串	Lamb Kebabs
+烤羊肉串	Lamb Kebabs
+黑椒牛柳	Beef Tenderloin with Black Pepper
+番茄牛腩	Braised Beef Brisket with Tomatoes
+土豆烧牛肉	Braised Beef with Potatoes
+夫妻肺片	Sliced Beef and Ox Tongue in Chili Sauce
+酱牛肉	Braised Beef with Soy Sauce
+蚂蚁上树	Sautéed Vermicelli with Minced Pork
+鸡蛋羹	Steamed Egg Custard
+蒸蛋	Steamed Egg Custard
+猪肉炖粉条	Stewed Pork with Vermicelli
+小鸡炖蘑菇	Stewed Chicken with Mushrooms
+铁锅炖	Iron Pot Stew
+麻辣香锅	Spicy Stir-Fried Pot (Mala Xiang Guo)
+麻辣烫	Malatang (Spicy Hot Pot Soup)
+冒菜	Maocai (Spicy Simmered Dish)
+串串香	Skewers in Spicy Broth (Chuan Chuan Xiang)
+火锅	Hot Pot
+鸳鸯锅	Twin-Flavor Hot Pot
+清汤锅底	Clear Broth Soup Base
+麻辣锅底	Spicy Soup Base
+番茄锅底	Tomato Soup Base
+菌汤锅底	Mushroom Soup Base
+毛肚	Beef Tripe
+鸭肠	Duck Intestines
+黄喉	Beef Aorta
+肥牛	Sliced Fatty Beef
+肥羊	Sliced Lamb
+虾滑	Shrimp Paste
+午餐肉	Luncheon Meat
+鱼丸	Fish Balls
+牛肉丸	Beef Balls
+豆腐皮	Tofu Skin
+腐竹	Dried Tofu Sticks
+宽粉	Wide Glass Noodles
+拍黄瓜	Smashed Cucumber Salad
+凉拌黄瓜	Cucumber Salad
+凉拌木耳	Black Fungus Salad
+皮蛋	Preserved Eggs
+凉皮	Cold Skin Noodles (Liangpi)
+花生米	Fried Peanuts
+油炸花生米	Fried Peanuts
+老醋花生	Peanuts in Aged Vinegar
+卤味拼盘	Assorted Braised Meats
+凉拌三丝	Shredded Vegetable Salad
+糖拌西红柿	Sugared Tomatoes
+米饭	Steamed Rice
+白米饭	Steamed Rice
+炒饭	Fried Rice
+蛋炒饭	Egg Fried Rice
+扬州炒饭	Yangzhou Fried Rice
+炒面	Chow Mein (Fried Noodles)
+炒河粉	Stir-Fried Rice Noodles
+干炒牛河	Stir-Fried Rice Noodles with Beef
+牛肉面	Beef Noodles
+兰州拉面	Lanzhou Hand-Pulled Noodles
+拉面	Hand-Pulled Noodles
+刀削面	Knife-Cut Noodles
+担担面	Dan Dan Noodles
+炸酱面	Noodles with Soybean Paste (Zhajiang Mian)
+热干面	Hot Dry Noodles
+重庆小面	Chongqing Spicy Noodles
+阳春面	Plain Noodle Soup
+油泼面	Hot Oil Noodles
+臊子面	Saozi Noodles
+凉面	Cold Noodles
+酸辣粉	Hot and Sour Glass Noodles
+米线	Rice Noodles
+过桥米线	Crossing-the-Bridge Rice Noodles
+螺蛳粉	Liuzhou River Snail Rice Noodles
+桂林米粉	Guilin Rice Noodles
+肠粉	Rice Noodle Rolls
+饺子	Dumplings
+水饺	Boiled Dumplings
+蒸饺	Steamed Dumplings
+煎饺	Pan-Fried Dumplings
+锅贴	Pot Stickers
+馄饨	Wontons
+云吞	Wontons
+抄手	Sichuan Wontons
+红油抄手	Wontons in Chili Oil
+包子	Steamed Buns
+小笼包	Xiaolongbao (Soup Dumplings)
+生煎包	Pan-Fried Buns
+肉包	Pork Bun
+菜包	Vegetable Bun
+馒头	Steamed Bun (Mantou)
+花卷	Steamed Twisted Roll
+烧卖	Shumai
+葱油饼	Scallion Pancake
+手抓饼	Hand-Pulled Pancake
+煎饼果子	Jianbing (Chinese Crepe)
+肉夹馍	Roujiamo (Chinese Burger)
+油条	Fried Dough Sticks
+豆浆	Soy Milk
+白粥	Plain Congee
+皮蛋瘦肉粥	Congee with Preserved Egg and Pork
+小米粥	Millet Congee
+八宝粥	Eight-Treasure Congee
+茶叶蛋	Tea Eggs
+春卷	Spring Rolls
+酸辣汤	Hot and Sour Soup
+西红柿鸡蛋汤	Tomato and Egg Soup
+番茄蛋汤	Tomato and Egg Soup
+紫菜蛋花汤	Seaweed and Egg Soup
+玉米排骨汤	Pork Rib and Corn Soup
+冬瓜排骨汤	Pork Rib and Winter Melon Soup
+老鸭汤	Old Duck Soup
+罗宋汤	Borscht
+例汤	Soup of the Day
+酸梅汤	Sour Plum Drink
+柠檬水	Lemon Water
+柠檬茶	Lemon Tea
+奶茶	Milk Tea
+珍珠奶茶	Bubble Tea
+绿茶	Green Tea
+红茶	Black Tea
+菊花茶	Chrysanthemum Tea
+大麦茶	Barley Tea
+可乐	Coke
+雪碧	Sprite
+橙汁	Orange Juice
+鲜榨橙汁	Freshly Squeezed Orange Juice
+椰汁	Coconut Milk
+王老吉	Herbal Tea (Wong Lo Kat)
+啤酒	Beer
+白酒	Baijiu (Chinese Liquor)
+红酒	Red Wine
+矿泉水	Mineral Water
+双皮奶	Double-Layer Milk Pudding
+杨枝甘露	Mango Pomelo Sago
+芒果布丁	Mango Pudding
+红豆沙	Red Bean Soup
+银耳汤	Snow Fungus Soup
+汤圆	Tangyuan (Glutinous Rice Balls)
+冰粉	Ice Jelly
+龟苓膏	Herbal Jelly
+拔丝地瓜	Candied Sweet Potatoes
+麻团	Sesame Balls
+烤串	Barbecue Skewers
+烤馒头片	Grilled Bun Slices
+叉烧	Char Siu (Barbecued Pork)
+烧鹅	Roast Goose
+烧鸭	Roast Duck
+虾饺	Har Gow (Shrimp Dumplings)
+凤爪	Chicken Feet
+豉汁排骨	Steamed Spare Ribs with Black Bean Sauce
+煲仔饭	Claypot Rice
+菠萝包	Pineapple Bun
+蛋挞	Egg Tart
+臭豆腐	Stinky Tofu
+卤肉饭	Braised Pork Rice
+咖喱鸡饭	Chicken Curry Rice
+盖浇饭	Rice with Toppings
+鸡排饭	Chicken Cutlet Rice
+猪脚饭	Braised Pork Knuckle Rice
+鸭血粉丝汤	Duck Blood and Vermicelli Soup
+胡辣汤	Hu La Tang (Spicy Pepper Soup)
+羊肉泡馍	Mutton Soup with Bread

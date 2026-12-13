@@ -1,0 +1,10 @@
+[
+{"stage": "润色", "need": "整篇英文论文润色、改语法", "say": ["英文润色", "论文润色", "SCI 润色"], "skill": "hopkit-paper-polish", "key": "all"},
+{"stage": "翻译", "need": "整篇外文论文翻译成中文", "say": ["论文翻译", "PDF 翻译", "文献翻译"], "skill": "hopkit-paper-translate", "key": "all"},
+{"stage": "排版", "need": "毕业论文按学校格式排版", "say": ["毕业论文排版", "论文格式"], "skill": "hopkit-thesis-format", "key": "none"},
+{"stage": "投稿", "need": "投稿信、催审、给编辑写英文邮件", "say": ["投稿信", "Cover Letter", "英文邮件"], "skill": "hopkit-academic-email", "key": "none"},
+{"stage": "查重", "need": "降 AI 率、去 AI 味", "say": ["降 AI 率", "降AIGC"], "skill": "hopkit-de-aigc", "key": "none"},
+{"stage": "综述", "need": "写文献综述", "say": ["文献综述", "综述"], "skill": "hopkit-lit-review", "key": "none"},
+{"stage": "海报", "need": "学术会议海报", "say": ["学术海报", "会议海报"], "skill": "hopkit-poster", "key": "none"},
+{"stage": "论文", "need": "选题到投稿的其他论文问题", "say": ["论文", "写论文"], "skill": "hopkit-academic-assistant", "key": "some"}
+]

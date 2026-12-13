@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "把评委手写的纸质评分表、扫描件批量识别成评分表", "say": ["纸质评分表", "手写评分表", "评分表照片", "扫描件", "识别表格", "图片转表格", "OCR", "拍照识别"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别纸质评分表和扫描件，按量扣费"},
+{"stage": "做汇报", "need": "把评标结果、排名和偏离分析做成评审会汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "幻灯片", "评审会", "定标会", "评标汇报", "领导汇报"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "多位评委的评分表合并成一张、加公式、做透视", "say": ["合并表格", "多表合并", "Excel 公式", "公式", "透视表", "透视", "表格合并"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机处理 Excel，不用 Key"}
+]

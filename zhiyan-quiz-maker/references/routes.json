@@ -1,0 +1,7 @@
+[
+{"stage": "备课", "need": "写教案、课件、整门课的习题", "say": ["教案", "课件", "备课", "教学大纲", "PPT"], "skill": "hopkit-teaching", "key": "some"},
+{"stage": "考后", "need": "试卷分析、成绩分析、错题本", "say": ["试卷分析", "成绩分析", "错题", "讲评", "错题本"], "skill": "hopkit-homework-review", "key": "some"},
+{"stage": "期末", "need": "写学生评语", "say": ["评语", "期末评语", "操行评语"], "skill": "hopkit-teacher-comment", "key": "none"},
+{"stage": "备考", "need": "考研、考公、考证的复习计划", "say": ["备考", "复习计划", "考研", "考公", "教资"], "skill": "hopkit-exam-prep", "key": "some"},
+{"stage": "文档", "need": "PDF 合并、转 Word、加水印", "say": ["PDF", "合并", "转Word", "水印"], "skill": "hopkit-pdf-tools", "key": "none"}
+]

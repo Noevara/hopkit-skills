@@ -1,0 +1,7 @@
+[
+{"stage": "歌", "need": "把歌词做成带人声的歌", "say": ["做成歌", "唱出来", "配曲", "作曲"], "skill": "hopkit-song-writer", "key": "some", "free": "歌词模板、查押韵", "paid": "歌词做成歌"},
+{"stage": "声音", "need": "只要一段背景音乐", "say": ["背景音乐", "纯音乐", "配乐", "bgm"], "skill": "hopkit-bgm", "key": "all", "paid": "背景音乐"},
+{"stage": "图片", "need": "歌词配图、做歌曲封面", "say": ["封面", "歌词卡片", "配图"], "skill": "hopkit-cover-card", "key": "some", "free": "按卡片文字排版出图", "paid": "AI 背景图"},
+{"stage": "祝福", "need": "生日、节日祝福语和贺卡", "say": ["祝福语", "贺卡", "生日祝福"], "skill": "hopkit-greetings", "key": "none"},
+{"stage": "儿歌", "need": "给小朋友的儿歌", "say": ["儿歌", "童谣"], "skill": "hopkit-kids-song", "key": "none"}
+]

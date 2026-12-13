@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "聊天截图、工单截图批量识别成会话明细", "say": ["聊天截图", "会话截图", "聊天记录截图", "识别表格", "图片转表格", "扫描件", "OCR", "工单截图"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别聊天和工单截图"},
+{"stage": "做汇报", "need": "质检结果、坐席排名和问题分布做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "月报", "质检报告", "坐席排名", "问题分布", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "质检明细加公式、按周按月做透视", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格清洗", "周报", "汇总表"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"}
+]

@@ -1,0 +1,8 @@
+[
+{"stage": "英语", "need": "单词听写、生字听写、听写音频", "say": ["听写", "默写", "单词听写", "报听写", "田字格"], "skill": "hopkit-dictation", "key": "some", "free": "听写纸、批改、错题本", "paid": "听写音频、拍照识别"},
+{"stage": "英语", "need": "背单词计划、单词卡片", "say": ["背单词", "单词卡片", "艾宾浩斯", "单词本", "四六级单词", "考研单词"], "skill": "hopkit-vocab", "key": "none"},
+{"stage": "英语", "need": "考试复习计划、刷题安排", "say": ["复习计划", "备考", "考前冲刺", "刷题计划"], "skill": "hopkit-exam-prep", "key": "none"},
+{"stage": "作业", "need": "拍照批改作业、整理错题本", "say": ["试卷", "错题", "作业照片", "月考", "同类题"], "skill": "hopkit-homework-review", "key": "some", "free": "错题本、薄弱点", "paid": "照片识别"},
+{"stage": "声音", "need": "短视频、课件配音，出字幕", "say": ["配音", "口播", "旁白", "声音克隆", "有声书"], "skill": "hopkit-voiceover", "key": "all"},
+{"stage": "声音", "need": "视频加字幕、剪口播", "say": ["字幕", "视频字幕", "加字幕", "srt", "视频转文字"], "skill": "hopkit-video-subs", "key": "some", "free": "按字幕剪辑、烧字幕", "paid": "语音转字幕"}
+]

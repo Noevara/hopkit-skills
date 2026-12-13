@@ -1,0 +1,101 @@
+{
+  "size": "A0",
+  "orientation": "竖版",
+  "title": "PEAI 表面钝化提升反式钙钛矿太阳能电池效率：浓度窗口与统计验证",
+  "authors": [{"name": "王雨萌", "aff": [1], "corresponding": true}],
+  "affiliations": ["示例大学 材料科学与工程学院"],
+  "contact": "通讯作者：王雨萌（wangyumeng@example.edu.cn）",
+  "theme": "深蓝",
+  "materials": "../课题文件夹",
+  "date": "2026-10-09",
+  "sections": [
+    {
+      "title": "研究背景",
+      "column": 1,
+      "blocks": [
+        {"type": "bullets", "items": [
+          {"text": "反式钙钛矿电池的表面缺陷（未配位 Pb、卤素空位）带来非辐射复合与离子迁移，限制效率与稳定性", "source": "阅读笔记/笔记-Zhang2025-钝化策略.md"},
+          {"text": "Zhang 2025：PEAI 表面钝化，2 mg/mL 处理组 PCE 从 22.1% 提至 23.4%，TRPL 寿命翻倍；过量（5 mg/mL）生成绝缘 2D 层，反而拉低 FF", "source": "阅读笔记/笔记-Zhang2025-钝化策略.md"},
+          {"text": "Chen 2025：埋底界面应力释放后 Voc 平均 +18 mV，表面与埋底两类界面需分开评价", "source": "阅读笔记/笔记-Chen2025-埋底界面.md"},
+          {"text": "Liu 2024：SAM 功函数可调 0.4 eV，但成膜不佳时器件统计方差显著变大——**要看统计分布，不只看冠军器件**", "source": "阅读笔记/笔记-Liu2024-SAM自组装单分子层.md"}
+        ]},
+        {"type": "highlight", "text": "本工作：在反式器件上比较 1 / 2 / 3 mg/mL 三个 PEAI 浓度，每组 5～6 片器件做统计"}
+      ]
+    },
+    {
+      "title": "实验方法",
+      "blocks": [
+        {"type": "image", "image": "器件结构示意图.png", "caption": "反式器件结构与 PEAI 钝化层位置", "schematic": true},
+        {"type": "bullets", "items": [
+          {"text": "**基底**：ITO 依次经去离子水、丙酮、异丙醇超声各 15 min，紫外臭氧处理 20 min", "source": "论文草稿/chapter3_draft.docx"},
+          {"text": "**SAM 空穴传输层**：0.5 mg/mL 乙醇溶液，3000 rpm 旋涂 30 s，100 ℃ 退火 10 min", "source": "论文草稿/chapter3_draft.docx"},
+          {"text": "**钙钛矿层**：1.5 M 前驱体液，一步反溶剂法（1000 rpm 10 s + 5000 rpm 30 s，第 15 s 滴加氯苯 150 μL），100 ℃ 退火 30 min", "source": "论文草稿/chapter3_draft.docx"},
+          {"text": "**PEAI 钝化**：PEAI/IPA 溶液 1、2、3 mg/mL，5000 rpm 旋涂 30 s，100 ℃ 退火 5 min", "source": "论文草稿/chapter3_draft.docx"},
+          {"text": "**测试**：AM 1.5G 标准光照下测 J–V（扫描范围 −0.1–1.25 V），共 24 片器件", "source": ["论文草稿/chapter3_draft.docx", "数据/batch3_results.csv"]}
+        ]}
+      ]
+    },
+    {
+      "title": "结果一：PEAI 浓度与效率",
+      "column": 2,
+      "blocks": [
+        {"type": "chart", "caption": "不同 PEAI 浓度下器件的 PCE", "height_ratio": 0.75,
+         "chart": {"data": "数据/batch3_results.csv", "type": "bar", "x": "组别", "y": "PCE(%)", "error": "sd", "y_min": 18, "baseline": "对照"}},
+        {"type": "highlight", "text": "2 mg/mL 组平均 PCE 22.99%，比对照组（20.61%）高 2.39 个百分点，相对提升 11.58%", "source": "计算记录.md"},
+        {"type": "chart", "caption": "每片器件的 PCE 与 Voc", "height_ratio": 0.7,
+         "chart": {"data": "数据/batch3_results.csv", "type": "scatter", "x": "Voc(V)", "y": "PCE(%)", "x_title": "Voc (V)", "y_title": "PCE (%)"}},
+        {"type": "text", "text": "B3-08、B3-14 两片为 9/24 手套箱水氧超标当天制备，按实验记录剔除，未计入统计。", "source": "数据/batch3_results.csv"}
+      ]
+    },
+    {
+      "title": "结果二：各项光伏参数",
+      "column": 3,
+      "blocks": [
+        {"type": "table", "caption": "各组光伏参数（均值 ± 标准差）",
+         "columns": ["组别", "n", "PCE (%)", "Voc (V)", "FF (%)"],
+         "rows": [
+           ["对照",     "6", "20.61 ± 0.55", "1.138 ± 0.012", "77.32 ± 0.52"],
+           ["PEAI-1mg", "5", "21.06 ± 0.78", "1.149 ± 0.019", "78.80 ± 1.46"],
+           ["PEAI-2mg", "5", "22.99 ± 0.22", "1.165 ± 0.010", "79.98 ± 1.45"],
+           ["PEAI-3mg", "6", "21.59 ± 0.56", "1.145 ± 0.019", "78.57 ± 0.66"]
+         ], "source": "计算记录.md"},
+        {"type": "chart", "caption": "各组开路电压 Voc", "height_ratio": 0.7,
+         "chart": {"data": "数据/batch3_results.csv", "type": "bar", "x": "组别", "y": "Voc(V)", "error": "sd", "y_min": 1.05, "baseline": "对照"}},
+        {"type": "chart", "caption": "各组填充因子 FF", "height_ratio": 0.7,
+         "chart": {"data": "数据/batch3_results.csv", "type": "bar", "x": "组别", "y": "FF(%)", "error": "sd", "y_min": 70, "baseline": "对照"}},
+        {"type": "bullets", "items": [
+          {"text": "**Voc**：2 mg/mL 组 1.165 V，比对照高 0.028 V", "source": "计算记录.md"},
+          {"text": "**Jsc**：2 mg/mL 组 24.68 mA/cm²，相对对照提升 5.29%", "source": "计算记录.md"},
+          {"text": "**FF**：三个钝化组均高于对照，2 mg/mL 组最高（79.98%）", "source": "计算记录.md"},
+          {"text": "2 mg/mL 组 PCE 标准差最小（0.22），批内一致性最好", "source": "计算记录.md"}
+        ]},
+        {"type": "highlight", "text": "2 mg/mL 组的 Voc、Jsc、FF 三项均为各组最高", "source": "计算记录.md"}
+      ]
+    },
+    {
+      "title": "结论与展望",
+      "column": 2,
+      "blocks": [
+        {"type": "bullets", "items": [
+          {"text": "PEAI 表面钝化在 1～3 mg/mL 内均提高了平均 PCE，**2 mg/mL 最优**，与 Zhang 2025 报道的浓度窗口一致", "source": ["计算记录.md", "阅读笔记/笔记-Zhang2025-钝化策略.md"]},
+          {"text": "提升同时体现在 Voc、Jsc 和 FF 上", "source": "计算记录.md"},
+          {"text": "3 mg/mL 组 PCE 回落到 21.59%，是否与过量钝化有关，还需要表征确认", "source": "计算记录.md"},
+          {"text": "下一步：补做 PL/TRPL 与 GIWAXS 表征；增加样本量，验证 2 mg/mL 结果的重复性", "source": "论文草稿/chapter3_draft.docx"}
+        ]}
+      ]
+    }
+  ],
+  "footer": {
+    "references": [
+      "Zhang Y. et al. Ammonium halide surface passivation for stable perovskite solar cells. 2025.",
+      "Chen J. et al. Buried interface strain and dark defects in inverted perovskite solar cells. 2025.",
+      "Liu H. et al. Self-assembled monolayer hole-transport layers with tunable interfacial dipoles. 2024."
+    ],
+    "acknowledgments": "感谢课题组老师和同学在器件制备与测试中的帮助。"
+  },
+  "notes": [
+    "开场 30 秒：一句话说清做了什么——PEAI 表面钝化，比较三个浓度，2 mg/mL 最优",
+    "指着图 1 讲：纵轴从 18% 开始，差值看数字（+2.39 个百分点），不要只看柱子高度",
+    "被问到剔除：B3-08、B3-14 是手套箱水氧超标当天做的，实验记录里写明了"
+  ]
+}

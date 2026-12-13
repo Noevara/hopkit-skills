@@ -1,0 +1,6 @@
+[
+{"stage": "成片", "need": "把画面和配音合成白板动画", "say": ["合成视频", "做成动画", "出片"], "skill": "hopkit-slides-video", "key": "all", "paid": "合成视频"},
+{"stage": "画面", "need": "生成手绘风格的画面", "say": ["画面", "插图", "手绘"], "skill": "hopkit-video-clip", "key": "all", "paid": "生成视频"},
+{"stage": "配音", "need": "给白板动画配音", "say": ["配音", "念出来"], "skill": "hopkit-voiceover", "key": "all", "paid": "配音"},
+{"stage": "字幕", "need": "加字幕、烧字幕", "say": ["字幕", "srt"], "skill": "hopkit-video-subs", "key": "some", "free": "读字幕、烧字幕", "paid": "转字幕"}
+]

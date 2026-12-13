@@ -1,0 +1,6 @@
+[
+{"stage": "做汇报", "need": "把这份图表报告做成汇报 PPT、月度经营会材料", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "演示", "幻灯片", "经营会", "评审"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "画图", "need": "把图表数据画成更精致的数据图、趋势图，直接吃本技能导出的表", "say": ["数据图", "画图表", "作图", "趋势图", "图表", "好看一点"], "skill": "hopkit-data-figure", "key": "none", "free": "本机出数据图，直接读 图表数据.xlsx"},
+{"stage": "做长图", "need": "把报告做成一页信息图、长图，发群和公众号", "say": ["信息图", "长图", "一页图", "海报", "朋友圈", "公众号", "图文"], "skill": "hopkit-infographic", "key": "all", "paid": "AI 生成信息图、长图（收费，先报价）"},
+{"stage": "配封面", "need": "报告要封面图、配图、AI 插画", "say": ["封面图", "配图", "插画", "封面", "图片素材"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成封面图和插画（收费，先报价）"}
+]

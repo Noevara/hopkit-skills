@@ -1,0 +1,9 @@
+[
+{"stage": "歌", "need": "写歌词、出歌", "say": ["写歌", "作词", "作曲", "生日歌", "没有歌", "出歌", "做一首歌"], "skill": "hopkit-song-writer", "key": "some", "free": "歌词模板、查押韵", "paid": "歌词做成歌"},
+{"stage": "歌", "need": "背景音乐", "say": ["纯音乐", "bgm", "背景音乐", "配乐"], "skill": "hopkit-bgm", "key": "all"},
+{"stage": "画面", "need": "AI 视频片段", "say": ["视频片段", "生成视频", "动起来", "AI视频"], "skill": "hopkit-video-clip", "key": "all"},
+{"stage": "画面", "need": "从文字画图", "say": ["画图", "插画", "生图"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "画面", "need": "改图、裁图", "say": ["改图", "裁剪", "换背景", "修图"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、加字", "paid": "AI 改图"},
+{"stage": "视频", "need": "剪口播和字幕", "say": ["剪辑", "口播", "语音转字幕", "剪视频"], "skill": "hopkit-video-subs", "key": "some", "free": "剪口播、拼接、烧字幕", "paid": "语音转字幕"},
+{"stage": "视频", "need": "封面", "say": ["封面", "卡片", "海报"], "skill": "hopkit-cover-card", "key": "some", "free": "按卡片文字排版出图", "paid": "AI 背景图"}
+]

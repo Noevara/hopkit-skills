@@ -1,0 +1,7 @@
+[
+{"stage": "检讨书", "need": "正式的检讨书、道歉信、保证书", "say": ["检讨书", "道歉信"], "skill": "hopkit-apology-letter", "key": "none"},
+{"stage": "祝福语", "need": "节日祝福、生日祝福、贺卡", "say": ["祝福语", "拜年"], "skill": "hopkit-greetings", "key": "none"},
+{"stage": "发言", "need": "致辞、讲话稿", "say": ["致辞", "发言稿"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "育儿", "need": "孩子情绪、亲子沟通", "say": ["育儿", "孩子情绪"], "skill": "hopkit-parenting-coach", "key": "none"},
+{"stage": "商务邮件", "need": "给客户的正式邮件", "say": ["商务邮件", "客户邮件"], "skill": "hopkit-biz-email", "key": "none"}
+]

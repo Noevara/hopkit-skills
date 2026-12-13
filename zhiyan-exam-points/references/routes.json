@@ -1,0 +1,5 @@
+[
+{"stage": "复习计划", "need": "把复习清单、重点知识点做成班会或教研组汇报的 PPT", "say": ["PPT", "汇报PPT", "复习计划", "班会", "教研", "演示", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "录入题目", "need": "试卷、答题卡拍照转成题目表", "say": ["试卷识别", "答题卡", "扫描", "拍照", "图片转表格", "识别题目"], "skill": "hopkit-table-scan", "key": "all", "paid": "AI 识别试卷和答题卡"},
+{"stage": "组卷出题", "need": "按知识点分布和难度结构组一套新卷、出变式题", "say": ["组卷", "出题", "出一套卷", "变式题", "命题", "模拟卷"], "skill": "hopkit-quiz-maker", "key": "none", "free": "本机按知识点配比组卷"}
+]

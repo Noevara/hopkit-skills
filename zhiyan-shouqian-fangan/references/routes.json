@@ -1,0 +1,5 @@
+[
+{"stage": "出方案 PPT", "need": "方案、汇报做成 PPT，投标讲标用", "say": ["方案 PPT", "汇报 PPT", "投标 PPT", "讲标", "路演"], "skill": "hopkit-proposal-ppt", "key": "all", "paid": "方案 PPT 排版、美化、按模板套版"},
+{"stage": "画架构图", "need": "总体架构图、系统拓扑图、业务流程图", "say": ["架构图", "拓扑图", "流程图", "系统图", "画个图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成架构图、示意图"},
+{"stage": "方案讲解", "need": "方案讲解视频、产品演示视频", "say": ["讲解视频", "演示视频", "录个视频", "宣讲"], "skill": "hopkit-course-video", "key": "all", "paid": "AI 生成讲解视频"}
+]

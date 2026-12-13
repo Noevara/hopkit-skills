@@ -1,0 +1,16 @@
+[
+{"stage": "文件整理", "need": "整理文件夹、批量改名", "say": ["整理文件", "改名", "文件夹", "照片归档", "重复文件"], "skill": "hopkit-file-butler", "key": "none"},
+{"stage": "表格", "need": "Excel 批量处理", "say": ["excel", "表格", "合并表", "清洗", "拆表"], "skill": "hopkit-excel-batch", "key": "none"},
+{"stage": "表格", "need": "账单分析", "say": ["账单", "流水"], "skill": "hopkit-bill-check", "key": "none"},
+{"stage": "表格", "need": "发票报销", "say": ["发票", "报销", "个税"], "skill": "hopkit-receipt-tax", "key": "some", "free": "个税清单、年度汇算估算、已识别发票的整理", "paid": "发票照片识别"},
+{"stage": "文档", "need": "扫描件转 Word", "say": ["扫描", "OCR", "图片转文字", "识别"], "skill": "hopkit-ocr-word", "key": "all"},
+{"stage": "文档", "need": "公文排版", "say": ["公文", "通知", "请示", "函", "红头"], "skill": "hopkit-official-doc", "key": "none"},
+{"stage": "文档", "need": "合同检查", "say": ["合同", "条款"], "skill": "hopkit-contract-check", "key": "none"},
+{"stage": "文档", "need": "脱敏", "say": ["脱敏", "打码", "敏感信息", "身份证"], "skill": "hopkit-privacy-check", "key": "none"},
+{"stage": "总结汇报", "need": "会议纪要", "say": ["会议", "纪要", "录音"], "skill": "hopkit-meeting-minutes", "key": "some", "free": "已有文字记录的整理、生成 Word", "paid": "录音转写"},
+{"stage": "总结汇报", "need": "周报月报年终总结", "say": ["周报", "月报", "总结", "述职"], "skill": "hopkit-weekly-report", "key": "none"},
+{"stage": "总结汇报", "need": "汇报 PPT", "say": ["ppt", "汇报", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none"},
+{"stage": "总结汇报", "need": "网页报告与看板", "say": ["报告", "看板", "网页"], "skill": "hopkit-html-report", "key": "none"},
+{"stage": "总结汇报", "need": "流程图", "say": ["流程图", "框架图"], "skill": "hopkit-roadmap", "key": "none"},
+{"stage": "求职", "need": "改简历", "say": ["简历", "面试", "求职"], "skill": "hopkit-job-hunt", "key": "none"}
+]

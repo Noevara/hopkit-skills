@@ -1,0 +1,8 @@
+[
+{"stage": "简历", "need": "简历内容、简历排版、简历检查", "say": ["简历", "简历模板"], "skill": "hopkit-cv", "key": "none"},
+{"stage": "求职", "need": "投递记录、面试准备、求职进度", "say": ["求职", "找工作", "面试准备"], "skill": "hopkit-job-hunt", "key": "none"},
+{"stage": "商务邮件", "need": "发给 HR 的跟进邮件、感谢信", "say": ["邮件", "感谢信"], "skill": "hopkit-biz-email", "key": "none"},
+{"stage": "演讲稿", "need": "竞聘演讲、述职发言", "say": ["竞聘演讲", "演讲稿"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "润色", "need": "中文改错、润色", "say": ["润色", "改错别字"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "离职", "need": "离职感谢信、交接", "say": ["离职", "离职感谢"], "skill": "hopkit-resign-thanks", "key": "none"}
+]

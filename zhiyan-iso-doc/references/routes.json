@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "扫描的体系文件、纸质文件清单批量识别成 Excel", "say": ["扫描件", "扫描", "纸质文件", "拍照", "识别表格", "图片转表格", "OCR", "文件清单识别"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别扫描件和照片里的表格"},
+{"stage": "翻译", "need": "体系文件翻成英文、做成中英对照版给外籍审核员或客户看", "say": ["翻译", "英文版", "中英对照", "双语", "外文", "英文清单", "translate"], "skill": "hopkit-doc-translate", "key": "none", "free": "本机拆段对照，翻译用自己的 AI，不用 Key"},
+{"stage": "做汇报", "need": "文件受控情况、改版统计、内审发现做成管理评审汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "管理评审", "内审汇报", "改版统计", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

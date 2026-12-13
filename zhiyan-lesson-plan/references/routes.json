@@ -1,0 +1,8 @@
+[
+{"stage": "课件", "need": "课件 PPT、教学大纲、配图", "say": ["课件", "PPT", "教学大纲"], "skill": "hopkit-teaching", "key": "some", "free": "大纲和检查", "paid": "配图"},
+{"stage": "练习", "need": "随堂练习、试卷、答题卡", "say": ["练习题", "试卷", "出题"], "skill": "hopkit-quiz-maker", "key": "none"},
+{"stage": "考试", "need": "教资面试、考编备考计划", "say": ["教资", "考编", "备考"], "skill": "hopkit-exam-prep", "key": "some"},
+{"stage": "评语", "need": "学生评语、期末评语", "say": ["评语", "期末评语"], "skill": "hopkit-teacher-comment", "key": "none"},
+{"stage": "结构", "need": "单元知识结构图、思维导图", "say": ["思维导图", "知识结构图"], "skill": "hopkit-org-chart", "key": "none"},
+{"stage": "总结", "need": "教学工作总结、述职", "say": ["教学总结", "述职"], "skill": "hopkit-work-summary", "key": "none"}
+]

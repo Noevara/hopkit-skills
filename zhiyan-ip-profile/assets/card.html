@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+:root { /*THEME*/ }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); }
+body { font-family: var(--font); color: var(--ink); -webkit-font-smoothing: antialiased; letter-spacing: .3px; }
+/* 定位卡 1200×848（A4 横向比例），按 2 倍出图 */
+.card { width: 1200px; height: 848px; background: var(--bg); padding: 46px 52px 0; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: var(--primary); }
+.hd { display: flex; align-items: center; gap: 22px; flex: none; }
+.avatar { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex: none; border: 3px solid #fff; box-shadow: 0 0 0 2px var(--primary2); }
+.who { min-width: 0; flex: 1; }
+.tag { display: inline-block; font-size: 15px; font-weight: 700; color: #fff; background: var(--primary); border-radius: 999px; padding: 6px 14px; line-height: 1; }
+.name { font-size: 46px; font-weight: 900; line-height: 1.2; margin-top: 10px; white-space: nowrap; overflow: hidden; }
+.id { font-size: 20px; color: var(--ink2); font-weight: 600; margin-top: 6px; line-height: 1.5; }
+.turn { flex: none; margin-top: 22px; background: var(--soft); border-left: 6px solid var(--primary); border-radius: 12px; padding: 14px 20px;
+  font-size: 22px; font-weight: 700; line-height: 1.55; overflow: hidden; }
+.turn b { color: var(--primary); margin-right: 10px; }
+.cols { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 22px; }
+.col { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.col h3 { font-size: 22px; font-weight: 900; color: var(--primary); display: flex; align-items: center; gap: 10px; flex: none; }
+.col h3 i { font-style: normal; width: 30px; height: 30px; border-radius: 9px; background: var(--soft); display: flex; align-items: center; justify-content: center; font-size: 16px; }
+.col .body { margin-top: 12px; flex: 1; min-height: 0; overflow: hidden; font-size: 18px; }
+.col .li { display: flex; gap: 10px; line-height: 1.6; margin-top: 8px; }
+.col .li:first-child { margin-top: 0; }
+.col .li::before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--primary); margin-top: calc(.8em - 3px); }
+.col .sub { font-size: .85em; font-weight: 800; color: var(--ink3); margin-top: 12px; }
+.views { flex: none; margin-top: 18px; display: flex; align-items: flex-start; gap: 14px; max-height: 96px; overflow: hidden; }
+.views .k { flex: none; font-size: 17px; font-weight: 900; color: #fff; background: var(--primary); border-radius: 8px; padding: 6px 12px; line-height: 1.3; }
+.views ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; min-width: 0; font-size: 18px; font-weight: 700; line-height: 1.5; padding-top: 3px; }
+.views li { counter-increment: v; }
+.views li::before { content: counter(v); display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--soft); color: var(--primary); font-size: 13px; font-weight: 900; margin-right: 8px; vertical-align: 2px; }
+.dir { flex: none; display: flex; gap: 20px; margin-top: 18px; }
+.dir > div { flex: 1; display: flex; align-items: baseline; gap: 12px; min-width: 0; }
+.dir .k { flex: none; font-size: 17px; font-weight: 900; color: var(--ink2); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; max-height: 82px; overflow: hidden; }
+.chip { font-size: 16px; font-weight: 700; padding: 6px 12px; border-radius: 8px; line-height: 1.3; background: var(--soft); color: var(--primary); }
+.no .chip { background: #fff; color: var(--ink2); border: 1px dashed var(--ink3); }
+.ft { height: 58px; flex: none; margin-top: 16px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between;
+  font-size: 15px; color: var(--ink2); font-weight: 600; gap: 20px; }
+.ft .acc { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ft .acc b { color: var(--ink); margin: 0 14px 0 6px; }
+.ft .date { flex: none; color: var(--ink3); }
+</style></head>
+<body><div id="root"></div>
+<script>window.ZY = /*DATA*/;</script>
+<script>
+window.__zyReady = (async () => {
+  await document.fonts.ready;
+  const D = window.ZY, root = document.getElementById("root"), warn = [];
+  const h = (tag, cls, parent, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; };
+  const wide = (el) => el.scrollWidth > el.clientWidth + 1;
+  const over = (el) => el.scrollHeight > el.clientHeight + 1 || wide(el);
+  // 放不下先缩字号，缩到最小还放不下就报出来
+  const shrink = (el, max, min, what, test = over) => {
+    for (let f = max; f >= min; f -= 1) { el.style.fontSize = f + "px"; if (!test(el)) return; }
+    warn.push(["✗", `${what}太长，定位卡上放不下：把 profile.md 里这一部分改短`]);
+  };
+
+  const card = h("div", "card", root);
+  const hd = h("div", "hd", card);
+  if (D.avatar) { const a = h("img", "avatar", hd); a.src = D.avatar; }
+  const who = h("div", "who", hd);
+  h("span", "tag", who, "定位卡");
+  const nm = h("div", "name", who, D.name);
+  h("div", "id", who, D.identity);
+  if (D.turn) { const t = h("div", "turn", card); h("b", "", t, "转折点"); t.append(D.turn); }
+
+  const cols = h("div", "cols", card);
+  D.cols.forEach((c, i) => {
+    const col = h("div", "col", cols);
+    const t = h("h3", "", col); h("i", "", t, String(i + 1)); t.append(c.title);
+    const body = h("div", "body", col);
+    for (const g of c.groups) {
+      if (g.label) h("div", "sub", body, g.label);
+      for (const it of g.items) h("div", "li", body, it);
+    }
+    col._body = body; col._title = c.title;
+  });
+  let views = null;
+  if (D.views && D.views.length) {
+    views = h("div", "views", card); h("span", "k", views, "核心观点");
+    const ol = h("ol", "", views);
+    for (const v of D.views) h("li", "", ol, v);
+  }
+  const dir = h("div", "dir", card);
+  for (const [k, items, cls] of [["主要写", D.main, "yes"], ["不写", D.no, "no"]]) {
+    if (!items.length) continue;
+    const d = h("div", cls, dir); h("span", "k", d, k);
+    const ch = h("div", "chips", d);
+    for (const it of items) h("span", "chip", ch, it);
+    ch._k = k;
+  }
+  const ft = h("div", "ft", card);
+  const acc = h("div", "acc", ft);
+  for (const [p, n] of D.accounts) { acc.append(p); h("b", "", acc, n); }
+  h("div", "date", ft, D.date);
+
+  shrink(nm, 46, 30, "称呼", wide);
+  for (const ch of dir.querySelectorAll(".chips"))
+    if (over(ch)) warn.push(["⚠", `「${ch._k}」写得太多，定位卡上只放得下前几个：挑两三个最主要的`]);
+  if (views) shrink(views.querySelector("ol"), 18, 14, "核心观点", () => views.scrollHeight > views.clientHeight + 1);
+  for (const col of cols.children) shrink(col._body, 18, 14, `「${col._title}」`);
+  const turn = card.querySelector(".turn");
+  if (turn) { turn.style.maxHeight = "110px"; shrink(turn, 22, 16, "转折点"); }
+  if (card.scrollHeight > card.clientHeight + 1) warn.push(["✗", "定位卡内容太多放不下：把三栏里的内容改短"]);
+  for (const im of document.images) {
+    try { await im.decode(); } catch { warn.push(["⚠", `头像打不开：${decodeURI(im.src).replace(/^file:\/\/\/?/, "")}`]); im.remove(); }
+  }
+  const r = card.getBoundingClientRect();
+  return { shots: [{ file: D.out, x: r.left, y: r.top, w: r.width, h: r.height }], warn };
+})();
+</script></body></html>

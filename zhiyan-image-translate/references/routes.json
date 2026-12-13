@@ -1,0 +1,7 @@
+[
+{"stage": "翻译", "need": "Word、PPT 翻译，保留格式", "say": ["Word翻译", "PPT翻译", "文档翻译", "合同翻译", "docx"], "skill": "hopkit-doc-translate", "key": "some", "free": "拆段、填回、核对", "paid": "AI 翻译"},
+{"stage": "翻译", "need": "外文论文 PDF 翻成中文，保留排版", "say": ["论文翻译", "PDF翻译", "文献翻译", "英文论文"], "skill": "hopkit-paper-translate", "key": "all"},
+{"stage": "识别", "need": "扫描件、拍照文档转成可编辑 Word", "say": ["图片转文字", "图片转Word", "扫描件", "拍照识字", "OCR"], "skill": "hopkit-ocr-word", "key": "all"},
+{"stage": "店铺", "need": "排一张好看的菜单图、价目表", "say": ["菜单设计", "做菜单", "餐牌", "价目表图"], "skill": "hopkit-menu-design", "key": "none"},
+{"stage": "文件", "need": "PDF 合并、拆分、转图片", "say": ["PDF合并", "PDF拆分", "PDF转图片", "长图"], "skill": "hopkit-pdf-tools", "key": "none"}
+]

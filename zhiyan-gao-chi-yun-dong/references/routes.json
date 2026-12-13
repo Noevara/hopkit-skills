@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "运动手表、运动 APP 截图识别成训练记录表", "say": ["截图", "拍照", "图片转表格", "识别表格", "手表截图", "运动APP截图", "运动APP", "OCR", "扫描件", "训练截图"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别手表和 APP 截图"},
+{"stage": "整理表", "need": "多个月训练表合并、加公式、按月做透视", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "汇总表", "表格清洗", "训练表合并"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机合并、加公式、做透视，不用 Key"},
+{"stage": "做汇报", "need": "训练复盘、月度训练报告做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "训练报告", "月度报告", "复盘报告", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

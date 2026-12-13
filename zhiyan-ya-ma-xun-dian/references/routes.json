@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "亚马逊后台截图、业务报表 PDF 和广告报表批量识别成日报表", "say": ["后台截图", "报表PDF", "PDF识别", "拍照", "截图", "识别表格", "图片转表格", "扫描件", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别店铺报表和广告报表"},
+{"stage": "整理表", "need": "多店铺日报合并、加公式、按周按月做透视", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "汇总表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"},
+{"stage": "做汇报", "need": "店铺经营情况、月度复盘做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "月报", "经营复盘", "月度复盘", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

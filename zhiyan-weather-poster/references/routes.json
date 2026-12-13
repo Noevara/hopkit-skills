@@ -1,0 +1,5 @@
+[
+{"stage": "天气", "need": "查天气、出天气海报", "say": ["天气", "天气预报", "天气画报", "城市海报"], "skill": "hopkit-weather-poster", "key": "none"},
+{"stage": "配图", "need": "给海报配一张 AI 画的背景", "say": ["背景图", "配图", "AI 画"], "skill": "hopkit-imagegen", "key": "some", "free": "按文字排版出图", "paid": "AI 生成背景"},
+{"stage": "文案", "need": "写一条朋友圈文案配海报", "say": ["朋友圈", "文案", "发圈"], "skill": "hopkit-moments-copy", "key": "none"}
+]

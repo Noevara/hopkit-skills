@@ -1,0 +1,9 @@
+[
+{"stage": "降AI", "need": "降 AI 率、去 AI 味，标出 AI 痕迹再改", "say": ["降AI", "AI率", "去AI味", "AIGC"], "skill": "hopkit-de-aigc", "key": "none"},
+{"stage": "英文", "need": "英文论文润色、SCI 投稿", "say": ["英文润色", "SCI", "英文论文", "改英文"], "skill": "hopkit-paper-polish", "key": "all"},
+{"stage": "公文", "need": "公文按格式排版（通知、请示、函）", "say": ["公文", "红头", "请示", "通知格式"], "skill": "hopkit-official-doc", "key": "none"},
+{"stage": "写稿", "need": "从头写发言稿、心得、通知", "say": ["写一篇", "发言稿", "心得", "应用文"], "skill": "hopkit-writing-assistant", "key": "none"},
+{"stage": "总结", "need": "从头写工作总结、述职报告", "say": ["工作总结", "述职", "年终总结"], "skill": "hopkit-work-summary", "key": "none"},
+{"stage": "风格", "need": "按我的风格改写、仿写", "say": ["我的风格", "仿写", "文风"], "skill": "hopkit-style-writer", "key": "some", "free": "建内容包、核对草稿", "paid": "视频转写"},
+{"stage": "排版", "need": "毕业论文按学校格式排版", "say": ["论文排版", "论文格式", "学位论文"], "skill": "hopkit-thesis-format", "key": "none"}
+]

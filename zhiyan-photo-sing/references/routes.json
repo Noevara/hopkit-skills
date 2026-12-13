@@ -1,0 +1,6 @@
+[
+{"stage": "唱歌", "need": "把歌词做成带人声的歌", "say": ["做成歌", "唱出来", "唱歌", "成歌"], "skill": "hopkit-song-writer", "key": "all", "paid": "歌词做成歌"},
+{"stage": "视频", "need": "让照片动起来、嘴动起来", "say": ["照片动起来", "嘴动", "图片视频"], "skill": "hopkit-video-clip", "key": "all", "paid": "生成视频"},
+{"stage": "声音", "need": "只想要配音、克隆自己的声音", "say": ["配音", "克隆声音", "念出来"], "skill": "hopkit-voiceover", "key": "all", "paid": "配音"},
+{"stage": "歌词", "need": "给真人写定制歌词、歌词卡", "say": ["定制歌词", "生日歌", "写歌词"], "skill": "hopkit-custom-song", "key": "none"}
+]

@@ -1,0 +1,9 @@
+[
+{"stage": "孩子", "need": "中小学生作文批改、讲评", "say": ["作文", "批改作文", "小学作文", "初中作文"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "改稿", "need": "查错别字、病句、标点", "say": ["错别字", "病句", "校对", "润色"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "工作", "need": "年终总结、述职报告、个人总结", "say": ["年终总结", "述职", "个人总结", "工作总结"], "skill": "hopkit-work-summary", "key": "none"},
+{"stage": "党员", "need": "思想汇报、入党申请书", "say": ["思想汇报", "入党申请书", "转正申请"], "skill": "hopkit-party-docs", "key": "none"},
+{"stage": "上台", "need": "读书分享会发言、交流发言", "say": ["发言稿", "读书分享", "交流发言"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "上台", "need": "读书分享、观后感汇报的 PPT", "say": ["PPT", "幻灯片", "读书分享会"], "skill": "hopkit-ppt-maker", "key": "none"},
+{"stage": "写作", "need": "通知、邮件、其他公文", "say": ["通知", "邮件", "公文"], "skill": "hopkit-writing-assistant", "key": "none"}
+]

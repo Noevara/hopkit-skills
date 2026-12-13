@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把 A/B 测试结论、转化率对比和上线建议做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "幻灯片", "实验复盘", "周报", "汇报"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "录入", "need": "后台截图、纸质记录里的实验数据批量识别成表格", "say": ["截图", "后台截图", "图片转表格", "识别表格", "扫描件", "照片", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别截图和纸质表格"},
+{"stage": "整理表", "need": "埋点导出的明细加公式、做透视、多天数据合并成一张", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"}
+]

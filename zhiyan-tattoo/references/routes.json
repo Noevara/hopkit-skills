@@ -1,0 +1,6 @@
+[
+{"stage": "出图", "need": "纹身图案、纹身稿、手稿成图", "say": ["纹身图案", "纹身稿", "画出来", "出图", "设计图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成纹身图案"},
+{"stage": "试戴", "need": "把图案放到身上看效果", "say": ["放身上", "试戴", "预览", "看效果图"], "skill": "hopkit-image-edit", "key": "some", "free": "本机裁切、缩放、合成", "paid": "AI 合成"},
+{"stage": "修图", "need": "去掉旧纹身、修皮肤", "say": ["去掉纹身", "修皮肤", "洗纹身"], "skill": "hopkit-photo-restore", "key": "none"},
+{"stage": "设计物料", "need": "纹身店海报、价目表", "say": ["海报", "价目表", "宣传图"], "skill": "hopkit-social-poster", "key": "none"}
+]

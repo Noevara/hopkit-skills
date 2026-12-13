@@ -1,0 +1,8 @@
+[
+{"stage": "写文案", "need": "商品标题、详情页文案、卖点提炼，查文案里的极限词", "say": ["商品标题", "详情页文案", "卖点", "带货文案"], "skill": "hopkit-product-copy", "key": "none"},
+{"stage": "AI 抠图", "need": "背景太乱、透明或白色商品本机抠不干净，用 AI 抠图、换场景", "say": ["抠图", "换背景", "场景图", "P图"], "skill": "hopkit-image-edit", "key": "some", "free": "纯色背景抠图、裁剪、压缩、加字", "paid": "AI 抠复杂背景、换场景"},
+{"stage": "场景图", "need": "没有实拍图，用 AI 生成商品使用场景、模特图", "say": ["场景图", "模特图", "AI 生成商品图"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "种草笔记", "need": "在小红书发种草笔记、配图文案", "say": ["小红书", "种草", "笔记"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "直播带货", "need": "直播间话术、开场、逼单、福利环节", "say": ["直播脚本", "直播话术", "带货直播"], "skill": "hopkit-live-script", "key": "none"},
+{"stage": "节日海报", "need": "店铺做节日、大促海报", "say": ["促销海报", "节日海报", "双十一海报"], "skill": "hopkit-festival-poster", "key": "none"}
+]

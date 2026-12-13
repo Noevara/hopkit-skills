@@ -1,0 +1,8 @@
+[
+{"stage": "画图", "need": "AI 画一张新的壁纸、插画", "say": ["AI画图", "生成图片", "AI壁纸"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "改图", "need": "抠图、换背景、去路人、改图片", "say": ["改图", "抠图", "去水印"], "skill": "hopkit-image-edit", "key": "some"},
+{"stage": "头像", "need": "AI 画卡通头像、IP 形象", "say": ["卡通头像", "IP形象", "AI头像"], "skill": "hopkit-ip-avatar", "key": "all"},
+{"stage": "证件照", "need": "一寸照、换底色、报名照片", "say": ["证件照", "换底色", "一寸照"], "skill": "hopkit-portrait-photo", "key": "none"},
+{"stage": "海报", "need": "节日海报、节气海报", "say": ["节日海报", "节气海报"], "skill": "hopkit-festival-poster", "key": "none"},
+{"stage": "封面", "need": "公众号、小红书封面，文字卡片", "say": ["封面图", "小红书封面"], "skill": "hopkit-cover-card", "key": "some"}
+]

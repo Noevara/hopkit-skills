@@ -1,0 +1,8 @@
+[
+{"stage": "AI 动起来", "need": "老照片里的人眨眼、微笑、转头，真正的动作（付费）", "say": ["眨眼", "微笑", "照片活过来", "人动起来"], "skill": "hopkit-video-clip", "key": "all"},
+{"stage": "照片动效", "need": "普通照片做动效，加花瓣、落叶、雪、光斑粒子", "say": ["照片动效", "花瓣", "下雪"], "skill": "hopkit-photo-motion", "key": "none"},
+{"stage": "AI 修图", "need": "照片变得更清楚、换背景、消除路人（AI 改图，付费）", "say": ["变清晰", "换背景", "消除路人"], "skill": "hopkit-image-edit", "key": "all"},
+{"stage": "配音成片", "need": "多张老照片配上旁白、字幕做成一条短视频", "say": ["配音", "旁白", "做成视频"], "skill": "hopkit-slides-video", "key": "all"},
+{"stage": "加字幕", "need": "做好的视频加字幕", "say": ["加字幕", "字幕"], "skill": "hopkit-video-subs", "key": "all"},
+{"stage": "证件照", "need": "老照片翻拍做证件照、换底色", "say": ["证件照", "换底色"], "skill": "hopkit-portrait-photo", "key": "none"}
+]

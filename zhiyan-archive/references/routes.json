@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把归档说明、年度归档情况做成汇报、上会用的 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "上会", "幻灯片", "演示", "归档汇报", "档案工作汇报"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "识别清单", "need": "文件清单是纸质目录的照片、扫描件或 PDF，先转成能编档号的表格", "say": ["图片", "照片", "扫描件", "PDF", "截图", "拍照", "识别表格", "转成Excel", "纸质目录", "手写清单"], "skill": "hopkit-table-scan", "key": "all", "paid": "识别图片、PDF 里的表格，转成 Excel"},
+{"stage": "整理表", "need": "归档目录加公式、做透视、多年度多部门清单合并", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "合并清单", "多表合并", "表格清洗", "归档目录"], "skill": "hopkit-excel-formula", "key": "none"}
+]

@@ -1,0 +1,5 @@
+[
+{"stage": "看条款", "need": "合同条款逐条解读，违约责任、管辖条款有没有坑", "say": ["条款解读", "逐条解读", "违约责任", "管辖条款", "条款有没有坑", "帮我看看合同", "合同条款"], "skill": "hopkit-contract-check", "key": "none", "free": "本机逐条过一遍条款，不用 Key"},
+{"stage": "做汇报", "need": "把合同台账、到期风险做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "台账汇报", "合同汇报", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "识别", "need": "扫描件、PDF、拍照的合同识别成表", "say": ["扫描件", "PDF", "拍照", "图片", "OCR", "识别", "纸质合同"], "skill": "hopkit-table-scan", "key": "all", "paid": "OCR 识别扫描件和 PDF，按页扣费"}
+]

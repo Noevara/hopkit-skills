@@ -1,0 +1,7 @@
+[
+{"stage": "论文", "need": "毕业论文按学校模板排版（封面、摘要、参考文献）", "say": ["论文格式", "毕业论文排版"], "skill": "hopkit-thesis-format", "key": "none"},
+{"stage": "公文", "need": "通知、请示、报告按党政机关公文格式排", "say": ["公文格式", "红头文件"], "skill": "hopkit-official-doc", "key": "none"},
+{"stage": "PDF", "need": "手里只有 PDF，先转成 Word 再排；PDF 合并、加页码", "say": ["PDF转Word", "合并PDF"], "skill": "hopkit-pdf-tools", "key": "none"},
+{"stage": "改字", "need": "查错别字、病句", "say": ["错别字", "校对"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "PPT", "need": "PPT 统一字体字号", "say": ["PPT排版", "统一字体"], "skill": "hopkit-ppt-maker", "key": "none"}
+]

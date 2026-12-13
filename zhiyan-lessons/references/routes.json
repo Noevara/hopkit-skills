@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把复盘报告做成月度改进会、质量分析会的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "改进会", "复盘会", "质量会", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "复盘报告里放鱼骨图、趋势图、封面图", "say": ["鱼骨图", "鱼骨", "配图", "趋势图", "封面图", "信息图", "插图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成鱼骨图和封面"},
+{"stage": "整理表", "need": "改进台账里加公式、做透视、多表合并", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格清洗", "台账"], "skill": "hopkit-excel-formula", "key": "none"}
+]

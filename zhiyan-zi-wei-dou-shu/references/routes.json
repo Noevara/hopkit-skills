@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "出生信息在纸质表格、户口本照片、聊天记录截图上，要转成能排盘的 Excel", "say": ["出生信息照片", "生日照片", "截图", "拍照", "图片转表格", "识别表格", "扫描件", "OCR", "纸质表"], "skill": "hopkit-table-scan", "key": "all", "paid": "把照片、截图、扫描件识别成 Excel"},
+{"stage": "做分享", "need": "把命盘和解读提纲做成讲解、分享用的 PPT", "say": ["PPT", "汇报PPT", "讲解", "分享", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出 PPT，不用 Key"},
+{"stage": "汇总", "need": "一批人的命盘汇总成一张表、加公式、做透视对比", "say": ["汇总", "合并表格", "Excel 公式", "公式", "透视表", "透视", "多人", "批量"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"}
+]

@@ -1,0 +1,6 @@
+[
+{"stage": "识别清单", "need": "清单、图纸或报价单是图片、扫描件、PDF，先转成能算的表格", "say": ["图片", "照片", "扫描件", "PDF", "截图", "拍照", "识别表格", "转成Excel"], "skill": "hopkit-table-scan", "key": "all", "paid": "识别图片、PDF 里的清单和单价表，转成 Excel"},
+{"stage": "核对报价", "need": "别人报的价要核一遍：合价对不对、有没有重复项、取费离不离谱", "say": ["核对", "审核", "核减", "报价单核对", "结算审核", "重复项", "取费核对", "造价稽核"], "skill": "hopkit-cost-audit", "key": "none", "free": "本机核对合价、重复项、取费比例，不用 Key"},
+{"stage": "做汇报", "need": "把计价说明和造价构成做成上会用的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "上会", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "计价表加公式、做透视、多方案或多家报价对比", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "多表合并", "方案对比"], "skill": "hopkit-excel-formula", "key": "none"}
+]

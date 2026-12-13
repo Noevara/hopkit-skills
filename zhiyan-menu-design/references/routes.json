@@ -1,0 +1,8 @@
+[
+{"stage": "开店", "need": "团购文案、满减和套餐怎么定价、差评回复", "say": ["团购", "满减", "套餐定价", "差评", "美团", "大众点评"], "skill": "hopkit-shop-kit", "key": "some"},
+{"stage": "宣传", "need": "小红书、朋友圈配图和海报", "say": ["海报", "宣传图", "朋友圈配图"], "skill": "hopkit-social-poster", "key": "some"},
+{"stage": "活动", "need": "开业、店庆、促销活动方案和预算", "say": ["开业活动", "店庆", "促销方案"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "邀请", "need": "开业邀请函、请柬", "say": ["开业邀请", "邀请函", "请柬"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "表格", "need": "进货表、库存、销量统计的 Excel 公式", "say": ["Excel", "公式", "进货表"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "做图", "need": "菜品照片 AI 改图、换背景", "say": ["菜品图", "换背景", "修图"], "skill": "hopkit-image-edit", "key": "some"}
+]

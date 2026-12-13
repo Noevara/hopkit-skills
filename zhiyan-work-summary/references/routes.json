@@ -1,0 +1,11 @@
+[
+{"stage": "平时", "need": "写周报月报", "say": ["周报", "月报", "日报"], "skill": "hopkit-weekly-report", "key": "none"},
+{"stage": "平时", "need": "会议纪要", "say": ["会议", "纪要", "录音"], "skill": "hopkit-meeting-minutes", "key": "some", "free": "整理已有文字", "paid": "录音转写"},
+{"stage": "平时", "need": "整理文件", "say": ["整理文件", "文件夹"], "skill": "hopkit-file-butler", "key": "none"},
+{"stage": "交付", "need": "汇报 PPT", "say": ["ppt", "幻灯片"], "skill": "hopkit-report-ppt", "key": "some", "free": "大纲和排版", "paid": "配图"},
+{"stage": "交付", "need": "网页报告", "say": ["网页报告", "html"], "skill": "hopkit-html-report", "key": "none"},
+{"stage": "交付", "need": "公文格式", "say": ["公文", "红头", "请示"], "skill": "hopkit-official-doc", "key": "none"},
+{"stage": "交付", "need": "各类文书", "say": ["发言稿", "心得", "通知", "检讨"], "skill": "hopkit-writing-assistant", "key": "none"},
+{"stage": "找工作", "need": "简历", "say": ["简历"], "skill": "hopkit-cv", "key": "none"},
+{"stage": "找工作", "need": "求职", "say": ["求职", "面试"], "skill": "hopkit-job-hunt", "key": "none"}
+]

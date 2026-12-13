@@ -1,0 +1,7 @@
+[
+{"stage": "定制度", "need": "人招进来以后：员工手册、考勤制度、试用期规定，公示和签收材料", "say": ["员工手册", "规章制度", "考勤制度"], "skill": "hopkit-rules-handbook", "key": "none"},
+{"stage": "签合同", "need": "劳动合同、录用通知、合作协议逐条看有没有坑", "say": ["劳动合同", "录用通知", "合同"], "skill": "hopkit-contract-check", "key": "none"},
+{"stage": "劳动争议", "need": "试用期辞退、经济补偿、二倍工资、加班费怎么算", "say": ["试用期辞退", "经济补偿", "二倍工资"], "skill": "hopkit-legal-qa", "key": "none"},
+{"stage": "做表格", "need": "招聘进度表、考勤表、工资表的 Excel 公式", "say": ["Excel 公式", "考勤表", "工资表"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "做海报", "need": "招聘海报、长图、朋友圈配图", "say": ["招聘海报", "长图"], "skill": "hopkit-infographic", "key": "none"}
+]

@@ -1,0 +1,8 @@
+[
+{"stage": "文字", "need": "扫描件、拍的文档整页识别成 Word（正文为主）", "say": ["图片转文字", "OCR", "扫描件转Word", "图片转Word", "截图识别"], "skill": "hopkit-ocr-word", "key": "all"},
+{"stage": "报销", "need": "发票照片、电子发票整理成报销表", "say": ["发票", "报销", "电子发票", "报销单", "个税"], "skill": "hopkit-receipt-tax", "key": "some", "free": "电子发票整理、报销表", "paid": "纸质发票照片识别"},
+{"stage": "表格", "need": "多个 Excel 合并、去重、匹配、汇总", "say": ["合并表格", "表格合并", "去重", "VLOOKUP", "透视表", "数据清洗"], "skill": "hopkit-excel-batch", "key": "none"},
+{"stage": "表格", "need": "说人话写 Excel 公式", "say": ["Excel公式", "Excel函数", "公式怎么写", "SUMIF", "IF函数"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "PDF", "need": "PDF 合并、拆分、压缩、转 Word", "say": ["PDF合并", "PDF拆分", "PDF压缩", "PDF转Word"], "skill": "hopkit-pdf-tools", "key": "none"},
+{"stage": "翻译", "need": "外文截图、说明书、菜单图片翻成中文", "say": ["图片翻译", "截图翻译", "菜单翻译", "日文翻译"], "skill": "hopkit-image-translate", "key": "some", "free": "改译文、对照版", "paid": "识别和翻译"}
+]

@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把投标节点、开标计划做成给领导或团队的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "演示", "投标汇报", "开标计划", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "识别", "need": "把招标公告截图里的开标时间、保证金认成表格", "say": ["截图", "识别", "OCR", "公告", "招标公告", "表格识别", "图片转表格"], "skill": "hopkit-table-scan", "key": "all", "paid": "截图转表、公告取数要 Key，按量扣费，先报价"},
+{"stage": "整理表", "need": "节点表里加倒计时公式、多表合并、做透视", "say": ["Excel 公式", "公式", "倒计时", "合并表格", "透视表", "批量处理"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机写公式、做透视，不用 Key"}
+]

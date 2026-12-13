@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把学习计划做成给家长、老师或同学的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "演示", "幻灯片", "家长会"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "梳理知识", "need": "把要学的知识点整理成题库、考点清单、错题分类", "say": ["知识点梳理", "知识点", "考点", "题库", "错题分类", "提纲"], "skill": "hopkit-topic-bank", "key": "none", "free": "本机整理知识点和清单，不用 Key"},
+{"stage": "配图", "need": "做学习计划图、时间轴、阶段进度示意图", "say": ["计划图", "时间轴", "进度图", "示意图", "信息图", "长图"], "skill": "hopkit-infographic", "key": "none", "free": "本机画信息图和时间轴，不用 Key"}
+]

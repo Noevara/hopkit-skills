@@ -1,0 +1,6 @@
+[
+{"stage": "转写", "need": "视频没有字幕，要先把话转成文字", "say": ["转写", "没有字幕", "录音转文字", "视频转文字"], "skill": "hopkit-meeting-minutes", "key": "all", "paid": "录音／视频转写"},
+{"stage": "字幕", "need": "给视频配字幕、烧字幕", "say": ["字幕", "srt", "烧字幕", "时间轴"], "skill": "hopkit-video-subs", "key": "some", "free": "读字幕、对齐、烧进视频", "paid": "转字幕"},
+{"stage": "笔记", "need": "把视频内容做成学习笔记、思维导图", "say": ["笔记", "思维导图", "大纲"], "skill": "hopkit-notes", "key": "none"},
+{"stage": "拆解", "need": "拆爆款视频的结构", "say": ["拆解", "爆款", "对标"], "skill": "hopkit-viral-breakdown", "key": "none"}
+]

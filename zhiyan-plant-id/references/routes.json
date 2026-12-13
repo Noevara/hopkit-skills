@@ -1,0 +1,6 @@
+[
+{"stage": "家居", "need": "养猫养狗：疫苗驱虫日程、能不能吃", "say": ["养猫", "养狗", "宠物"], "skill": "hopkit-pet", "key": "none"},
+{"stage": "家居", "need": "装修预算、阳台装修", "say": ["装修预算", "阳台装修"], "skill": "hopkit-interior", "key": "none"},
+{"stage": "家居", "need": "养花记录、开销做成表格", "say": ["Excel公式", "记账表格"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "家居", "need": "多肉、花草拍照发小红书", "say": ["小红书文案", "种草文案"], "skill": "hopkit-xhs-copy", "key": "none"}
+]

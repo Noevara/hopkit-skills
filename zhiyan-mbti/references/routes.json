@@ -1,0 +1,7 @@
+[
+{"stage": "团队", "need": "团建活动方案、破冰游戏、流程表", "say": ["团建", "破冰", "活动方案"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "团队", "need": "团队组织架构图、分工图", "say": ["组织架构图", "分工", "架构图"], "skill": "hopkit-org-chart", "key": "none"},
+{"stage": "出题", "need": "自己出一套测试题、问卷、答题卡", "say": ["出题", "问卷", "测试题"], "skill": "hopkit-quiz-maker", "key": "none"},
+{"stage": "分享", "need": "发小红书、朋友圈的文案", "say": ["小红书文案", "朋友圈文案"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "娱乐", "need": "解梦、梦见什么是什么意思", "say": ["解梦", "梦见", "周公解梦"], "skill": "hopkit-dream", "key": "none"}
+]

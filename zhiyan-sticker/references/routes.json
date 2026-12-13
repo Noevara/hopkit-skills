@@ -1,0 +1,8 @@
+[
+{"stage": "画形象", "need": "没有合适的照片，用 AI 画一个卡通形象、换几个动作表情", "say": ["画形象", "卡通形象", "AI 画图", "换表情动作"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "抠图", "need": "背景很乱本机抠不干净，用 AI 抠图、换背景、消除路人", "say": ["抠图", "换背景", "去背景", "P图"], "skill": "hopkit-image-edit", "key": "some", "free": "纯色背景抠图、裁剪、加字", "paid": "AI 抠复杂背景、换背景"},
+{"stage": "个人形象", "need": "用本人照片做统一的卡通形象，当头像、出动作图", "say": ["IP 形象", "卡通头像", "个人形象"], "skill": "hopkit-ip-avatar", "key": "all"},
+{"stage": "做漫画", "need": "把几张图排成四格漫画、加对话气泡", "say": ["四格漫画", "对话气泡", "条漫"], "skill": "hopkit-comic", "key": "none"},
+{"stage": "节日祝福", "need": "过节给家人朋友写祝福语、做贺卡", "say": ["祝福语", "拜年", "贺卡"], "skill": "hopkit-greetings", "key": "none"},
+{"stage": "照片动起来", "need": "让照片里的人、宠物真的动起来（AI 生成视频）", "say": ["照片动起来", "照片活过来", "AI 视频"], "skill": "hopkit-video-clip", "key": "all"}
+]

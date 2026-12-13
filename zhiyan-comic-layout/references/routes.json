@@ -1,0 +1,7 @@
+[
+{"stage": "做图", "need": "每格的图要 AI 画、改图、抠图", "say": ["AI 画图", "画插图", "改图", "抠图"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、加字", "paid": "AI 画图、改图"},
+{"stage": "写作", "need": "故事想续写、扩写", "say": ["续写", "扩写", "编故事"], "skill": "hopkit-continue-write", "key": "none"},
+{"stage": "做图", "need": "做成给孩子看的绘本", "say": ["绘本", "自制绘本", "绘本排版"], "skill": "hopkit-picture-book", "key": "none"},
+{"stage": "写作", "need": "短视频分镜、口播脚本", "say": ["分镜脚本", "短视频脚本", "拍摄脚本"], "skill": "hopkit-video-script", "key": "none"},
+{"stage": "做图", "need": "PDF 合并、压缩、加水印", "say": ["PDF合并", "压缩PDF", "水印"], "skill": "hopkit-pdf-tools", "key": "none"}
+]

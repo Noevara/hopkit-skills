@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "评论还在截图、PDF、商品页面里，要批量识别成评论表", "say": ["评论截图", "评论图片", "页面截图", "PDF", "截图", "识别表格", "图片转表格", "扫描件", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别评论截图和 PDF"},
+{"stage": "做汇报", "need": "评论分析、差评改进计划做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "评论复盘", "差评分析", "差评", "评论分析", "质量报告", "月报", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "看广告", "need": "差评背后是流量和关键词问题，要接着看广告报表", "say": ["广告报表", "ACOS", "PPC", "关键词", "广告诊断", "投放", "搜索词"], "skill": "hopkit-amz-ad", "key": "none", "free": "本机诊断广告报表，不用 Key"}
+]

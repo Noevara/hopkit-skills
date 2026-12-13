@@ -1,0 +1,6 @@
+[
+{"stage": "做表格", "need": "自己的表里写公式、汇总、透视，或把指标算法放进 Excel", "say": ["Excel 公式", "函数", "表格怎么算"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "财务测算", "need": "写商业计划书，做未来三年收入、支出、现金流的测算", "say": ["商业计划书", "财务测算", "融资", "盈亏平衡"], "skill": "hopkit-bp-writer", "key": "none"},
+{"stage": "做汇报", "need": "把分析结果做成 PPT 汇报", "say": ["做PPT", "汇报", "幻灯片"], "skill": "hopkit-ppt-maker", "key": "none"},
+{"stage": "写报告", "need": "把数据分析写成 Word 报告", "say": ["分析报告", "Word 报告", "调研报告"], "skill": "hopkit-research-report", "key": "none"}
+]

@@ -1,0 +1,9 @@
+[
+{"stage": "开店", "need": "开网店、小店的整套准备", "say": ["开店", "开网店", "小店"], "skill": "hopkit-shop-kit", "key": "none"},
+{"stage": "开店", "need": "菜单、价目表设计", "say": ["菜单", "价目表"], "skill": "hopkit-menu-design", "key": "none"},
+{"stage": "融资", "need": "商业计划书", "say": ["商业计划书", "BP", "融资"], "skill": "hopkit-bp-writer", "key": "none"},
+{"stage": "合同", "need": "合伙协议、租房合同核对", "say": ["合伙协议", "合同", "租赁合同"], "skill": "hopkit-contract-check", "key": "none"},
+{"stage": "宣传", "need": "开业海报、招牌图", "say": ["开业海报", "海报", "宣传图"], "skill": "hopkit-social-poster", "key": "none"},
+{"stage": "宣传", "need": "小红书、朋友圈文案", "say": ["小红书文案", "种草文案"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "起名", "need": "给宝宝起名", "say": ["宝宝起名", "取名字"], "skill": "hopkit-baby-name", "key": "none"}
+]

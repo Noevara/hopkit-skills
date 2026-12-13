@@ -1,0 +1,5 @@
+[
+{"stage": "做海报", "need": "把一周计划做成桌面海报、贴墙上的周计划表", "say": ["海报", "桌面海报", "贴墙", "周计划海报", "壁纸", "打印出来贴"], "skill": "hopkit-poster", "key": "none", "free": "本机排版出海报，不用 Key"},
+{"stage": "配图", "need": "给计划配激励图、封面图、打卡插画", "say": ["配图", "激励图", "封面图", "插画", "配张图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成配图和封面"},
+{"stage": "做汇报", "need": "把周计划、专注情况做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "周报", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

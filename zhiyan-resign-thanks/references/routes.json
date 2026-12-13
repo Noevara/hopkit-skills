@@ -1,0 +1,9 @@
+[
+{"stage": "求职", "need": "简历、求职信、面试准备", "say": ["简历", "求职", "面试"], "skill": "hopkit-cv", "key": "none"},
+{"stage": "求职", "need": "找下一份工作的规划", "say": ["找工作", "跳槽", "投简历"], "skill": "hopkit-job-hunt", "key": "none"},
+{"stage": "工作", "need": "离职前的工作总结、述职报告", "say": ["工作总结", "述职", "年终总结"], "skill": "hopkit-work-summary", "key": "none"},
+{"stage": "维权", "need": "欠薪、不缴社保、违法解除的维权函", "say": ["欠薪", "维权", "劳动仲裁", "经济补偿"], "skill": "hopkit-rights-letter", "key": "none"},
+{"stage": "上台", "need": "欢送会、离职告别的发言", "say": ["告别发言", "欢送会", "发言稿"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "写作", "need": "检讨书、道歉信", "say": ["检讨书", "道歉信"], "skill": "hopkit-apology-letter", "key": "none"},
+{"stage": "改稿", "need": "查错别字、病句", "say": ["错别字", "病句", "校对"], "skill": "hopkit-polish-cn", "key": "none"}
+]

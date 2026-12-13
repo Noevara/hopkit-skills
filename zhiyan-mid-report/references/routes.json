@@ -1,0 +1,9 @@
+[
+{"stage": "汇报", "need": "中期、结题汇报 PPT", "say": ["PPT", "汇报", "答辩", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none"},
+{"stage": "申报", "need": "写基金、课题申请书", "say": ["申请书", "国自然", "基金申请", "课题申报", "本子"], "skill": "hopkit-grant-draft", "key": "none"},
+{"stage": "成果", "need": "论文润色", "say": ["润色", "改论文", "语言"], "skill": "hopkit-paper-polish", "key": "all"},
+{"stage": "成果", "need": "参考文献核对", "say": ["参考文献", "文献格式"], "skill": "hopkit-ref-check", "key": "none"},
+{"stage": "成果", "need": "专利交底书", "say": ["专利", "交底书"], "skill": "hopkit-patent-disclosure", "key": "all"},
+{"stage": "成果", "need": "软著申请材料", "say": ["软著", "软件著作权"], "skill": "hopkit-soft-copyright", "key": "none"},
+{"stage": "总结", "need": "个人年终总结、述职", "say": ["年终总结", "述职", "工作总结"], "skill": "hopkit-work-summary", "key": "none"}
+]

@@ -1,0 +1,5 @@
+[
+{"stage": "封面图", "need": "封面图、首图、配图设计", "say": ["封面图", "首图", "封面", "配图", "做张图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成封面图和配图"},
+{"stage": "改图", "need": "违规图修改：去二维码、改图上的字、遮挡联系方式", "say": ["改图", "去水印", "图上有字", "遮挡", "修图"], "skill": "hopkit-image-edit", "key": "some", "free": "本机裁切、缩放", "paid": "AI 修图、擦除和改字"},
+{"stage": "短视频", "need": "把文案改成短视频口播稿、分镜", "say": ["短视频", "改成视频", "口播稿", "脚本", "分镜"], "skill": "hopkit-video-script", "key": "all", "paid": "AI 写短视频脚本和分镜"}
+]

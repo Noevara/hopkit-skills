@@ -1,0 +1,7 @@
+[
+{"stage": "知识产权", "need": "专利交底书", "say": ["专利", "交底书", "发明专利"], "skill": "hopkit-patent-disclosure", "key": "all"},
+{"stage": "上线前", "need": "隐私政策、用户协议检查", "say": ["隐私政策", "用户协议", "个人信息保护"], "skill": "hopkit-privacy-check", "key": "none"},
+{"stage": "上线前", "need": "合同审查（委托开发合同等）", "say": ["合同", "委托开发", "外包合同"], "skill": "hopkit-contract-check", "key": "none"},
+{"stage": "项目", "need": "中期、结题报告（软著算成果）", "say": ["中期报告", "结题报告", "结题"], "skill": "hopkit-mid-report", "key": "none"},
+{"stage": "汇报", "need": "项目汇报 PPT", "say": ["PPT", "汇报", "答辩"], "skill": "hopkit-report-ppt", "key": "none"}
+]

@@ -1,0 +1,10 @@
+[
+{"stage": "音乐", "need": "原创配乐", "say": ["没有音乐", "配乐", "背景音乐", "bgm", "纯音乐"], "skill": "hopkit-bgm", "key": "all"},
+{"stage": "音乐", "need": "带歌词的歌", "say": ["写歌", "出歌", "生日歌", "作曲"], "skill": "hopkit-song-writer", "key": "some", "free": "歌词模板、查押韵", "paid": "歌词做成歌"},
+{"stage": "视频", "need": "带歌词字幕的 MV", "say": ["MV", "歌词字幕", "歌词视频", "卡拉OK"], "skill": "hopkit-mv-maker", "key": "some", "free": "按字数对时、合成 MV", "paid": "模型听歌对时、按歌词出画面"},
+{"stage": "视频", "need": "剪口播、加字幕", "say": ["口播", "字幕", "语音转字幕", "剪掉停顿"], "skill": "hopkit-video-subs", "key": "some", "free": "剪口播、拼接、烧字幕", "paid": "语音转字幕"},
+{"stage": "视频", "need": "配音、旁白", "say": ["配音", "旁白", "解说"], "skill": "hopkit-voiceover", "key": "some", "paid": "配音"},
+{"stage": "素材", "need": "照片动起来", "say": ["照片动起来", "动起来", "老照片"], "skill": "hopkit-photo-motion", "key": "some", "free": "本机视差动起来", "paid": "AI 动起来"},
+{"stage": "素材", "need": "AI 视频片段", "say": ["生成视频", "AI视频", "视频片段"], "skill": "hopkit-video-clip", "key": "all"},
+{"stage": "素材", "need": "封面", "say": ["封面", "标题图"], "skill": "hopkit-cover-card", "key": "some", "free": "按卡片文字排版出图", "paid": "AI 背景图"}
+]

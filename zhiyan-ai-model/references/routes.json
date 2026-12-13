@@ -1,0 +1,6 @@
+[
+{"stage": "出图", "need": "AI 模特上身图、服装图", "say": ["上身图", "模特图", "AI模特", "换模特", "出图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成上身图"},
+{"stage": "换背景", "need": "商品图换背景、去杂物", "say": ["换背景", "抠图", "去杂物", "白底"], "skill": "hopkit-image-edit", "key": "some", "free": "本机裁切、调色、加字", "paid": "AI 改图"},
+{"stage": "主图", "need": "白底主图、主图尺寸", "say": ["主图", "白底图", "商品主图"], "skill": "hopkit-ecom-image", "key": "none"},
+{"stage": "视频", "need": "模特走动的视频", "say": ["视频", "上身视频", "动态"], "skill": "hopkit-video-clip", "key": "all", "paid": "图生视频"}
+]

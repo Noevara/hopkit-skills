@@ -1,0 +1,11 @@
+[
+{"stage": "分发", "need": "同一篇改成小红书、知乎、口播稿", "say": ["一稿多发", "改成小红书"], "skill": "hopkit-multi-platform", "key": "none"},
+{"stage": "图文", "need": "小红书种草笔记", "say": ["小红书文案", "种草文案"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "封面", "need": "公众号封面图、头图", "say": ["公众号封面", "封面图"], "skill": "hopkit-cover-card", "key": "some"},
+{"stage": "改稿", "need": "查错别字、病句", "say": ["错别字", "病句"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "改稿", "need": "去掉 AI 味", "say": ["去 AI 味", "降 AI 率"], "skill": "hopkit-de-aigc", "key": "none"},
+{"stage": "写作", "need": "照着自己的文风写", "say": ["模仿文风", "我的风格"], "skill": "hopkit-style-writer", "key": "some"},
+{"stage": "写作", "need": "续写、扩写一篇稿子", "say": ["续写", "扩写"], "skill": "hopkit-continue-write", "key": "none"},
+{"stage": "视频", "need": "同题材拍短视频", "say": ["短视频脚本", "口播文案"], "skill": "hopkit-video-script", "key": "none"},
+{"stage": "发布", "need": "发布前查违禁词、隐私", "say": ["违禁词", "广告法"], "skill": "hopkit-publish-check", "key": "none"}
+]

@@ -1,0 +1,9 @@
+[
+{"stage": "问卷", "need": "量表的信度效度、因子分析、中介调节（论文用）", "say": ["信度", "效度", "因子分析", "中介", "调节", "结构方程"], "skill": "hopkit-survey-stats", "key": "none"},
+{"stage": "统计", "need": "t 检验、方差分析、回归，出三线表", "say": ["t检验", "方差分析", "回归", "SPSS"], "skill": "hopkit-spss", "key": "none"},
+{"stage": "画图", "need": "单独画论文图、改图的样式", "say": ["画图", "柱状图", "配图", "作图"], "skill": "hopkit-data-figure", "key": "none"},
+{"stage": "汇报", "need": "把结果做成网页报告、看板", "say": ["网页报告", "看板", "网页"], "skill": "hopkit-html-report", "key": "none"},
+{"stage": "汇报", "need": "调研结果做成汇报 PPT", "say": ["PPT", "汇报", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none"},
+{"stage": "发出去前", "need": "原始数据脱敏、打码（姓名、手机号、身份证）", "say": ["脱敏", "打码", "隐私"], "skill": "hopkit-privacy-check", "key": "none"},
+{"stage": "写稿", "need": "社会实践报告、心得、总结", "say": ["实践报告", "心得", "工作总结"], "skill": "hopkit-writing-assistant", "key": "none"}
+]

@@ -1,0 +1,12 @@
+[
+{"stage": "找和读", "need": "PDF 整理成文献表", "say": ["pdf", "素材表", "读文献", "文献卡片", "整理文献"], "skill": "hopkit-lit-table", "key": "none"},
+{"stage": "找和读", "need": "每日新文献", "say": ["新文献", "追文献", "文献推送"], "skill": "hopkit-lit-daily", "key": "none"},
+{"stage": "找和读", "need": "Zotero 文献库", "say": ["zotero"], "skill": "hopkit-zotero", "key": "none"},
+{"stage": "找和读", "need": "EndNote 文献库", "say": ["endnote"], "skill": "hopkit-endnote", "key": "none"},
+{"stage": "核对", "need": "参考文献核验", "say": ["文献真假", "核验", "参考文献对不对", "引用格式"], "skill": "hopkit-ref-check", "key": "none"},
+{"stage": "核对", "need": "重复段和引号自查", "say": ["降重", "重复", "查重"], "skill": "hopkit-paper-reduce", "key": "none"},
+{"stage": "核对", "need": "AI 痕迹自查", "say": ["aigc", "ai痕迹", "ai率"], "skill": "hopkit-ai-trace", "key": "none"},
+{"stage": "写", "need": "论文润色", "say": ["润色", "英文改"], "skill": "hopkit-paper-polish", "key": "all"},
+{"stage": "写", "need": "毕业论文排版", "say": ["排版"], "skill": "hopkit-thesis-format", "key": "none"},
+{"stage": "写", "need": "选题查新", "say": ["选题", "查新"], "skill": "hopkit-topic-check", "key": "none"}
+]

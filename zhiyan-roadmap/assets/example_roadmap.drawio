@@ -1,0 +1,66 @@
+<mxfile version="21.0.0">
+  <diagram name="技术路线图">
+    <mxGraphModel dx="800" dy="600" grid="0" gridSize="10"
+                  guides="1" tooltips="1" connect="1" arrows="1"
+                  fold="1" page="0" pageScale="1" pageWidth="1169"
+                  pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- 节点 -->
+        <mxCell id="A1" value="研究背景" parent="1" vertex="1"
+                style="rounded=1;arcSize=30;fillColor=#E8F1FB;strokeColor=#2B6CB0;fontColor=#1A365D;fontSize=13;fontStyle=1;">
+          <mxGeometry x="80" y="200" width="140" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="B1" value="研究问题" parent="1" vertex="1"
+                style="rounded=0;fillColor=#FFFFFF;strokeColor=#4A90D9;fontColor=#1A202C;fontSize=13;">
+          <mxGeometry x="300" y="200" width="140" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="C1" value="实验达标？" parent="1" vertex="1"
+                style="shape=rhombus;fillColor=#FFF4E5;strokeColor=#DD6B20;fontColor=#7B341E;fontSize=12;">
+          <mxGeometry x="520" y="188" width="140" height="68" as="geometry" />
+        </mxCell>
+
+        <mxCell id="D1" value="结论与创新点" parent="1" vertex="1"
+                style="rounded=1;arcSize=30;fillColor=#E6F4EA;strokeColor=#2F855A;fontColor=#1C4532;fontSize=13;fontStyle=1;">
+          <mxGeometry x="740" y="200" width="140" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="D2" value="优化参数" parent="1" vertex="1"
+                style="rounded=0;dashed=1;fillColor=#FFF8F0;strokeColor=#DD6B20;fontColor=#7B341E;fontSize=12;">
+          <mxGeometry x="520" y="310" width="140" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- 连线 -->
+        <mxCell id="E1" value="" edge="1" source="A1" target="B1" parent="1"
+                style="edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="E2" value="" edge="1" source="B1" target="C1" parent="1"
+                style="edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="E3" value="是" edge="1" source="C1" target="D1" parent="1"
+                style="edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="E4" value="否" edge="1" source="C1" target="D2" parent="1"
+                style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="E5" value="" edge="1" source="D2" target="B1" parent="1"
+                style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

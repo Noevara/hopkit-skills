@@ -1,0 +1,6 @@
+[
+{"stage": "整理证据", "need": "把聊天截图、工资条、合同照片合成一个 PDF、压缩、加页码", "say": ["合并PDF", "图片转PDF", "证据整理"], "skill": "hopkit-pdf-tools", "key": "none"},
+{"stage": "防骗", "need": "遇到要先交钱的「代理维权」「包赢官司」，查是不是骗局", "say": ["是不是骗子", "防骗", "诈骗"], "skill": "hopkit-anti-fraud", "key": "none"},
+{"stage": "辞职信", "need": "写辞职信、离职申请、交接清单（被迫辞职的要写明公司哪一条违法，不写个人原因）", "say": ["辞职信", "离职申请", "交接清单"], "skill": "hopkit-resign-thanks", "key": "none"},
+{"stage": "写文书", "need": "写情况说明、申诉信、Word 排版", "say": ["情况说明", "申诉信", "Word 排版"], "skill": "hopkit-office-assistant", "key": "none"}
+]

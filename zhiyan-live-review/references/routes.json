@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把直播复盘报告做成复盘会、周会的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "复盘会", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "报告里放场观/转化趋势图、数据图、封面", "say": ["配图", "数据图", "趋势图", "封面图", "信息图", "插图", "图表"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成配图和封面"},
+{"stage": "整理表", "need": "多场数据合并、透视、加公式、清洗", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "多场合并", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none"}
+]

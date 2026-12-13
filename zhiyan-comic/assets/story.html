@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>story</title>
+<style>
+  @page { margin: 0 }
+  html, body { margin: 0; padding: 0; background: #fff; font-family: /*FONT*/; color: #1b1b1b;
+               -webkit-font-smoothing: antialiased }
+  .page { width: 1080px; box-sizing: border-box; padding: 26px; background: #fff }
+  .ttl { font-size: 40px; font-weight: 800; margin: 4px 2px 22px; letter-spacing: 1px }
+  .panel { position: relative; margin: 0 0 22px; border: 4px solid #1b1b1b; border-radius: 10px;
+           overflow: hidden; background: #fff }
+  .panel:last-child { margin-bottom: 0 }
+  .panel img { width: 100%; display: block }
+  .nar { position: absolute; left: 22px; right: 22px; top: 22px; background: rgba(255, 255, 255, .95);
+         border-left: 10px solid #1b1b1b; padding: 10px 18px; font-size: 30px; line-height: 1.5; border-radius: 4px }
+  .bub { position: absolute; max-width: 54%; background: #fff; border: 4px solid #1b1b1b;
+         border-radius: 22px; padding: 10px 20px }
+  .who { font-size: 22px; font-weight: 700; color: #8b8b8b; margin-bottom: 2px }
+  .txt { font-size: 34px; font-weight: 600; line-height: 1.42; word-break: break-word }
+  .bub::after { content: ""; position: absolute; width: 20px; height: 20px; background: #fff }
+  .p-tr { right: 24px; top: 24px } .p-tl { left: 24px; top: 24px }
+  .p-br { right: 24px; bottom: 24px } .p-bl { left: 24px; bottom: 24px }
+  .p-tc { left: 50%; transform: translateX(-50%); top: 24px }
+  .p-bc { left: 50%; transform: translateX(-50%); bottom: 24px }
+  .t-bl::after { left: 34px; bottom: -20px; transform: rotate(45deg);
+                 border-left: 4px solid #1b1b1b; border-bottom: 4px solid #1b1b1b }
+  .t-br::after { right: 34px; bottom: -20px; transform: rotate(45deg);
+                 border-right: 4px solid #1b1b1b; border-bottom: 4px solid #1b1b1b }
+  .t-tl::after { left: 34px; top: -20px; transform: rotate(45deg);
+                 border-left: 4px solid #1b1b1b; border-top: 4px solid #1b1b1b }
+  .t-tr::after { right: 34px; top: -20px; transform: rotate(45deg);
+                 border-right: 4px solid #1b1b1b; border-top: 4px solid #1b1b1b }
+</style></head>
+<body><div class="page"></div>
+<script>
+const D = /*DATA*/;
+const POSCLASS = { "右上": ["p-tr", "t-bl"], "左上": ["p-tl", "t-br"],
+                   "左下": ["p-bl", "t-tr"], "右下": ["p-br", "t-tl"],
+                   "中上": ["p-tc", "t-bl"], "中下": ["p-bc", "t-tr"] };
+const page = document.querySelector('.page');
+if (D.title) {
+  const t = document.createElement('div');
+  t.className = 'ttl';
+  t.textContent = D.title;
+  page.appendChild(t);
+}
+for (const p of D.panels) {
+  const box = document.createElement('div');
+  box.className = 'panel';
+  const img = document.createElement('img');
+  img.src = p.img;
+  img.alt = '';
+  box.appendChild(img);
+  if (p.nar) {
+    const nar = document.createElement('div');
+    nar.className = 'nar';
+    nar.textContent = p.nar;
+    box.appendChild(nar);
+  }
+  for (const b of p.bubbles || []) {
+    const el = document.createElement('div');
+    const cls = POSCLASS[b.pos] || POSCLASS["右上"];
+    el.className = 'bub ' + cls[0] + ' ' + cls[1];
+    if (b.who) {
+      const who = document.createElement('div');
+      who.className = 'who';
+      who.textContent = b.who;
+      el.appendChild(who);
+    }
+    const txt = document.createElement('div');
+    txt.className = 'txt';
+    txt.textContent = b.text || '';
+    el.appendChild(txt);
+    box.appendChild(el);
+  }
+  page.appendChild(box);
+}
+window.__zyReady = (async () => {
+  await Promise.all(Array.from(document.images).map((i) => i.decode().catch(() => {})));
+  await document.fonts.ready;
+  document.querySelectorAll('.panel').forEach((box) => {
+    const nar = box.querySelector('.nar');
+    if (!nar) return;
+    const off = 22 + nar.offsetHeight + 16;
+    box.querySelectorAll('.bub').forEach((b) => {
+      if (b.classList.contains('p-tr') || b.classList.contains('p-tl') || b.classList.contains('p-tc')) {
+        b.style.top = off + 'px';
+      }
+    });
+  });
+  const h = Math.ceil(document.documentElement.scrollHeight);
+  return { shots: [{ file: D.out, x: 0, y: 0, w: 1080, h: h }], height: h };
+})();
+</script>
+</body></html>

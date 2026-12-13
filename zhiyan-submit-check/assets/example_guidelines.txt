@@ -1,0 +1,33 @@
+Journal of Example Science — Guide for Authors
+(Synthetic example for course practice only. Not a real journal.)
+
+1. Article types
+Research Articles report original findings. Review articles are by invitation only.
+
+2. Length
+Word limit: 8000 words for the main text (excluding abstract, references, figure captions and tables).
+The abstract should be no more than 250 words and must not contain references.
+Please provide 4-6 keywords, separated by semicolons.
+
+3. Figures and tables
+Research Articles may include up to 8 figures and up to 6 tables.
+Figures should be supplied as separate TIFF or EPS files at a minimum resolution of 300 dpi (600 dpi for line art).
+Number figures and tables consecutively in the order they are first cited in the text.
+
+4. References
+References: unlimited. Use numbered style in square brackets, e.g. [1], in order of first citation.
+Each reference should include all authors (or the first six followed by et al.), article title, journal abbreviation, year, volume, and page range. Include DOIs where available.
+
+5. Required sections
+Manuscripts must include the following sections in this order:
+Title, Abstract, Keywords, Introduction, Methods, Results, Discussion, Conclusions, Acknowledgements, References.
+
+The following statements are required and must appear before the References:
+- Conflict of Interest Statement
+- Data Availability Statement
+
+If generative AI tools were used in preparing the manuscript, authors must disclose this in a Declaration of Generative AI Use.
+Studies involving human participants or animals must include an Ethics Statement.
+
+6. Formatting
+Double-spaced, 12-point font, continuous line numbers. Submit the manuscript as an editable .docx or .tex file.

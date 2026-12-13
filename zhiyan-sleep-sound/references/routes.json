@@ -1,0 +1,8 @@
+[
+{"stage": "音乐", "need": "原创配乐（有旋律的纯音乐）", "say": ["钢琴曲", "轻音乐", "配乐", "背景音乐", "bgm", "生成音乐", "原创音乐"], "skill": "hopkit-bgm", "key": "some", "free": "把自己的音乐混进视频", "paid": "生成 2 首纯音乐"},
+{"stage": "音乐", "need": "带歌词的歌、摇篮曲", "say": ["写歌", "摇篮曲", "哄睡歌", "儿歌", "作曲"], "skill": "hopkit-song-writer", "key": "some", "free": "歌词模板、查押韵", "paid": "歌词做成歌"},
+{"stage": "放松", "need": "呼吸练习、睡眠日记、情绪记录", "say": ["失眠", "睡不着", "睡眠日记", "呼吸练习", "放松练习", "焦虑", "情绪", "心情"], "skill": "hopkit-mood-log", "key": "none", "free": "全部"},
+{"stage": "声音", "need": "念一段话的语音（冥想引导词、睡前故事）", "say": ["冥想引导", "引导词", "睡前故事", "配音", "朗读", "念出来"], "skill": "hopkit-voiceover", "key": "some", "paid": "配音"},
+{"stage": "视频", "need": "做成视频（配一张图循环播放）", "say": ["做成视频", "视频", "B站", "直播"], "skill": "hopkit-video-subs", "key": "some", "free": "拼接、烧字幕", "paid": "语音转字幕"},
+{"stage": "素材", "need": "封面", "say": ["封面", "标题图"], "skill": "hopkit-cover-card", "key": "some", "free": "按卡片文字排版出图", "paid": "AI 背景图"}
+]

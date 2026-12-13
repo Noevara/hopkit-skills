@@ -1,0 +1,8 @@
+python-docx>=1.1
+pypinyin>=0.50
+openpyxl>=3.1
+Pillow>=10.0
+pillow-heif>=0.16
+opencv-python-headless>=4.9,<5
+numpy>=1.26
+msvc-runtime; sys_platform == "win32"

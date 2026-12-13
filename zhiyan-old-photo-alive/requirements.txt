@@ -1,0 +1,7 @@
+numpy>=1.26
+opencv-python-headless>=4.9
+onnxruntime>=1.18
+imageio-ffmpeg>=0.5.1
+Pillow>=10.0
+pillow-heif>=0.16
+msvc-runtime; sys_platform == "win32"

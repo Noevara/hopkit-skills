@@ -1,0 +1,77 @@
+%% 示例：钙钛矿太阳能电池界面修饰研究 技术路线图（理工科实验研究）
+%% 渲染：roadmap.mjs render example_roadmap.mmd
+flowchart TD
+    subgraph P1["第一阶段：问题提出"]
+        direction TB
+        A1["研究背景<br>钙钛矿电池效率与稳定性瓶颈"]
+        A2["文献调研<br>界面缺陷与非辐射复合"]
+        A3["科学问题<br>界面钝化如何同时提升效率与稳定性"]
+    end
+
+    subgraph P2["第二阶段：方案设计"]
+        direction TB
+        B1["分子设计<br>筛选钝化分子官能团"]
+        B2["理论计算<br>DFT 吸附能与能级"]
+        B3["确定实验方案<br>浓度 / 退火温度梯度"]
+    end
+
+    subgraph P3["第三阶段：制备与表征"]
+        direction TB
+        C1["基底清洗与传输层制备"]
+        C2["钙钛矿薄膜沉积"]
+        C3["界面修饰层旋涂"]
+        C4["器件封装"]
+        C5["形貌与结构表征<br>SEM / XRD / AFM"]
+        C6["光电性能测试<br>J-V / EQE / PL"]
+    end
+
+    D1{"实验结果符合预期？"}
+    D2["优化工艺参数<br>浓度 / 温度 / 时间"]
+
+    subgraph P4["第四阶段：机理与稳定性"]
+        direction TB
+        E1["缺陷态分析<br>TRPL / SCLC"]
+        E2["能级排列分析<br>UPS / KPFM"]
+        E3["稳定性测试<br>湿热 / 光照 / 热老化"]
+        D3{"稳定性达标？<br>T80 ≥ 1000 h"}
+    end
+
+    subgraph P5["第五阶段：成果产出"]
+        direction TB
+        F1["界面钝化机理模型"]
+        F2["高效稳定器件工艺"]
+        F3["论文与专利"]
+    end
+
+    A1 --> A2 --> A3
+    A3 --> B1
+    B1 --> B2 --> B3
+    B3 --> C1 --> C2 --> C3 --> C4
+    C4 --> C5
+    C4 --> C6
+    C5 --> D1
+    C6 --> D1
+    D1 -- 否 --> D2
+    D2 -.-> B3
+    D1 -- 是 --> E1
+    D1 -- 是 --> E2
+    E1 --> E3
+    E2 --> E3
+    E3 --> D3
+    D3 -- 否 --> D2
+    D3 -- 是 --> F1
+    D3 -- 是 --> F2
+    F1 --> F3
+    F2 --> F3
+
+    classDef stage fill:#E8F1FB,stroke:#2B6CB0,stroke-width:1.5px,color:#1A365D
+    classDef step fill:#FFFFFF,stroke:#4A90D9,stroke-width:1px,color:#1A202C
+    classDef decision fill:#FFF4E5,stroke:#DD6B20,stroke-width:1.5px,color:#7B341E
+    classDef output fill:#E6F4EA,stroke:#2F855A,stroke-width:1.5px,color:#1C4532
+    classDef loop fill:#FFF8F0,stroke:#DD6B20,stroke-width:1px,stroke-dasharray:4 3,color:#7B341E
+
+    class A1,A2,A3,B1,B2,B3,C1,C2,C3,C4,C5,C6,E1,E2,E3 step
+    class D1,D3 decision
+    class D2 loop
+    class F1,F2,F3 output
+    class P1,P2,P3,P4,P5 stage

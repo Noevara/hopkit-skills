@@ -1,0 +1,20 @@
+[
+{"stage": "工作文书", "need": "公文", "say": ["公文", "通知", "请示", "函", "报告格式"], "skill": "hopkit-official-doc", "key": "none"},
+{"stage": "工作文书", "need": "周报月报总结", "say": ["周报", "月报", "总结", "述职", "年终"], "skill": "hopkit-weekly-report", "key": "none"},
+{"stage": "工作文书", "need": "会议纪要", "say": ["纪要", "会议"], "skill": "hopkit-meeting-minutes", "key": "some", "free": "已有文字记录的整理、生成 Word", "paid": "录音转写"},
+{"stage": "工作文书", "need": "学术与英文邮件", "say": ["邮件", "英文邮件"], "skill": "hopkit-academic-email", "key": "none"},
+{"stage": "工作文书", "need": "简历", "say": ["简历", "求职信"], "skill": "hopkit-job-hunt", "key": "none"},
+{"stage": "生活文书", "need": "维权投诉文书", "say": ["投诉", "维权", "退款", "仲裁"], "skill": "hopkit-rights-letter", "key": "none"},
+{"stage": "生活文书", "need": "看合同", "say": ["合同"], "skill": "hopkit-contract-check", "key": "none"},
+{"stage": "新媒体", "need": "按我的风格写", "say": ["仿写", "风格", "文风"], "skill": "hopkit-style-writer", "key": "some", "free": "建内容包、核对草稿", "paid": "视频转写"},
+{"stage": "新媒体", "need": "一稿多平台", "say": ["小红书", "公众号", "知乎", "多平台"], "skill": "hopkit-multi-platform", "key": "none"},
+{"stage": "新媒体", "need": "口播稿", "say": ["口播", "脚本", "提词器", "演讲"], "skill": "hopkit-talk-script", "key": "none"},
+{"stage": "新媒体", "need": "违禁词检查", "say": ["违禁词", "广告法", "能不能发"], "skill": "hopkit-publish-check", "key": "none"},
+{"stage": "长篇", "need": "书稿", "say": ["书稿", "写书", "教材"], "skill": "hopkit-book-writer", "key": "none"},
+{"stage": "长篇", "need": "旧文改写连载", "say": ["旧文", "连载"], "skill": "hopkit-story-mine", "key": "some", "free": "导入、生成、连载", "paid": "定级"},
+{"stage": "学术", "need": "论文润色", "say": ["润色", "论文润色"], "skill": "hopkit-paper-polish", "key": "all"},
+{"stage": "学术", "need": "AI 痕迹自查", "say": ["AIGC", "AI率", "ai味", "痕迹"], "skill": "hopkit-ai-trace", "key": "none"},
+{"stage": "学术", "need": "审稿回复", "say": ["审稿", "返修"], "skill": "hopkit-review-response", "key": "none"},
+{"stage": "学术", "need": "基金申请书", "say": ["国自然", "基金", "申请书"], "skill": "hopkit-grant-draft", "key": "none"},
+{"stage": "备考", "need": "作文批改", "say": ["作文", "备考"], "skill": "hopkit-exam-prep", "key": "some", "free": "学习计划、错题本、练习卷、作文批改", "paid": "照片和扫描件识别"}
+]

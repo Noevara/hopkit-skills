@@ -1,0 +1,8 @@
+[
+{"stage": "过年", "need": "拜年海报、店铺新年海报", "say": ["海报", "拜年图", "新年海报", "促销"], "skill": "hopkit-social-poster", "key": "some", "free": "排版出图、一图多尺寸", "paid": "AI 背景图"},
+{"stage": "过年", "need": "AI 画新年插画", "say": ["画图", "生图", "插画", "生肖图", "年画"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "过年", "need": "拜年视频的封面和卡片", "say": ["封面", "卡片", "贺卡"], "skill": "hopkit-cover-card", "key": "some", "free": "按卡片文字排版出图", "paid": "AI 背景图"},
+{"stage": "过年", "need": "新年歌、拜年歌", "say": ["写歌", "拜年歌", "新年歌"], "skill": "hopkit-song-writer", "key": "some", "free": "歌词模板、查押韵", "paid": "歌词做成歌"},
+{"stage": "过年", "need": "年会致辞、拜年口播", "say": ["致辞", "口播", "拜年视频", "年会"], "skill": "hopkit-talk-script", "key": "none"},
+{"stage": "过年", "need": "年终总结", "say": ["年终总结", "工作总结", "述职"], "skill": "hopkit-work-summary", "key": "none"}
+]

@@ -1,0 +1,5 @@
+[
+{"stage": "拍成视频", "need": "把分镜剧本拍成培训短视频、做剪辑成片", "say": ["拍成视频", "拍摄", "短视频", "剪辑", "视频成片", "宣传片", "微电影"], "skill": "hopkit-video-clip", "key": "all", "paid": "AI 生成/剪辑培训情景剧视频，按量扣费"},
+{"stage": "做汇报", "need": "把培训方案、场次安排做成给管理层的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "培训汇报", "演示", "幻灯片", "宣贯会"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出培训汇报 PPT，不用 Key"},
+{"stage": "配音", "need": "给角色台词配音、做旁白和片头解说", "say": ["配音", "旁白", "录音", "声音", "口播", "音频"], "skill": "hopkit-voiceover", "key": "all", "paid": "AI 配音和旁白，按量扣费"}
+]

@@ -1,0 +1,11 @@
+{
+  "_说明": "视觉规范。theme 可选 classic / paper / night / mist / teal / warm（含义见技能的 references/visual.md）；primary 留空就用主题自带的主色，要换就写 #RRGGBB；font 写 sans（黑体）或 serif（宋体）；avatar 写头像图片的路径（可选）。",
+  "theme": "teal",
+  "primary": "",
+  "font": "sans",
+  "author": "",
+  "account": "",
+  "avatar": "",
+  "footer": "",
+  "ai_label": true
+}

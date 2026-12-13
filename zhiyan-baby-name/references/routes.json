@@ -1,0 +1,7 @@
+[
+{"stage": "起好名以后", "need": "满月酒、百日宴请柬", "say": ["请柬", "满月酒", "百日宴", "邀请函"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "起好名以后", "need": "满月、百日、生日祝福语和贺卡", "say": ["祝福语", "贺卡", "满月祝福"], "skill": "hopkit-greetings", "key": "none"},
+{"stage": "起好名以后", "need": "春联、对联（核对平仄）", "say": ["对联", "春联"], "skill": "hopkit-spring-couplet", "key": "none"},
+{"stage": "养育", "need": "育儿问题、作息、辅食", "say": ["育儿", "作息", "辅食", "哄睡"], "skill": "hopkit-parenting-coach", "key": "none"},
+{"stage": "照片", "need": "宝宝证件照、换底色（办户口、医保、护照）", "say": ["证件照", "换底色", "户口照片"], "skill": "hopkit-portrait-photo", "key": "none"}
+]

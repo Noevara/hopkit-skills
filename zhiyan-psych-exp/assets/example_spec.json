@@ -1,0 +1,41 @@
+{
+  "_说明": "示例：3（一致性）× 2（线索）× 2（组别）混合设计的 Stroop 实验，PsychoPy 导出，一个被试一个 .csv。",
+  "title": "注意训练对 Stroop 效应的影响",
+  "data": "../data",
+  "style": "中文期刊",
+  "format": "trial",
+  "subject": "participant",
+  "rt": "key_resp.rt",
+  "accuracy": "key_resp.corr",
+  "trials": {"drop": [{"column": "phase", "values": ["practice"]}]},
+  "within": {
+    "一致性": {"column": "congruency", "levels": {"con": "一致", "incon": "不一致", "neu": "中性"}},
+    "线索": {"column": "cue", "levels": {"valid": "有效", "invalid": "无效"}}
+  },
+  "between": {
+    "组别": {"column": "group", "levels": {"1": "训练组", "2": "对照组"}}
+  },
+  "cleaning": {
+    "_依据": "按预注册：去掉错误试次、短于 200 ms 和长于 2000 ms（程序反应时限）的试次，再去掉每名被试每个条件内超出 ±2.5 SD 的试次；总正确率低于 70% 的被试剔除。",
+    "drop_errors": true,
+    "rt_min": 200,
+    "rt_max": 2000,
+    "sd": 2.5,
+    "sd_by": "cell",
+    "min_accuracy": 0.7,
+    "max_trial_loss": 0.3,
+    "stat": "mean"
+  },
+  "exclude_subjects": [
+    {"id": "sub-12", "reason": "实验中途离开，只完成一半试次"}
+  ],
+  "analyses": [
+    {"type": "anova", "dv": "rt", "hypothesis": [
+      {"id": "H1", "text": "不一致条件的反应时长于一致条件", "effect": "一致性", "expect": "不一致 > 一致"},
+      {"id": "H2", "text": "训练组的 Stroop 效应小于对照组", "effect": "一致性×组别"}
+    ]},
+    {"type": "anova", "dv": "acc", "within": ["一致性"], "between": ["组别"], "plot": "line"},
+    {"type": "ttest", "dv": "rt", "factor": "一致性", "a": "不一致", "b": "一致", "at": {"组别": "训练组"}},
+    {"type": "anova", "dv": "rt", "within": ["一致性"], "between": ["组别"], "transform": "log", "plot": false}
+  ]
+}

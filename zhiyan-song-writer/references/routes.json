@@ -1,0 +1,7 @@
+[
+{"stage": "声音", "need": "背景音乐", "say": ["配乐", "纯音乐", "bgm", "背景音乐"], "skill": "hopkit-bgm", "key": "all"},
+{"stage": "声音", "need": "AI 配音", "say": ["配音", "朗读", "文字转语音", "念出来"], "skill": "hopkit-voiceover", "key": "all"},
+{"stage": "视频", "need": "剪口播和字幕", "say": ["字幕", "歌词字幕", "剪辑", "剪视频"], "skill": "hopkit-video-subs", "key": "some", "free": "剪口播、拼接、烧字幕", "paid": "语音转字幕"},
+{"stage": "视频", "need": "AI 视频片段", "say": ["MV", "生成视频", "AI视频", "做视频", "视频素材"], "skill": "hopkit-video-clip", "key": "all"},
+{"stage": "图片", "need": "歌曲封面", "say": ["封面", "专辑封面", "卡片"], "skill": "hopkit-cover-card", "key": "some", "free": "按卡片文字排版出图", "paid": "AI 背景图"}
+]

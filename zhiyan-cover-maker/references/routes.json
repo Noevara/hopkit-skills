@@ -1,0 +1,8 @@
+[
+{"stage": "做背景", "need": "没有合适的画面，用 AI 画一张封面底图", "say": ["AI 画图", "生成背景", "底图", "插画"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "做海报", "need": "活动海报、课程海报、朋友圈图，查广告用语", "say": ["海报", "活动海报", "朋友圈图", "宣传图"], "skill": "hopkit-social-poster", "key": "some", "free": "排版出图、一图多尺寸", "paid": "AI 背景图"},
+{"stage": "图文封面", "need": "公众号封面、小红书图文的文字卡片", "say": ["公众号封面", "文字卡片", "知识卡片", "小红书图文"], "skill": "hopkit-cover-card", "key": "some", "free": "模板排版", "paid": "AI 背景图"},
+{"stage": "写脚本", "need": "写视频脚本、分镜、口播稿、起标题", "say": ["视频脚本", "分镜", "口播稿", "视频标题"], "skill": "hopkit-video-script", "key": "none"},
+{"stage": "剪视频", "need": "剪辑、加字幕、配音配乐", "say": ["剪辑", "字幕", "剪视频"], "skill": "hopkit-video-clip", "key": "all"},
+{"stage": "发多个平台", "need": "同一条内容改写成各平台的标题和文案", "say": ["多平台", "一稿多发", "改写"], "skill": "hopkit-multi-platform", "key": "none"}
+]

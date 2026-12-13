@@ -1,0 +1,6 @@
+[
+{"stage": "录入", "need": "招聘平台导出的 PDF、扫描件、拍照简历批量识别成汇总表", "say": ["PDF简历", "扫描件", "拍照", "简历识别", "批量导入", "图片转表格", "OCR", "识别简历"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别 PDF、扫描件简历"},
+{"stage": "写JD", "need": "配岗位职责、任职要求、面试题、面试评分表", "say": ["招聘JD", "岗位职责", "任职要求", "面试题", "面试评分表", "招聘信息", "招聘广告"], "skill": "hopkit-recruit-jd", "key": "none", "free": "本机写 JD 和面试题，不用 Key"},
+{"stage": "做汇报", "need": "招聘进展、人才结构、渠道效果做成汇报 PPT", "say": ["招聘汇报", "汇报PPT", "汇报 PPT", "PPT", "招聘进展", "人才结构", "渠道效果"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "招聘海报、招聘流程图、岗位宣传图", "say": ["招聘海报", "招聘图", "流程图", "岗位配图", "宣传图", "封面图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成招聘海报和宣传图"}
+]

@@ -1,0 +1,6 @@
+[
+{"stage": "数字人", "need": "一张照片加一段话做成会说话的视频", "say": ["数字人", "照片说话", "让照片开口说话", "口播", "虚拟主播"], "skill": "hopkit-video-clip", "key": "all", "free": "口播稿骨架、稿子检查、照片检查、分镜表、字幕", "paid": "合成说话视频"},
+{"stage": "声音", "need": "给口播配一段声音", "say": ["配音", "声音", "克隆声音", "念一遍"], "skill": "hopkit-voiceover", "key": "all", "paid": "配音、克隆声音"},
+{"stage": "照片", "need": "照片太旧、太糊，先修一下", "say": ["老照片", "修复", "翻新", "去划痕"], "skill": "hopkit-old-photo-alive", "key": "none"},
+{"stage": "脚本", "need": "普通短视频的口播稿、拍摄脚本", "say": ["短视频脚本", "拍摄脚本", "分镜", "口播文案"], "skill": "hopkit-video-script", "key": "none"}
+]

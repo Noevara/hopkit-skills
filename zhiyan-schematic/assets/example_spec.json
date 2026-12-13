@@ -1,0 +1,27 @@
+{
+  "title": "钙钛矿薄膜退火机理",
+  "preset": "中文期刊",
+  "layout": "double",
+  "height_mm": 66,
+  "palette": "cool",
+  "elements": [
+    {"id": "g1", "type": "group", "bbox": [2, 10, 80, 50], "text": "a　前驱体溶液", "edge": "#2A6FA8"},
+    {"id": "p1", "type": "circle", "center": [22, 27], "r": 8, "text": "PbI₂\nDMSO", "role": "材料", "font_size": 7},
+    {"id": "p2", "type": "circle", "center": [58, 27], "r": 8, "text": "MA⁺", "role": "试剂", "font_size": 7},
+    {"type": "text", "xy": [40, 25], "text": "配位", "font_size": 6.5},
+    {"type": "arrow", "from": "p1", "to": "p2", "from_side": "right", "to_side": "left",
+     "gap": 1.0, "arrow_style": "双向箭头"},
+    {"id": "film", "type": "box", "xywh": [12, 44, 56, 9], "text": "旋涂成膜（100 ℃ 预烘）", "role": "过程", "font_size": 7},
+
+    {"id": "g2", "type": "group", "bbox": [94, 10, 80, 50], "text": "b　退火结晶", "edge": "#C0392B"},
+    {"id": "q1", "type": "box", "xywh": [101, 24, 30, 9], "text": "中间相", "role": "机理", "font_size": 7},
+    {"id": "q2", "type": "box", "xywh": [138, 24, 30, 9], "text": "钙钛矿", "role": "结果", "font_size": 7},
+    {"type": "arrow", "from": "q1", "to": "q2", "from_side": "right", "to_side": "left", "gap": 1.0},
+    {"type": "text", "xy": [134.5, 17], "text": "150 ℃", "font_size": 6.5},
+    {"type": "text", "xy": [134.5, 38], "text": "DMSO 逸出", "font_size": 6.5, "valign": "top"},
+    {"id": "q3", "type": "box", "xywh": [101, 44, 67, 13], "text": "晶粒尺寸随退火温度升高而增大，\n250 ℃ 出现 PbI₂ 分解", "role": "结论", "font_size": 6.5},
+
+    {"type": "arrow", "from": "film", "to": "q1", "from_side": "right", "to_side": "bottom",
+     "route": "ortho", "dashed": true}
+  ]
+}

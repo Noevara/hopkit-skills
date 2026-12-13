@@ -1,0 +1,6 @@
+[
+{"stage": "活动", "need": "运动会、团建、毕业活动的流程、预算、物料", "say": ["活动方案", "运动会", "团建", "物料"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "做图", "need": "图案 AI 改图、换背景、画一个班徽", "say": ["改图", "换背景", "抠图", "画图"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、加字", "paid": "AI 改图"},
+{"stage": "表格", "need": "班费、收钱登记的 Excel 公式", "say": ["Excel", "公式", "班费"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "做图", "need": "活动海报、节日海报", "say": ["海报", "活动海报"], "skill": "hopkit-festival-poster", "key": "none"}
+]

@@ -1,0 +1,6 @@
+[
+{"stage": "检索", "need": "按关键词找文献、查论文", "say": ["找文献", "查文献", "文献检索", "搜论文", "检索式"], "skill": "hopkit-lit-search", "key": "none"},
+{"stage": "摘要", "need": "把英文摘要写成中文卡片、每天跟踪新文献", "say": ["中文摘要", "文献卡片", "每天推送", "跟踪新论文"], "skill": "hopkit-lit-daily", "key": "some", "free": "查新、打分、列出来", "paid": "中文摘要卡片"},
+{"stage": "整理", "need": "把选中的文献做成对比表", "say": ["文献表", "对比表", "文献综述表"], "skill": "hopkit-lit-table", "key": "none"},
+{"stage": "引用", "need": "参考文献格式核对、改成学校要求的格式", "say": ["参考文献", "引用格式", "EndNote", "Zotero"], "skill": "hopkit-cite-format", "key": "none"}
+]

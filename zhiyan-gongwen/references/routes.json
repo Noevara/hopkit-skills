@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把公文要点做成汇报 PPT、宣讲材料", "say": ["汇报PPT", "汇报 PPT", "PPT", "幻灯片", "宣讲", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "翻成外文", "need": "把通知、函译成英文或做成中英对照", "say": ["翻译", "英文", "外文", "双语", "中英对照"], "skill": "hopkit-doc-translate", "key": "all", "paid": "AI 翻译，要 Key，按量扣费，先报价"},
+{"stage": "通用排版", "need": "不是公文的一般文档统一字体字号、加目录页码", "say": ["Word排版", "统一字体", "调行距", "首行缩进", "加目录", "加页码"], "skill": "hopkit-word-format", "key": "none"}
+]

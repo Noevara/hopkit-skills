@@ -1,0 +1,12 @@
+[
+{"stage": "录制", "need": "口播稿放进提词器、按语速分段", "say": ["提词器", "口播稿"], "skill": "hopkit-talk-script", "key": "none"},
+{"stage": "带货", "need": "商品详情页、商品标题", "say": ["详情页文案", "商品标题"], "skill": "hopkit-product-copy", "key": "none"},
+{"stage": "带货", "need": "直播脚本、直播话术", "say": ["直播脚本", "直播话术"], "skill": "hopkit-live-script", "key": "none"},
+{"stage": "剧情", "need": "短剧剧本、剧情分集", "say": ["短剧剧本", "短剧"], "skill": "hopkit-short-drama", "key": "all"},
+{"stage": "配音", "need": "口播转成配音", "say": ["配音", "AI 配音"], "skill": "hopkit-voiceover", "key": "some"},
+{"stage": "剪辑", "need": "剪视频、拼片段", "say": ["剪视频", "视频剪辑"], "skill": "hopkit-video-clip", "key": "all"},
+{"stage": "字幕", "need": "按真实录音出字幕、加字幕", "say": ["加字幕", "视频字幕"], "skill": "hopkit-video-subs", "key": "some"},
+{"stage": "封面", "need": "视频封面图", "say": ["视频封面", "封面"], "skill": "hopkit-cover-card", "key": "some"},
+{"stage": "图文", "need": "同一个题材写小红书笔记", "say": ["小红书文案", "种草文案"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "发布", "need": "发布前查违禁词、隐私", "say": ["违禁词", "广告法"], "skill": "hopkit-publish-check", "key": "none"}
+]

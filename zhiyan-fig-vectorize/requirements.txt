@@ -1,0 +1,5 @@
+matplotlib>=3.8
+numpy>=1.26
+pillow>=10.0
+python-pptx>=1.0
+vtracer>=0.6.11

@@ -1,0 +1,7 @@
+[
+{"stage": "孩子", "need": "孩子的作文批改、讲评", "say": ["作文", "批改作文"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "孩子", "need": "孩子犯错后家长怎么沟通", "say": ["孩子犯错", "怎么教育孩子", "亲子沟通"], "skill": "hopkit-parenting-coach", "key": "none"},
+{"stage": "工作", "need": "辞职信、感谢信", "say": ["辞职信", "感谢信", "离职申请"], "skill": "hopkit-resign-thanks", "key": "none"},
+{"stage": "工作", "need": "情况说明、通知、邮件", "say": ["情况说明", "通知", "邮件", "公文"], "skill": "hopkit-writing-assistant", "key": "none"},
+{"stage": "改稿", "need": "查错别字、病句", "say": ["错别字", "病句", "校对"], "skill": "hopkit-polish-cn", "key": "none"}
+]

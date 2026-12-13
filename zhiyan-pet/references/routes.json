@@ -1,0 +1,6 @@
+[
+{"stage": "寻宠", "need": "走丢了做寻宠启事、海报", "say": ["寻宠", "走丢", "寻猫", "寻狗", "启事"], "skill": "hopkit-social-poster", "key": "some"},
+{"stage": "照片", "need": "猫狗照片修图、换背景、做头像", "say": ["修图", "照片", "头像", "抠图"], "skill": "hopkit-image-edit", "key": "some"},
+{"stage": "花销", "need": "养宠花销记账、对账", "say": ["记账", "花销", "账单"], "skill": "hopkit-bill-check", "key": "none"},
+{"stage": "出行", "need": "带宠物出门旅行的行程", "say": ["旅行", "出行", "行程", "攻略"], "skill": "hopkit-travel-plan", "key": "none"}
+]

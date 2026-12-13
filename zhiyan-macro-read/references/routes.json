@@ -1,0 +1,5 @@
+[
+{"stage": "画图", "need": "把指标序列画成折线图、柱状图，或改图的样式", "say": ["画图", "折线图", "柱状图", "图表", "走势图", "配图"], "skill": "hopkit-data-figure", "key": "none", "free": "本机出图，直接吃本技能导出的长表"},
+{"stage": "汇报", "need": "把解读结论做成一页页的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "演示", "幻灯片", "路演"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "取数", "need": "指标数据在截图、扫描件、PDF 里，先识别成 Excel", "say": ["截图", "截图识别", "拍照", "扫描件", "图片转表格", "PDF表格", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "截图、扫描件、PDF 里的表格识别成 Excel"}
+]

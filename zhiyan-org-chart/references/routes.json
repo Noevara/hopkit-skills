@@ -1,0 +1,8 @@
+[
+{"stage": "科研", "need": "技术路线图、研究框架图、流程图", "say": ["技术路线图", "流程图", "研究框架图"], "skill": "hopkit-roadmap", "key": "none"},
+{"stage": "汇报", "need": "把图放进汇报 PPT", "say": ["PPT", "汇报", "幻灯片"], "skill": "hopkit-ppt-maker", "key": "none"},
+{"stage": "活动", "need": "活动方案、倒排时间表、分工表", "say": ["活动方案", "倒排", "分工"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "表格", "need": "Excel 公式、名单整理", "say": ["Excel", "公式", "函数"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "总结", "need": "周报、月报、年终总结", "say": ["周报", "月报", "工作总结"], "skill": "hopkit-work-summary", "key": "none"},
+{"stage": "学习", "need": "读书笔记、课程知识点整理成大纲", "say": ["知识点", "大纲", "读书笔记"], "skill": "hopkit-writing-assistant", "key": "none"}
+]

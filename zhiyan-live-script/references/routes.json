@@ -1,0 +1,9 @@
+[
+{"stage": "预热", "need": "开播前的小红书预告、种草笔记", "say": ["小红书文案", "直播预告"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "预热", "need": "直播预告海报", "say": ["直播海报", "预告海报"], "skill": "hopkit-social-poster", "key": "none"},
+{"stage": "预热", "need": "短视频口播稿、提词器", "say": ["口播稿", "短视频文案"], "skill": "hopkit-talk-script", "key": "none"},
+{"stage": "发布", "need": "发布前查违禁词", "say": ["违禁词", "广告法"], "skill": "hopkit-publish-check", "key": "none"},
+{"stage": "开店", "need": "小店价目表、团购文案、差评回复", "say": ["价目表", "团购文案", "差评回复"], "skill": "hopkit-shop-kit", "key": "none"},
+{"stage": "活动", "need": "晚会、年会的主持词", "say": ["主持词", "串词"], "skill": "hopkit-host-script", "key": "none"},
+{"stage": "复盘", "need": "直播数据表格公式", "say": ["Excel公式", "数据统计"], "skill": "hopkit-excel-formula", "key": "none"}
+]

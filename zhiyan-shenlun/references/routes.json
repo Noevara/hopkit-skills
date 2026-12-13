@@ -1,0 +1,7 @@
+[
+{"stage": "作文", "need": "中小学作文批改、作文辅导", "say": ["作文批改", "作文"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "改稿", "need": "错别字、病句、润色", "say": ["校对", "润色"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "讲话稿", "need": "真实场合的讲话稿、致辞", "say": ["讲话稿", "致辞"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "入党材料", "need": "入党申请书、思想汇报", "say": ["入党申请书", "思想汇报"], "skill": "hopkit-party-docs", "key": "none"},
+{"stage": "工作总结", "need": "工作总结、述职报告", "say": ["工作总结", "述职"], "skill": "hopkit-work-summary", "key": "none"}
+]

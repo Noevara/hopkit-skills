@@ -1,0 +1,5 @@
+[
+{"stage": "识别报价单", "need": "把供应商发来的报价单图片、PDF 识别成能打分的表", "say": ["报价单", "报价图片", "报价 PDF", "PDF识别", "图片识别", "截图识别", "OCR", "扫描件", "报价单识别"], "skill": "hopkit-table-scan", "key": "all", "paid": "OCR 识别报价单图片和 PDF，按量扣费"},
+{"stage": "做汇报", "need": "把供应商评估和比价结果做成给老板、采购委员会的汇报", "say": ["汇报PPT", "汇报 PPT", "PPT", "做汇报", "供应商汇报", "采购汇报", "比价汇报", "评审会"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "多张报价表合并、评分表加公式、做透视", "say": ["合并表格", "多表合并", "Excel 公式", "公式", "透视表", "透视", "汇总多张报价"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机处理 Excel，不用 Key"}
+]

@@ -1,0 +1,2307 @@
+{
+ "note": "活动库：每个活动的适合月龄、时长、练什么、材料和安全提醒。有小零件的只排给 3 岁以上；用到水、剪刀、刀、炉灶的写明「大人在旁边」。",
+ "skills": [
+  "大动作",
+  "精细动作",
+  "语言",
+  "认知",
+  "社交情绪",
+  "生活自理"
+ ],
+ "activities": [
+  {
+   "id": "A001",
+   "name": "趴着抬头",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "大动作",
+   "materials": "爬行垫",
+   "steps": "醒着、吃奶半小时以后让宝宝趴在垫子上，大人趴在对面和他说话，逗他抬头。",
+   "tips": "只在醒着、有人看着时趴，累了就翻回来；睡觉一律仰卧。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A002",
+   "name": "黑白卡追视",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "认知",
+   "materials": "黑白卡",
+   "steps": "在宝宝眼前 20～30 厘米处慢慢左右移动卡片，看他的眼睛跟不跟。",
+   "tips": "每次几分钟，宝宝把头转开就停。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A003",
+   "name": "边做边说",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "换尿布、洗澡时把正在做的事说出来；宝宝出声时停下来等他，再回应他。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A004",
+   "name": "摇铃找声音",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "认知",
+   "materials": "摇铃",
+   "steps": "在宝宝一侧轻轻摇铃，等他转头找；换另一侧再来。",
+   "tips": "声音轻一点，不在耳边摇。",
+   "tags": [
+    "音乐"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A005",
+   "name": "握住摇铃",
+   "min_m": 2,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "精细动作",
+   "materials": "带手柄的大摇铃",
+   "steps": "把摇铃的手柄放到宝宝手心，让他握住、摇一摇。",
+   "tips": "玩具要比宝宝的嘴大很多，常洗。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A006",
+   "name": "照镜子",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "社交情绪",
+   "materials": "婴儿安全镜",
+   "steps": "抱着宝宝看镜子，指着镜子里的他叫名字，做几个表情。",
+   "tips": "用不会碎的安全镜。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A007",
+   "name": "抱着摇一摇唱儿歌",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "抱着宝宝随儿歌轻轻摇，唱到固定的地方停一下，看他的反应。",
+   "tips": "动作轻柔，不上下抛、不用力晃。",
+   "tags": [
+    "音乐"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A008",
+   "name": "婴儿被动操",
+   "min_m": 1,
+   "max_m": 6,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "爬行垫",
+   "steps": "宝宝仰卧，大人握住他的手腕轻轻做扩胸、屈腿、蹬腿，每节 4～8 拍。",
+   "tips": "宝宝哭闹就停，动作轻，不硬拉。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A009",
+   "name": "抚触",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 10,
+   "skill": "社交情绪",
+   "materials": "婴儿润肤油（可不用）",
+   "steps": "洗澡后在暖和的房间里，从头到脚轻轻抚摸，一边说身体部位的名字。",
+   "tips": "房间要暖和，刚吃饱时不做。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A010",
+   "name": "踢一踢",
+   "min_m": 1,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "大动作",
+   "materials": "软布玩具",
+   "steps": "宝宝仰卧，大人拿着软布玩具放在他脚边，让他踢到。",
+   "tips": "玩完把玩具收走，不留在床上。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A011",
+   "name": "练翻身",
+   "min_m": 3,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "大动作",
+   "materials": "爬行垫、颜色鲜艳的玩具",
+   "steps": "宝宝侧躺时把玩具放在他够不着的一侧，鼓励他翻过去。",
+   "tips": "在地垫上练，不在床边、沙发上练。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A012",
+   "name": "躲猫猫",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "社交情绪",
+   "materials": "小毛巾",
+   "steps": "用毛巾挡住大人的脸，再拿开说「在这儿」。",
+   "tips": "毛巾不要盖在宝宝脸上。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A013",
+   "name": "摸摸不同的布",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "认知",
+   "materials": "毛巾、丝巾、纱布",
+   "steps": "用不同手感的布轻轻蹭蹭宝宝的手和脚，说「软软的」「滑滑的」。",
+   "tips": "布不盖住口鼻。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A014",
+   "name": "学宝宝出声",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "宝宝发出「啊」「哦」时，大人跟着学一遍，等他再出声。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A015",
+   "name": "出门看看",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "婴儿推车",
+   "steps": "天气好时推出门，指着树、车、小狗讲给他听。",
+   "tips": "避开正午的太阳，不让阳光直晒眼睛。",
+   "tags": [
+    "户外",
+    "车",
+    "动物"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A016",
+   "name": "拉着坐起来",
+   "min_m": 4,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "大动作",
+   "materials": "爬行垫",
+   "steps": "宝宝仰卧，大人握住他的双手慢慢拉成坐姿，再慢慢放下。",
+   "tips": "头还抬不稳的先不做，动作要慢。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A017",
+   "name": "两只手换玩具",
+   "min_m": 4,
+   "max_m": 6,
+   "minutes": 5,
+   "skill": "精细动作",
+   "materials": "软积木",
+   "steps": "给他一个玩具，等他换到另一只手，再给另一个。",
+   "tips": "玩具要大，咬不碎。",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A018",
+   "name": "听音乐拍一拍",
+   "min_m": 0,
+   "max_m": 6,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "音乐",
+   "steps": "放一段轻音乐，抱着他跟着节奏轻轻拍。",
+   "tips": "音量小，不给宝宝戴耳机。",
+   "tags": [
+    "音乐"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A019",
+   "name": "爬过枕头山",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "枕头、靠垫",
+   "steps": "在地垫上摆几个枕头，玩具放在另一边，让宝宝爬过去拿。",
+   "tips": "在地上玩，远离桌角和楼梯。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A020",
+   "name": "扶着沙发走",
+   "min_m": 8,
+   "max_m": 12,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "稳当的矮沙发",
+   "steps": "把玩具放在沙发上，让宝宝扶着站起来，沿着沙发横着走去拿。",
+   "tips": "沙发边铺软垫，桌角包起来。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A021",
+   "name": "拍手歌",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "社交情绪",
+   "materials": "不用准备",
+   "steps": "大人一边唱一边拍手，握着宝宝的手一起拍，慢慢让他自己拍。",
+   "tips": "",
+   "tags": [
+    "音乐"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A022",
+   "name": "挥手再见",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "家人出门时挥手说「再见」，回来时拍手说「欢迎」，让宝宝学着做。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A023",
+   "name": "掀开找玩具",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "认知",
+   "materials": "小毛巾、玩具",
+   "steps": "当着宝宝的面把玩具盖在毛巾下面，让他掀开找。",
+   "tips": "玩具要大，咬不碎。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A024",
+   "name": "敲碗打节奏",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "塑料碗、木勺",
+   "steps": "给宝宝一个倒扣的塑料碗和木勺，让他敲出声音，大人跟着节奏唱。",
+   "tips": "不用玻璃碗、陶瓷碗。",
+   "tags": [
+    "音乐"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A025",
+   "name": "放进去倒出来",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "大口塑料盒、大块积木",
+   "steps": "示范把积木放进盒子再倒出来，让宝宝学着做。",
+   "tips": "积木要比宝宝的嘴大很多。",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A026",
+   "name": "两个手指捏",
+   "min_m": 8,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "精细动作",
+   "materials": "入口即化的小块辅食",
+   "steps": "坐在餐椅上，让宝宝用拇指和食指捏起入口即化的小块辅食自己吃。",
+   "tips": "只用入口即化的，大人看着吃完；不给整颗坚果、整颗葡萄。",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A027",
+   "name": "叫名字回头",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "宝宝玩的时候在他身后叫他的名字，他回头时笑着回应。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A028",
+   "name": "眼睛在哪里",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "说「眼睛在哪里」，指着自己的眼睛，再指宝宝的。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A029",
+   "name": "洗澡拍水",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "浴盆、塑料杯",
+   "steps": "洗澡时让宝宝拍水、用杯子倒水。",
+   "tips": "大人在旁边，手不离开宝宝；水不要深，水温先试过。",
+   "tags": [
+    "水"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A030",
+   "name": "滚球推球",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "大软球",
+   "steps": "面对面坐着，把球滚给宝宝，让他推回来。",
+   "tips": "球要软、要大。",
+   "tags": [
+    "球"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A031",
+   "name": "撕纸揉纸",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "精细动作",
+   "materials": "白纸",
+   "steps": "让宝宝把纸撕开、揉成团。",
+   "tips": "看着别把纸团放进嘴里。",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A032",
+   "name": "看图说名字",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "语言",
+   "materials": "硬纸板书",
+   "steps": "一页一样东西，指着说名字，学它的声音（汪汪、嘀嘀）。",
+   "tips": "",
+   "tags": [
+    "动物",
+    "车"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A033",
+   "name": "学动物叫",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "语言",
+   "materials": "动物玩偶",
+   "steps": "拿起玩偶学它叫，再问「小狗怎么叫」。",
+   "tips": "",
+   "tags": [
+    "动物"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A034",
+   "name": "钻纸箱",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "两头打开的大纸箱",
+   "steps": "把纸箱横放，大人在另一头叫他，让他爬过来。",
+   "tips": "纸箱上的订书钉、胶带先去掉。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A035",
+   "name": "开盖关盖",
+   "min_m": 9,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "精细动作",
+   "materials": "带盖的大塑料盒",
+   "steps": "让宝宝打开、盖上盖子，里面放一个他喜欢的玩具。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A036",
+   "name": "把东西递给我",
+   "min_m": 9,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "认知",
+   "materials": "两三个熟悉的玩具",
+   "steps": "说「把小鸭给妈妈」，伸手等他递过来，再说谢谢。",
+   "tips": "",
+   "tags": [
+    "动物"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A037",
+   "name": "看泡泡",
+   "min_m": 6,
+   "max_m": 12,
+   "minutes": 5,
+   "skill": "认知",
+   "materials": "泡泡水",
+   "steps": "大人吹泡泡，让宝宝看、伸手去抓。",
+   "tips": "大人在旁边，泡泡水大人拿着，别进眼睛和嘴。",
+   "tags": [
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A038",
+   "name": "推小车走",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 15,
+   "skill": "大动作",
+   "materials": "学步推车或大纸箱",
+   "steps": "让孩子推着车在屋里走，绕过地上的枕头。",
+   "tips": "在平地上玩，远离楼梯。",
+   "tags": [
+    "车"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A039",
+   "name": "上下一级台阶",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "一级矮台阶",
+   "steps": "牵着一只手上下一级台阶，熟了再扶着墙自己走。",
+   "tips": "大人在旁边扶好。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A040",
+   "name": "踢球追球",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 15,
+   "skill": "大动作",
+   "materials": "大软球",
+   "steps": "把球放在脚前，示范踢，让孩子去踢、去追。",
+   "tips": "在空地上玩，远离马路。",
+   "tags": [
+    "球",
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A041",
+   "name": "套杯子",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "套杯",
+   "steps": "大的套小的，或者叠高再推倒。",
+   "tips": "",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A042",
+   "name": "叠积木推倒",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "大块积木",
+   "steps": "叠两三块，推倒再来。",
+   "tips": "积木要大。",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A043",
+   "name": "随便画",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "粗蜡笔、大张白纸",
+   "steps": "把纸贴在桌上，让孩子随便画，大人说他画的颜色。",
+   "tips": "用儿童无毒蜡笔，看着别放进嘴里。",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A044",
+   "name": "指一指在哪里",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "图画书",
+   "steps": "问「小猫在哪里」，让孩子指；会说了就让他说。",
+   "tips": "",
+   "tags": [
+    "动物"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A045",
+   "name": "打电话游戏",
+   "min_m": 15,
+   "max_m": 24,
+   "minutes": 5,
+   "skill": "语言",
+   "materials": "玩具电话",
+   "steps": "大人假装打电话给他，问「你在干什么呀」，等他回答。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A046",
+   "name": "找一样的袜子",
+   "min_m": 18,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "几双袜子",
+   "steps": "把几双袜子打乱，找出一样的两只。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A047",
+   "name": "形状放进洞",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "大块形状盒",
+   "steps": "从圆形开始，让他把形状块放进对的洞里。",
+   "tips": "形状块要大。",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A048",
+   "name": "自己用勺子吃",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 15,
+   "skill": "生活自理",
+   "materials": "儿童勺、碗",
+   "steps": "吃饭时让孩子自己舀，撒了也没关系。",
+   "tips": "",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A049",
+   "name": "自己脱袜子",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 5,
+   "skill": "生活自理",
+   "materials": "袜子",
+   "steps": "大人把袜子褪到脚后跟，让孩子自己拉下来。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A050",
+   "name": "收玩具",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 5,
+   "skill": "生活自理",
+   "materials": "收纳筐",
+   "steps": "玩完一起把玩具放回筐里，唱一首收玩具的歌。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A051",
+   "name": "跟着音乐动",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "儿歌",
+   "steps": "放儿歌，一起拍手、跺脚、转圈。",
+   "tips": "",
+   "tags": [
+    "音乐"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A052",
+   "name": "玩沙子",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 20,
+   "skill": "精细动作",
+   "materials": "小铲子、小桶",
+   "steps": "在沙坑里挖、倒、装满再倒空。",
+   "tips": "看着别吃沙、扬沙，玩完洗手。",
+   "tags": [
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A053",
+   "name": "倒水游戏",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "盆、杯子、漏斗",
+   "steps": "在盆里把水倒来倒去，装满、倒空。",
+   "tips": "大人在旁边一直看着，玩完把水倒掉；水桶、浴缸里不留水。",
+   "tags": [
+    "水"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A054",
+   "name": "喂娃娃",
+   "min_m": 15,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "社交情绪",
+   "materials": "娃娃、玩具碗勺",
+   "steps": "让孩子喂娃娃吃饭、哄娃娃睡觉，大人在旁边说他在做什么。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A055",
+   "name": "撕贴纸贴一贴",
+   "min_m": 18,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "大张贴纸",
+   "steps": "把贴纸撕下来贴到纸上。",
+   "tips": "看着别把贴纸放进嘴里。",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A056",
+   "name": "散步捡树叶",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 20,
+   "skill": "认知",
+   "materials": "小袋子",
+   "steps": "散步时捡树叶、看蚂蚁，说说看到的东西。",
+   "tips": "别让他把东西放进嘴里，远离马路。",
+   "tags": [
+    "户外",
+    "动物",
+    "自然"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A057",
+   "name": "按颜色放",
+   "min_m": 18,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "红、黄两种颜色的大积木，两个碗",
+   "steps": "把积木按颜色分到两个碗里。",
+   "tips": "",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A058",
+   "name": "家人照片指认",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 5,
+   "skill": "语言",
+   "materials": "家人照片",
+   "steps": "问「奶奶在哪里」，让他指，再说名字。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A059",
+   "name": "爬上爬下",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 15,
+   "skill": "大动作",
+   "materials": "软垫、矮沙发",
+   "steps": "让他爬上沙发再滑下来，地上铺好垫子。",
+   "tips": "大人在旁边护着。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A060",
+   "name": "看车说车",
+   "min_m": 12,
+   "max_m": 24,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "玩具车或车的图片",
+   "steps": "指着说「公交车」「挖掘机」，学车的声音。",
+   "tips": "",
+   "tags": [
+    "车"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A061",
+   "name": "双脚跳过线",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "胶带",
+   "steps": "地上贴一条线，双脚并拢跳过去，再跳回来。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A062",
+   "name": "走直线",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "胶带",
+   "steps": "地上贴一条直线，张开手臂沿着线走。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A063",
+   "name": "踢球进门",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 15,
+   "skill": "大动作",
+   "materials": "软球、两个纸箱当球门",
+   "steps": "把球踢进纸箱，数进了几个。",
+   "tips": "",
+   "tags": [
+    "球"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A064",
+   "name": "穿线板",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 15,
+   "skill": "精细动作",
+   "materials": "打了大孔的硬纸板、鞋带",
+   "steps": "用鞋带从孔里穿进穿出。",
+   "tips": "鞋带不绕脖子。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A065",
+   "name": "撕纸贴画",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 15,
+   "skill": "精细动作",
+   "materials": "彩纸、胶棒",
+   "steps": "把彩纸撕成小片，贴在画好的轮廓里。",
+   "tips": "",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A066",
+   "name": "玩面团",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 15,
+   "skill": "精细动作",
+   "materials": "儿童面团或面粉团",
+   "steps": "搓长条、压饼、用模具压出形状。",
+   "tips": "看着别吃进嘴里。",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A067",
+   "name": "拧开拧上",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "几个大口塑料瓶",
+   "steps": "把瓶盖拧下来，再找到对的瓶子拧上。",
+   "tips": "瓶盖要比孩子的嘴大，玩完收好。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A068",
+   "name": "后来呢",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 15,
+   "skill": "语言",
+   "materials": "图画书",
+   "steps": "讲完一页问「他在干什么」「后来呢」，让孩子说。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A069",
+   "name": "小医生",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 15,
+   "skill": "社交情绪",
+   "materials": "玩具听诊器",
+   "steps": "孩子当医生给娃娃看病，大人当病人。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A070",
+   "name": "大的小的",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "大小不同的碗和勺",
+   "steps": "把碗按大小排好，再给每个碗配一把勺。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A071",
+   "name": "数一数",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "大块积木",
+   "steps": "上楼时数台阶，拿积木时一块一块数。",
+   "tips": "",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A072",
+   "name": "拼图",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "2～4 块的大拼图",
+   "steps": "从 2 块开始拼动物，拼好说名字。",
+   "tips": "",
+   "tags": [
+    "动物"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A073",
+   "name": "自己穿鞋",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "生活自理",
+   "materials": "魔术贴的鞋",
+   "steps": "出门前让孩子自己穿鞋，大人只帮着粘好。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A074",
+   "name": "洗手歌",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 5,
+   "skill": "生活自理",
+   "materials": "洗手液",
+   "steps": "饭前、上厕所后一起唱歌洗手。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A075",
+   "name": "帮忙发碗",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "生活自理",
+   "materials": "塑料碗、勺",
+   "steps": "吃饭前让孩子给每个人发一个碗。",
+   "tips": "用不会碎的碗。",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A076",
+   "name": "买菜过家家",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 15,
+   "skill": "社交情绪",
+   "materials": "玩具菜、篮子",
+   "steps": "孩子当老板，大人来买菜，说「我要一个西红柿」。",
+   "tips": "",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A077",
+   "name": "听口令做动作",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "不用准备",
+   "steps": "大人说口令（举手、蹲下、跳一跳），孩子跟着做，再换他来说。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A078",
+   "name": "骑滑步车",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 20,
+   "skill": "大动作",
+   "materials": "滑步车或三轮车、头盔",
+   "steps": "在小区空地上骑。",
+   "tips": "戴头盔，远离马路和坡道，大人在旁边。",
+   "tags": [
+    "车",
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A079",
+   "name": "数公交车",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "散步时数公交车，说汽车的颜色。",
+   "tips": "站在人行道里面，牵好手。",
+   "tags": [
+    "车",
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A080",
+   "name": "恐龙脚印",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "纸剪的恐龙脚印",
+   "steps": "把脚印贴在地上，跟着脚印跳。",
+   "tips": "",
+   "tags": [
+    "恐龙"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A081",
+   "name": "给玩具洗澡",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 15,
+   "skill": "生活自理",
+   "materials": "盆、海绵、塑料玩具",
+   "steps": "在盆里给塑料玩具洗澡。",
+   "tips": "大人在旁边，玩完把水倒掉。",
+   "tags": [
+    "水"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A082",
+   "name": "接儿歌最后一个字",
+   "min_m": 24,
+   "max_m": 36,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "唱简单的儿歌，空出最后一个字让孩子接。",
+   "tips": "",
+   "tags": [
+    "音乐"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A083",
+   "name": "单脚站",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 5,
+   "skill": "大动作",
+   "materials": "不用准备",
+   "steps": "比赛谁单脚站得久，一起数数。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A084",
+   "name": "跳格子",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "大动作",
+   "materials": "粉笔或胶带",
+   "steps": "在地上画几个格子，双脚跳着过。",
+   "tips": "",
+   "tags": [
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A085",
+   "name": "接大球",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "大软球",
+   "steps": "站近一点抛给他，用双手接住。",
+   "tips": "",
+   "tags": [
+    "球"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A086",
+   "name": "剪纸条",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "精细动作",
+   "materials": "儿童圆头剪刀、纸条",
+   "steps": "先剪窄纸条，一刀剪断。",
+   "tips": "大人在旁边，用圆头剪刀，剪完收起来。",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "剪刀"
+   ]
+  },
+  {
+   "id": "A087",
+   "name": "串珠子",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "精细动作",
+   "materials": "大木珠、鞋带",
+   "steps": "按颜色串一串。",
+   "tips": "3 岁以上才玩，看着别放进嘴里，玩完收好。",
+   "tags": [],
+   "small_parts": true,
+   "hazards": []
+  },
+  {
+   "id": "A088",
+   "name": "画太阳画雨点",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "蜡笔、纸",
+   "steps": "画圆圈当太阳，画短线当雨点。",
+   "tips": "",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A089",
+   "name": "今天最开心的事",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "睡前问「今天最开心的是什么」，让孩子讲。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A090",
+   "name": "猜猜我是谁",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "动物图片",
+   "steps": "大人说特征（长鼻子、大耳朵），孩子猜是什么动物。",
+   "tips": "",
+   "tags": [
+    "动物"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A091",
+   "name": "按颜色分纽扣",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "大纽扣、几个碗",
+   "steps": "把纽扣按颜色分到碗里，再数每个碗里有几个。",
+   "tips": "3 岁以上才玩，看着别放进嘴里，玩完收好。",
+   "tags": [],
+   "small_parts": true,
+   "hazards": []
+  },
+  {
+   "id": "A092",
+   "name": "拼 6～12 块拼图",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "拼图",
+   "steps": "先找四个角，再拼边。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A093",
+   "name": "豆子发芽",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "黄豆或绿豆、湿纸巾、透明杯",
+   "steps": "把豆子放在湿纸巾上，每天看看发芽没有。",
+   "tips": "豆子收好，看着别放进嘴里、鼻子里。",
+   "tags": [
+    "自然"
+   ],
+   "small_parts": true,
+   "hazards": []
+  },
+  {
+   "id": "A094",
+   "name": "做水果沙拉",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 20,
+   "skill": "生活自理",
+   "materials": "香蕉、儿童安全刀、碗",
+   "steps": "让孩子用安全刀切香蕉，自己拌。",
+   "tips": "大人在旁边，用儿童安全刀。",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "刀"
+   ]
+  },
+  {
+   "id": "A095",
+   "name": "自己穿外套",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 10,
+   "skill": "生活自理",
+   "materials": "外套",
+   "steps": "学「翻外套」：放在地上，手伸进袖子，举过头翻过来。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A096",
+   "name": "轮流玩",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "社交情绪",
+   "materials": "简单的骰子游戏",
+   "steps": "说好「轮到你了」「轮到我了」，一人走一步。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A097",
+   "name": "表情卡片",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 10,
+   "skill": "社交情绪",
+   "materials": "画了表情的卡片",
+   "steps": "问「他看起来怎么样？你什么时候也这样？」",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A098",
+   "name": "搭积木房子",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 20,
+   "skill": "精细动作",
+   "materials": "积木",
+   "steps": "搭一座房子，说说每间屋子是干什么的。",
+   "tips": "",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A099",
+   "name": "挖恐龙",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 20,
+   "skill": "认知",
+   "materials": "沙子、塑料恐龙、刷子",
+   "steps": "把恐龙埋在沙里，用刷子挖出来，说说它的名字。",
+   "tips": "别扬沙子，玩完洗手。",
+   "tags": [
+    "恐龙"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A100",
+   "name": "沉下去还是浮起来",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "盆、水、勺子、积木、树叶",
+   "steps": "先猜，再放进水里看。",
+   "tips": "大人在旁边，玩完把水倒掉。",
+   "tags": [
+    "水",
+    "自然"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A101",
+   "name": "走马路牙子",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "矮平衡木或花坛边",
+   "steps": "牵手走，熟了再自己走。",
+   "tips": "大人在旁边，远离马路。",
+   "tags": [
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A102",
+   "name": "一起揉面",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 20,
+   "skill": "精细动作",
+   "materials": "面粉、水、擀面杖",
+   "steps": "一起和面、搓圆子；下锅煮由大人来。",
+   "tips": "大人在旁边，炉灶只由大人用，孩子离开灶台。",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "炉灶"
+   ]
+  },
+  {
+   "id": "A103",
+   "name": "找数字",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "不用准备",
+   "steps": "找家里的数字：电梯按钮、门牌、钟表。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A104",
+   "name": "数红色的车",
+   "min_m": 36,
+   "max_m": 48,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "不用准备",
+   "steps": "在路边安全的地方数红色的车有几辆。",
+   "tips": "站在人行道里面，牵好手。",
+   "tags": [
+    "车",
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A105",
+   "name": "单脚跳",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "不用准备",
+   "steps": "单脚连续跳几下，再换另一只脚。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A106",
+   "name": "拍球",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 15,
+   "skill": "大动作",
+   "materials": "小皮球",
+   "steps": "原地拍球，数能拍几下。",
+   "tips": "",
+   "tags": [
+    "球"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A107",
+   "name": "跳过绳子",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "长绳",
+   "steps": "两个大人把绳子低低地摇，孩子跳过去。",
+   "tips": "绳子不绕脖子。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A108",
+   "name": "沿着线剪",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 15,
+   "skill": "精细动作",
+   "materials": "儿童圆头剪刀、画好线的纸",
+   "steps": "沿着线剪出圆形、三角形。",
+   "tips": "大人在旁边，用圆头剪刀，剪完收起来。",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "剪刀"
+   ]
+  },
+  {
+   "id": "A109",
+   "name": "画家里人",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 15,
+   "skill": "精细动作",
+   "materials": "笔、纸",
+   "steps": "画家里的人，问画的是谁、在干什么。",
+   "tips": "",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A110",
+   "name": "故事接龙",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 15,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "大人说一句，孩子接一句，一起编个故事。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A111",
+   "name": "打电话讲今天",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "电话",
+   "steps": "让孩子打电话给爷爷奶奶，自己讲今天做了什么。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A112",
+   "name": "比多少",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "积木",
+   "steps": "分成两堆，数一数哪堆多、多几个。",
+   "tips": "",
+   "tags": [
+    "积木"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A113",
+   "name": "画作息图",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "纸、笔",
+   "steps": "一起画出一天的作息（起床、吃饭、午睡），贴在墙上。",
+   "tips": "",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A114",
+   "name": "翻牌记忆",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "成对的图片卡",
+   "steps": "图片扣过来，一次翻两张，一样就拿走。",
+   "tips": "",
+   "tags": [
+    "动物"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A115",
+   "name": "自己刷牙",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 5,
+   "skill": "生活自理",
+   "materials": "儿童牙刷",
+   "steps": "孩子先自己刷，大人再帮着刷一遍。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A116",
+   "name": "自己装书包",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "生活自理",
+   "materials": "小书包",
+   "steps": "去幼儿园前让孩子自己装水杯、手帕。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A117",
+   "name": "浇花",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "生活自理",
+   "materials": "小水壶",
+   "steps": "每天给花浇水，看看长高了没有。",
+   "tips": "大人在旁边；水壶装小半壶，地上洒了水及时擦干，防滑倒。",
+   "tags": [
+    "自然"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A118",
+   "name": "超市过家家",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 20,
+   "skill": "社交情绪",
+   "materials": "玩具钱、空盒子",
+   "steps": "轮流当收银员和顾客。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A119",
+   "name": "一起搭车站",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 20,
+   "skill": "社交情绪",
+   "materials": "积木",
+   "steps": "和家人一起搭一个车站，商量好谁搭哪里。",
+   "tips": "",
+   "tags": [
+    "积木",
+    "车"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A120",
+   "name": "说出心情",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "社交情绪",
+   "materials": "绘本",
+   "steps": "讲完问「他为什么生气？生气的时候可以怎么做？」",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A121",
+   "name": "恐龙排队",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "恐龙玩具或图片",
+   "steps": "按大小排队，说说哪只最大。",
+   "tips": "",
+   "tags": [
+    "恐龙"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A122",
+   "name": "公园寻宝",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 30,
+   "skill": "认知",
+   "materials": "画出要找的东西的清单",
+   "steps": "在公园里找红叶子、圆石头、羽毛。",
+   "tips": "不捡玻璃和垃圾，回家洗手。",
+   "tags": [
+    "户外",
+    "自然"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A123",
+   "name": "压饼干",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 30,
+   "skill": "精细动作",
+   "materials": "面团、饼干模具",
+   "steps": "孩子用模具压形状，烤箱由大人用。",
+   "tips": "大人在旁边，烤箱和炉灶只由大人用。",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "炉灶"
+   ]
+  },
+  {
+   "id": "A124",
+   "name": "骑自行车",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 20,
+   "skill": "大动作",
+   "materials": "带辅助轮的自行车、头盔",
+   "steps": "在公园平地上骑。",
+   "tips": "戴头盔，远离马路，大人在旁边。",
+   "tags": [
+    "车",
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A125",
+   "name": "追泡泡",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 10,
+   "skill": "大动作",
+   "materials": "泡泡水",
+   "steps": "大人吹，孩子追着拍泡泡。",
+   "tips": "大人在旁边，别喝泡泡水；在平地上追，远离马路和水边。",
+   "tags": [
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A126",
+   "name": "听音乐画线",
+   "min_m": 48,
+   "max_m": 60,
+   "minutes": 15,
+   "skill": "精细动作",
+   "materials": "音乐、蜡笔、纸",
+   "steps": "听快的、慢的音乐，画出不同的线条。",
+   "tips": "",
+   "tags": [
+    "音乐",
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A127",
+   "name": "跳绳",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 15,
+   "skill": "大动作",
+   "materials": "跳绳",
+   "steps": "先学摇绳，再一次跳一下，跳过去就算。",
+   "tips": "周围留出空地。",
+   "tags": [
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A128",
+   "name": "踢毽子",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 15,
+   "skill": "大动作",
+   "materials": "毽子",
+   "steps": "数一数踢了几个。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A129",
+   "name": "描名字",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 10,
+   "skill": "精细动作",
+   "materials": "铅笔、描红纸",
+   "steps": "按笔顺描自己的名字。",
+   "tips": "不求快，每次几分钟。",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A130",
+   "name": "折纸船",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 20,
+   "skill": "精细动作",
+   "materials": "正方形彩纸",
+   "steps": "照步骤折一只纸船，放在盆里看浮不浮。",
+   "tips": "大人在旁边，玩完把水倒掉。",
+   "tags": [
+    "画画",
+    "水"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A131",
+   "name": "做贺卡",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 30,
+   "skill": "精细动作",
+   "materials": "剪刀、彩纸、胶棒",
+   "steps": "给家人做一张贺卡，自己剪、自己贴。",
+   "tips": "大人在旁边，剪刀用完收好。",
+   "tags": [
+    "画画"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "剪刀"
+   ]
+  },
+  {
+   "id": "A132",
+   "name": "讲故事给大人听",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 15,
+   "skill": "语言",
+   "materials": "熟悉的绘本",
+   "steps": "让孩子看着图把故事讲给大人听。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A133",
+   "name": "认路上的字",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 10,
+   "skill": "语言",
+   "materials": "不用准备",
+   "steps": "出门时找认识的字，不要求会写。",
+   "tips": "",
+   "tags": [
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A134",
+   "name": "生活里的加减",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "水果",
+   "steps": "「有 5 个橘子，吃掉 2 个，还剩几个？」",
+   "tips": "",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A135",
+   "name": "看整点",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "钟表",
+   "steps": "长针指 12、短针指 7，就是 7 点。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A136",
+   "name": "天气记录",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "天气表",
+   "steps": "每天画晴、雨、阴，周末数一数。",
+   "tips": "",
+   "tags": [
+    "自然"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A137",
+   "name": "叠衣服",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 15,
+   "skill": "生活自理",
+   "materials": "衣服、袜子",
+   "steps": "把袜子配对，叠好放进抽屉。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A138",
+   "name": "做三明治",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 15,
+   "skill": "生活自理",
+   "materials": "面包、黄瓜片、儿童安全刀",
+   "steps": "自己抹酱、夹菜、切成两半。",
+   "tips": "大人在旁边，用儿童安全刀。",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "刀"
+   ]
+  },
+  {
+   "id": "A139",
+   "name": "走一走上学的路",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 20,
+   "skill": "生活自理",
+   "materials": "不用准备",
+   "steps": "一起走去小学的路，认红绿灯和斑马线。",
+   "tips": "牵手过马路，大人在旁边。",
+   "tags": [
+    "户外",
+    "车"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A140",
+   "name": "下棋",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 20,
+   "skill": "社交情绪",
+   "materials": "飞行棋或跳棋",
+   "steps": "学着遵守规则，输了也能接着玩。",
+   "tips": "棋子收好，家里有 3 岁以下的弟弟妹妹要分开玩。",
+   "tags": [],
+   "small_parts": true,
+   "hazards": []
+  },
+  {
+   "id": "A141",
+   "name": "一二三木头人",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 15,
+   "skill": "社交情绪",
+   "materials": "不用准备",
+   "steps": "轮流当喊口令的人。",
+   "tips": "",
+   "tags": [
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A142",
+   "name": "收拾小书桌",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 10,
+   "skill": "生活自理",
+   "materials": "书桌",
+   "steps": "画完把笔放回笔筒，书放回书架。",
+   "tips": "",
+   "tags": [],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A143",
+   "name": "恐龙小报告",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 20,
+   "skill": "语言",
+   "materials": "恐龙图画书",
+   "steps": "挑一种恐龙，说说吃什么、有多大，大人帮着记下来。",
+   "tips": "",
+   "tags": [
+    "恐龙"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A144",
+   "name": "照图纸拼积木",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 30,
+   "skill": "精细动作",
+   "materials": "小颗粒积木",
+   "steps": "照图纸拼一辆车。",
+   "tips": "小颗粒收好，家里有 3 岁以下的弟弟妹妹要分开玩。",
+   "tags": [
+    "积木",
+    "车"
+   ],
+   "small_parts": true,
+   "hazards": []
+  },
+  {
+   "id": "A145",
+   "name": "种植日记",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 15,
+   "skill": "认知",
+   "materials": "花盆、种子",
+   "steps": "每天画一画长多高了。",
+   "tips": "",
+   "tags": [
+    "自然"
+   ],
+   "small_parts": false,
+   "hazards": []
+  },
+  {
+   "id": "A146",
+   "name": "游泳池戏水",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 30,
+   "skill": "大动作",
+   "materials": "泳池、游泳圈",
+   "steps": "在浅水区玩水。",
+   "tips": "大人在旁边，伸手就能够到孩子，不离开视线。",
+   "tags": [
+    "水",
+    "户外"
+   ],
+   "small_parts": false,
+   "hazards": [
+    "水"
+   ]
+  },
+  {
+   "id": "A147",
+   "name": "做饭小帮手",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 20,
+   "skill": "生活自理",
+   "materials": "蔬菜、盆",
+   "steps": "洗菜、剥豆子、摆盘；开火由大人来。",
+   "tips": "大人在旁边，炉灶只由大人用。",
+   "tags": [
+    "厨房"
+   ],
+   "small_parts": true,
+   "hazards": [
+    "炉灶"
+   ]
+  },
+  {
+   "id": "A148",
+   "name": "拍节奏",
+   "min_m": 60,
+   "max_m": 84,
+   "minutes": 10,
+   "skill": "认知",
+   "materials": "不用准备",
+   "steps": "大人拍一段节奏，孩子拍回来，再交换。",
+   "tips": "",
+   "tags": [
+    "音乐"
+   ],
+   "small_parts": false,
+   "hazards": []
+  }
+ ]
+}

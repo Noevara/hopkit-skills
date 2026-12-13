@@ -1,0 +1,150 @@
+{
+  "名称": "清华大学",
+  "简称": [
+    "清华"
+  ],
+  "层次": "本科",
+  "版本": "《清华大学综合论文训练写作规范（试行）》，图书馆 LibGuides 挂的 PDF 生成于 2024-12（模板封面日期二〇二四年十一月）；《本科生综合论文训练教学管理办法》2026 年修订，第十九条指向该规范",
+  "可获取性": "官方公开",
+  "来源": [
+    {
+      "标题": "清华大学综合论文训练写作规范（试行）",
+      "网址": "https://tsinghua.cn.libguides.com/ld.php?content_id=52217768",
+      "发布方": "图书馆（LibGuides 学科指南，转挂教务处文件）"
+    },
+    {
+      "标题": "01_综合论文训练论文模板",
+      "网址": "https://tsinghua.cn.libguides.com/ld.php?content_id=52217771",
+      "发布方": "图书馆（LibGuides）"
+    },
+    {
+      "标题": "02_关于论文使用授权的说明 / 03_声明 / 04_在学期间参加课题的研究成果 / 05_综合论文训练记录表",
+      "网址": "https://tsinghua.cn.libguides.com/ld.php?content_id=52217772（依次 …772、…773、…774、…775）",
+      "发布方": "图书馆（LibGuides）"
+    },
+    {
+      "标题": "06_参考文献著录规则及注意事项",
+      "网址": "https://tsinghua.cn.libguides.com/ld.php?content_id=52217777",
+      "发布方": "图书馆（LibGuides）"
+    },
+    {
+      "标题": "清华大学本科生综合论文训练教学管理办法（2026 年修订）",
+      "网址": "https://tsinghua.cn.libguides.com/ld.php?content_id=52895003",
+      "发布方": "图书馆（LibGuides，转挂教务处文件）"
+    }
+  ],
+  "学院差异": "规范没提院系可另定；管理办法第十九条要求统一参照写作规范",
+  "规范未写明": [
+    "页眉页脚距边界",
+    "页码字体字号",
+    "关键词标签是否加粗及字体",
+    "Abstract 标题是否加粗",
+    "公式编号括号全角/半角（示例混用）",
+    "图表编号分隔符（“.”和“-”都允许）",
+    "表格是否跨页重复表头（只说续表重复表头，未说用 Word 重复标题行）",
+    "表注（图表附注）的字号"
+  ],
+  "page": {
+    "margin_top": 3.0,
+    "margin_bottom": 3.0,
+    "margin_left": 3.0,
+    "margin_right": 3.0,
+    "gutter": 0,
+    "_依据": "（十六）页面设置：除封面外上 3、下 3、左 3、右 3 厘米，装订线 0；封面上 3.8 下 3.2 左右 3、装订线 0.2 厘米（封面不在排版范围）"
+  },
+  "body": {
+    "line_spacing": "20磅",
+    "_依据": "（七）3：小四号字，宋体/Times New Roman，两端对齐，首行缩进 2 字符，固定值 20 磅，段前后 0 磅"
+  },
+  "heading1": {
+    "font_en": "Arial",
+    "line_spacing": 1.0,
+    "_依据": "章标题：三号，黑体/Arial，居中，单倍行距，段前 24 磅、段后 18 磅"
+  },
+  "heading2": {
+    "font_en": "Arial",
+    "line_spacing": "20磅",
+    "space_before": 24,
+    "space_after": 6,
+    "_依据": "一级节标题（如 2.1）：四号，黑体/Arial，居左，固定值 20 磅，段前 24、段后 6 磅"
+  },
+  "heading3": {
+    "font_en": "Arial",
+    "size": 13,
+    "line_spacing": "20磅",
+    "space_before": 12,
+    "space_after": 6,
+    "_依据": "二级节标题（如 2.1.1）：13pt，黑体/Arial，居左，固定值 20 磅，段前 12、段后 6 磅"
+  },
+  "heading4": {
+    "font_en": "Arial",
+    "line_spacing": "20磅",
+    "space_before": 12,
+    "space_after": 6,
+    "_依据": "三级节标题（如 2.1.2.1）：小四，黑体/Arial，固定值 20 磅，段前 12、段后 6 磅；一般不建议使用"
+  },
+  "title": {
+    "font_en": "Arial",
+    "line_spacing": 1.0,
+    "_依据": "摘要、目录、参考文献、致谢、声明等标题与章标题同格式：黑体三号居中，单倍行距，段前 24、段后 18 磅"
+  },
+  "title_en": {
+    "font_en": "Arial",
+    "_依据": "英文摘要标题“Abstract”用 Arial 体三号字（未写是否加粗）"
+  },
+  "caption": {
+    "size": 11,
+    "space_before": 6,
+    "space_after": 12,
+    "table_space_before": 12,
+    "table_space_after": 6,
+    "_依据": "图题：图下方，11pt 居中，宋体/TNR，段前 6、段后 12 磅，单倍；表题：表上方，11pt 居中，段前 12、段后 6 磅，单倍；编号与题文之间空一个汉字符；“图 2.1”或“图 2-1”均可"
+  },
+  "table": {
+    "size": 11,
+    "space_before": 3,
+    "space_after": 3,
+    "header_line_width": 1.0,
+    "_依据": "表内文字 11pt，宋体/TNR，单倍，段前后 3 磅；建议三线表，上下边线 1.5 磅，第三条线 1 磅"
+  },
+  "table_note": {
+    "size": "五号",
+    "space_before": 6,
+    "space_after": 12,
+    "_依据": "表下方资料来源：五号，宋体/TNR，单倍行距，段前 6、段后 12 磅"
+  },
+  "equation": {
+    "line_spacing": 1.0,
+    "_依据": "表达式 Cambria Math 或 TNR 12pt，单倍行距，段前后 6 磅，编号加括号置于右边行末"
+  },
+  "references": {
+    "line_spacing": "16磅",
+    "space_before": 3,
+    "space_after": 0,
+    "_依据": "（十）参考文献表正文五号字，宋体/TNR，固定值 16 磅，段前 3、段后 0 磅，悬挂缩进 2 字符或 1 厘米"
+  },
+  "toc": {
+    "line_spacing": "20磅",
+    "_依据": "（四）目录列至二级节标题（如 1.2.5）；章标题行小四黑体/Arial，其余宋体小四/TNR，固定值 20 磅，段前后 0",
+    "indent_step": 1
+  },
+  "header": {
+    "enabled": false,
+    "_依据": "（十七）页眉：无"
+  },
+  "footer": {
+    "front_style": "大写罗马",
+    "_依据": "（十七）页码位于页面底端居中；第 1 章之前用大写罗马数字，从第 1 章起阿拉伯数字连续编排；记录表无页码"
+  },
+  "toc1": {
+    "font_cn": "黑体",
+    "font_en": "Arial",
+    "_依据": "章标题行小四黑体/Arial，其余宋体小四/TNR；节标题行依次缩进 1、2 字符"
+  },
+  "footnote": {
+    "size": "小五",
+    "line_spacing": 1,
+    "hanging_indent": 1.5,
+    "_依据": "脚注：小五，宋体/TNR，悬挂缩进 1.5 字符，单倍行距"
+  }
+}

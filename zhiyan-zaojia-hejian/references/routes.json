@@ -1,0 +1,5 @@
+[
+{"stage": "识别报价单", "need": "报价单是图片、扫描件或 PDF，先转成能核对的表格", "say": ["图片", "照片", "扫描件", "PDF", "截图", "拍照", "识别表格", "转成Excel"], "skill": "hopkit-table-scan", "key": "all", "paid": "识别图片、PDF 里的表格，转成 Excel"},
+{"stage": "做汇报", "need": "把审核意见和核减金额做成汇报、上会用的 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "上会", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "审核表里加公式、做透视、多份报价合并对比", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "多表合并", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none"}
+]

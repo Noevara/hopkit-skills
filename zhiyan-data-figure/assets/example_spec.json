@@ -1,0 +1,118 @@
+{
+  "说明": "示例：钙钛矿电池实验数据，投 Nature 子刊。图1 双栏 2×2 四个子图（PCE 柱状图加显著性、J-V 曲线、XRD 归一化平移、稳定性均值±SD），图2 单栏热图（退火条件筛选）。数据文件放在作图方案上一级的「实验数据」文件夹里。",
+  "journal": "nature",
+  "lang": "en",
+  "palette": "okabe-ito",
+  "rename": {
+    "对照": "Control",
+    "添加剂0.5%": "0.5%",
+    "添加剂1%": "1%",
+    "添加剂2%": "2%"
+  },
+  "figures": [
+    {
+      "name": "图1",
+      "width": "double",
+      "layout": [
+        2,
+        2
+      ],
+      "panels": [
+        {
+          "type": "bar",
+          "data": "../实验数据/器件性能_第3批.csv",
+          "x": "组别",
+          "y": "PCE(%)",
+          "error": "sd",
+          "ylabel": "PCE (%)",
+          "xlabel": "Additive",
+          "exclude": [
+            {
+              "row": "B3-30",
+              "reason": "疑似录入错误（2.15，原始记录为 21.5）"
+            }
+          ],
+          "compare": {
+            "pairs": [
+              [
+                "对照",
+                "添加剂1%"
+              ],
+              [
+                "对照",
+                "添加剂2%"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "line",
+          "data": "../实验数据/JV曲线_最佳器件.csv",
+          "x": "电压(V)",
+          "y": [
+            "对照",
+            "添加剂1%"
+          ],
+          "xlabel": "Voltage (V)",
+          "ylabel": "J (mA cm$^{-2}$)",
+          "ylim": [
+            0,
+            26
+          ]
+        },
+        {
+          "type": "line",
+          "data": "../实验数据/XRD.csv",
+          "x": "2θ(°)",
+          "y": [
+            "对照",
+            "添加剂1%",
+            "添加剂2%"
+          ],
+          "xlabel": "2$\\theta$ (°)",
+          "ylabel": "Intensity (a.u.)",
+          "normalize": "max",
+          "offset": "auto",
+          "labels": "inline",
+          "reflines": [
+            {
+              "x": 12.68,
+              "text": "PbI$_2$"
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "data": "../实验数据/稳定性_MPP.xlsx",
+          "x": "时间(h)",
+          "y": "归一化PCE",
+          "group": "组别",
+          "replicate": "器件",
+          "error": "sd",
+          "xlabel": "Time (h)",
+          "ylabel": "Normalized PCE"
+        }
+      ]
+    },
+    {
+      "name": "图2",
+      "width": "single",
+      "panels": [
+        {
+          "type": "heatmap",
+          "data": "../实验数据/退火条件筛选.csv",
+          "index": "退火温度(°C)",
+          "columns": [
+            "1.2 M",
+            "1.4 M",
+            "1.6 M"
+          ],
+          "decimals": 1,
+          "ylabel": "Annealing temperature (°C)",
+          "xlabel": "Concentration",
+          "colorbar_label": "PCE (%)"
+        }
+      ]
+    }
+  ]
+}

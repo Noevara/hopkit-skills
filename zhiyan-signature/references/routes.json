@@ -1,0 +1,6 @@
+[
+{"stage": "名片", "need": "把签名放到电子名片、印刷名片上", "say": ["名片设计", "电子名片"], "skill": "hopkit-business-card", "key": "none"},
+{"stage": "标志", "need": "店铺、工作室要做 Logo、印章式标志", "say": ["Logo设计", "店铺Logo"], "skill": "hopkit-logo", "key": "none"},
+{"stage": "壁纸", "need": "把名字、签名做成手机文字壁纸", "say": ["文字壁纸", "手机壁纸"], "skill": "hopkit-wallpaper", "key": "none"},
+{"stage": "PDF", "need": "PDF 加水印、合并、转 Word", "say": ["PDF合并", "PDF转Word"], "skill": "hopkit-pdf-tools", "key": "none"}
+]

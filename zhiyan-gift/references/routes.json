@@ -1,0 +1,8 @@
+[
+{"stage": "祝福", "need": "贺卡上写的话、按名单一人一条祝福语", "say": ["祝福语", "贺卡", "卡片写什么"], "skill": "hopkit-greetings", "key": "none"},
+{"stage": "活动", "need": "婚礼、寿宴、满月酒请柬", "say": ["请柬", "邀请函", "满月酒"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "活动", "need": "年会、婚礼、团建活动方案和预算", "say": ["活动方案", "年会策划", "预算"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "节日", "need": "春联、对联、福字", "say": ["春联", "对联", "福字"], "skill": "hopkit-spring-couplet", "key": "none"},
+{"stage": "表格", "need": "礼单、人情往来账的其他 Excel 公式", "say": ["Excel", "公式", "人情账"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "防骗", "need": "低价礼品卡、代购、刷单返利是不是骗局", "say": ["是不是骗子", "防骗", "代购靠谱吗"], "skill": "hopkit-anti-fraud", "key": "none"}
+]

@@ -1,0 +1,8 @@
+[
+{"stage": "小红书笔记", "need": "小红书正文、话题、违禁词，几篇排期", "say": ["小红书文案", "种草", "笔记"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "公众号", "need": "公众号文章核稿、排版、摘要", "say": ["公众号", "排版", "推文"], "skill": "hopkit-gzh-writer", "key": "none"},
+{"stage": "封面", "need": "小红书、公众号封面图和文字卡片", "say": ["封面", "封面图"], "skill": "hopkit-cover-card", "key": "some"},
+{"stage": "视频封面", "need": "抖音、B站、视频号封面", "say": ["视频封面", "B站封面"], "skill": "hopkit-cover-maker", "key": "some"},
+{"stage": "短视频脚本", "need": "分镜、口播文案、拍摄清单", "say": ["脚本", "口播", "分镜"], "skill": "hopkit-video-script", "key": "none"},
+{"stage": "商品标题", "need": "淘宝商品标题、详情页文案", "say": ["商品标题", "淘宝标题", "详情页"], "skill": "hopkit-product-copy", "key": "none"}
+]

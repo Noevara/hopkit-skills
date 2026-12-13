@@ -1,0 +1,6 @@
+[
+{"stage": "脚本", "need": "写自己的口播稿、分镜脚本", "say": ["口播稿", "分镜", "脚本"], "skill": "hopkit-video-script", "key": "none"},
+{"stage": "标题", "need": "起标题", "say": ["标题", "起标题"], "skill": "hopkit-title-maker", "key": "none"},
+{"stage": "小红书", "need": "小红书笔记", "say": ["小红书"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "直播", "need": "直播脚本、直播话术", "say": ["直播脚本", "直播话术"], "skill": "hopkit-live-script", "key": "none"}
+]

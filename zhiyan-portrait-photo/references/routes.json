@@ -1,0 +1,7 @@
+[
+{"stage": "改图", "need": "裁剪、压缩、加文字、打码、拼图等其他改图", "say": ["改图", "P图", "抠图", "拼图", "打码", "图片压缩"], "skill": "hopkit-image-edit", "key": "some"},
+{"stage": "AI 改图", "need": "背景太乱本机抠不干净、想把便装换成正装（AI 改图，要 Key，先报价）", "say": ["换西装", "换衣服", "换正装", "AI换背景", "背景太乱"], "skill": "hopkit-image-edit", "key": "some"},
+{"stage": "求职", "need": "简历、求职信、模拟面试", "say": ["简历", "求职", "面试", "找工作"], "skill": "hopkit-job-hunt", "key": "none"},
+{"stage": "报名", "need": "考研、考公、考证报名和复习计划", "say": ["考公", "考研", "报名", "备考"], "skill": "hopkit-exam-prep", "key": "some"},
+{"stage": "出国", "need": "留学申请材料", "say": ["留学", "申请材料", "签证材料"], "skill": "hopkit-study-abroad", "key": "none"}
+]

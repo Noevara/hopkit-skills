@@ -1,0 +1,7 @@
+[
+{"stage": "出图", "need": "AI 写真、古风、婚纱、职业照成图", "say": ["写真", "AI写真", "古风写真", "婚纱照", "职业照", "头像照", "出图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成写真"},
+{"stage": "证件照", "need": "正式证件照、报名照片、换底色", "say": ["证件照", "换底色", "报名照片", "蓝底", "白底"], "skill": "hopkit-portrait-photo", "key": "none"},
+{"stage": "修图", "need": "去路人、换背景、瘦脸", "say": ["修图", "换背景", "去路人", "瘦脸", "磨皮"], "skill": "hopkit-image-edit", "key": "some", "free": "本机裁切、调色、加字", "paid": "AI 改图"},
+{"stage": "老照片", "need": "老照片修复、上色", "say": ["老照片", "修复", "上色", "翻拍"], "skill": "hopkit-photo-restore", "key": "none"},
+{"stage": "动起来", "need": "照片做成视频", "say": ["动起来", "照片视频", "让他唱歌"], "skill": "hopkit-old-photo-alive", "key": "none"}
+]

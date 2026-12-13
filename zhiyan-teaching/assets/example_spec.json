@@ -1,0 +1,236 @@
+{
+  "course": "大学物理（上）",
+  "teacher": "王老师",
+  "school": "示例大学 物理学院",
+  "audience": "理工科一年级本科生",
+  "semester": "2026—2027 学年第一学期",
+  "lesson_minutes": 45,
+  "theme": "蓝",
+
+  "syllabus": {
+    "code": "PHY1011",
+    "credits": 4,
+    "hours": 64,
+    "type": "专业基础课（必修）",
+    "prereq": ["高等数学（上）"],
+    "description": "大学物理是理工科学生的公共基础课。本课程（上）讲授力学、振动与波，重点培养用物理模型分析问题、用数学工具定量求解的能力，为后续专业课程打基础。",
+    "objectives": [
+      {"id": "CO1", "text": "理解质点运动学和牛顿运动定律的基本概念，能对常见力学情境进行受力分析", "supports": "毕业要求 1.1 工程知识"},
+      {"id": "CO2", "text": "掌握动量、能量、角动量守恒定律，能选择合适的方法定量求解力学问题", "supports": "毕业要求 1.2、2.1 问题分析"},
+      {"id": "CO3", "text": "理解振动与波的基本规律，能用其解释生活和工程中的物理现象", "supports": "毕业要求 2.2 问题分析"}
+    ],
+    "schedule": [
+      {"week": "1–2", "topic": "质点运动学", "content": ["位矢、速度、加速度", "圆周运动", "相对运动"], "hours": 8, "objectives": ["CO1"], "method": "讲授"},
+      {"week": "3–4", "topic": "牛顿运动定律", "content": ["牛顿三定律", "常见的力", "斜面问题与连接体"], "hours": 10, "objectives": ["CO1", "CO2"], "method": "讲授、课堂练习"},
+      {"week": "5–6", "topic": "动量与角动量", "content": ["动量定理与动量守恒", "质心运动定理", "角动量守恒"], "hours": 10, "objectives": ["CO2"], "method": "讲授"},
+      {"week": "7–8", "topic": "功和能", "content": ["功与动能定理", "保守力与势能", "机械能守恒"], "hours": 10, "objectives": ["CO2"], "method": "讲授、讨论"},
+      {"week": "9–10", "topic": "刚体定轴转动", "content": ["转动惯量", "转动定律", "角动量守恒的应用"], "hours": 10, "objectives": ["CO2", "CO3"], "method": "讲授、演示实验"},
+      {"week": "11–13", "topic": "振动与波", "content": ["简谐振动", "振动的合成", "平面简谐波", "波的干涉"], "hours": 12, "objectives": ["CO3"], "method": "讲授、演示实验"},
+      {"week": "14", "topic": "总复习", "content": "力学与振动波动综合练习", "hours": 4, "objectives": ["CO1", "CO2", "CO3"], "method": "习题课"}
+    ],
+    "assessment": [
+      {"item": "平时作业", "weight": 20, "content": "每章布置作业，按时完成、步骤完整", "objectives": ["CO1", "CO2"]},
+      {"item": "课堂测验", "weight": 10, "content": "随堂小测 4 次，考查基本概念", "objectives": ["CO1", "CO3"]},
+      {"item": "期末考试", "weight": 70, "content": "闭卷笔试 120 分钟，题型含选择、填空、计算", "objectives": ["CO1", "CO2", "CO3"]}
+    ],
+    "textbooks": [
+      "程守洙，江之永. 普通物理学（第八版）. 北京：高等教育出版社，2022.",
+      "马文蔚. 物理学（第七版）. 北京：高等教育出版社，2020."
+    ]
+  },
+
+  "lessons": [
+    {
+      "id": "L1",
+      "title": "牛顿运动定律的应用——斜面问题",
+      "periods": 2,
+      "type": "新授课",
+      "analysis": "学生在高中接触过斜面问题，但多数只会套用结论，对摩擦力方向的判断、坐标系的选择缺少系统方法；已学过矢量分解，具备列方程求解的数学基础。",
+      "objectives": [
+        {"id": "O1", "text": "能对斜面上的物体进行受力分析，正确画出重力、支持力和摩擦力"},
+        {"id": "O2", "text": "能沿斜面和垂直斜面建立坐标系，用牛顿第二定律列方程求加速度"},
+        {"id": "O3", "text": "能判断摩擦力的方向，处理物体上滑、下滑两种情况"}
+      ],
+      "key_points": ["斜面上物体的受力分析", "沿斜面方向建立坐标系，列牛顿第二定律方程"],
+      "difficult_points": ["摩擦力方向的判断（上滑与下滑不同）"],
+      "methods": ["讲授法", "问题引导", "例题示范", "课堂练习"],
+      "resources": ["黑板", "斜面演示装置"],
+      "process": [
+        {
+          "stage": "复习导入",
+          "minutes": 8,
+          "objectives": ["O1"],
+          "teacher": "提问：牛顿第二定律的内容是什么？演示木块在斜面上静止、下滑，引出问题：木块下滑的加速度由哪些因素决定？",
+          "students": "回答牛顿第二定律；观察演示，猜想加速度与倾角、摩擦有关。",
+          "design": "从熟悉的现象入手，激发兴趣，明确本节要解决的问题。",
+          "slides": [
+            {"type": "objectives", "notes": "开门见山说清楚这节课学完要会做什么。"},
+            {
+              "type": "bullets",
+              "title": "复习：牛顿第二定律",
+              "key": "物体的加速度由合外力决定：$\\vec{F}_{\\text{合}} = m\\vec{a}$",
+              "points": [
+                "加速度方向与合外力方向相同",
+                "解题时常把力**分解到两个互相垂直的方向**，分别列方程",
+                {"text": "思考：木块放在斜面上，什么时候静止、什么时候下滑？", "sub": ["和倾角 $\\theta$ 有关吗？", "和接触面粗糙程度有关吗？"]}
+              ],
+              "image": "incline.png",
+              "caption": "斜面上物块的受力",
+              "notes": "先请一位同学回答牛顿第二定律，再演示斜面装置。"
+            }
+          ]
+        },
+        {
+          "stage": "新授：受力分析与列方程",
+          "minutes": 22,
+          "objectives": ["O1", "O2"],
+          "teacher": "讲解斜面上物体的受力分析：重力、支持力、摩擦力。说明为什么沿斜面和垂直斜面建立坐标系，推导沿斜面方向建立坐标系列牛顿第二定律方程的一般形式。归纳斜面问题的解题步骤。",
+          "students": "跟随画受力图，自己推导沿斜面、垂直斜面两个方向的方程。",
+          "design": "突出重点：受力分析和坐标系的选择是解斜面问题的关键。",
+          "slides": [
+            {"type": "section", "title": "受力分析与列方程", "subtitle": "沿斜面建坐标系，只需分解重力"},
+            {
+              "type": "formula",
+              "title": "沿斜面和垂直斜面列方程",
+              "formula": [
+                "$$mg\\sin\\theta - f = ma$$",
+                "$$N - mg\\cos\\theta = 0$$",
+                "$$f = \\mu N$$"
+              ],
+              "where": ["$\\theta$：斜面倾角", "$N$：斜面对物体的支持力", "$\\mu$：动摩擦因数"],
+              "points": ["以物体下滑方向为正方向；垂直斜面方向没有加速度"],
+              "notes": "强调：沿斜面建坐标系后，支持力和摩擦力都在坐标轴上，只需要分解重力。"
+            },
+            {
+              "type": "table",
+              "title": "斜面问题的三种情况",
+              "columns": ["情况", "摩擦力方向", "加速度大小"],
+              "rows": [
+                ["光滑斜面，下滑", "无摩擦", "$g\\sin\\theta$"],
+                ["粗糙斜面，下滑", "沿斜面向上", "$g(\\sin\\theta - \\mu\\cos\\theta)$"],
+                ["粗糙斜面，上滑", "沿斜面向下", "$g(\\sin\\theta + \\mu\\cos\\theta)$"]
+              ],
+              "first_bold": true,
+              "points": ["摩擦力总是阻碍物体**相对斜面**的运动"],
+              "notes": "让学生先猜第三行，再给出答案。"
+            }
+          ]
+        },
+        {
+          "stage": "例题精讲",
+          "minutes": 28,
+          "objectives": ["O2", "O3"],
+          "teacher": "讲解例 1：先让学生画受力图、判断摩擦力方向，再分步列方程求解。对比上滑与下滑时摩擦力方向的不同，归纳常见错误。",
+          "students": "独立画受力图，说出解题思路；对照常见错误自查。",
+          "design": "突破难点：通过上滑、下滑对比，掌握摩擦力方向的判断。",
+          "slides": [
+            {
+              "type": "example",
+              "title": "例 1　物块沿粗糙斜面下滑",
+              "problem": "质量 $m = 2\\,\\mathrm{kg}$ 的物块沿倾角 $\\theta = 30^\\circ$ 的斜面由静止下滑，物块与斜面间的动摩擦因数 $\\mu = 0.2$，取 $g = 9.8\\,\\mathrm{m/s^2}$。求物块下滑的加速度。",
+              "figure": "incline.png",
+              "steps": [
+                "以物块为研究对象，受重力 $mg$、支持力 $N$、沿斜面向上的滑动摩擦力 $f$。",
+                "沿斜面向下为 $x$ 轴正方向，垂直斜面向上为 $y$ 轴正方向：",
+                "$$x:\\ mg\\sin\\theta - f = ma \\qquad y:\\ N - mg\\cos\\theta = 0$$",
+                "又 $f = \\mu N$，联立解得",
+                "$$a = g(\\sin\\theta - \\mu\\cos\\theta) = 9.8 \\times (0.5 - 0.2 \\times 0.866)\\ \\mathrm{m/s^2}$$"
+              ],
+              "answer": "$a \\approx 3.20\\,\\mathrm{m/s^2}$，方向沿斜面向下",
+              "check": "9.8*(sin(radians(30))-0.2*cos(radians(30)))",
+              "reveal": true,
+              "key": "受力分析 → 建坐标系 → 列方程 → 求解",
+              "notes": "提醒：加速度与质量无关，m 在方程中约掉了。"
+            },
+            {
+              "type": "two_column",
+              "title": "常见错误与正确做法",
+              "left": {"title": "常见错误", "points": ["把支持力写成 $N = mg$", "物块上滑时，摩擦力仍画成沿斜面向上", "忘记把重力分解到两个方向"]},
+              "right": {"title": "正确做法", "points": ["由垂直斜面方向平衡得 $N = mg\\cos\\theta$", "摩擦力与相对运动方向相反：上滑时沿斜面向下", "沿斜面、垂直斜面两个方向分别列方程"]},
+              "notes": "请学生对照自己的受力图，看看有没有犯这些错误。"
+            }
+          ]
+        },
+        {
+          "stage": "课堂练习",
+          "minutes": 22,
+          "objectives": ["O1", "O2", "O3"],
+          "teacher": "布置课堂练习，巡视指导，请学生讲解思路，点评共性问题。",
+          "students": "独立完成练习，同桌互查，代表讲解。",
+          "design": "及时检验三个教学目标的达成情况。",
+          "slides": [
+            {"type": "exercise", "exercises": ["E1", "E5"], "tip": "提示：先画受力图，再判断。"},
+            {"type": "exercise", "title": "课堂练习（二）", "exercises": ["E2", "E3"]}
+          ]
+        },
+        {
+          "stage": "小结与作业",
+          "minutes": 10,
+          "objectives": ["O2"],
+          "teacher": "引导学生归纳斜面问题的解题步骤，布置课后作业，预告下节课内容（连接体问题）。",
+          "students": "归纳总结，记录作业。",
+          "slides": [
+            {
+              "type": "summary",
+              "points": [
+                "受力分析：重力、支持力、摩擦力，不要漏力、不要多力",
+                "沿斜面和垂直斜面建坐标系，只需分解重力",
+                "摩擦力方向与**相对运动方向**相反，上滑、下滑要分开讨论",
+                "光滑斜面：$a = g\\sin\\theta$，与质量无关"
+              ]
+            }
+          ]
+        }
+      ],
+      "homework": ["E4", "E6", "预习：连接体问题"],
+      "board": [
+        "一、受力分析：$mg$、$N$、$f$",
+        "二、建坐标系：沿斜面 $x$、垂直斜面 $y$",
+        "三、列方程：$mg\\sin\\theta - f = ma$，$N = mg\\cos\\theta$，$f = \\mu N$",
+        "四、例 1：$a = g(\\sin\\theta - \\mu\\cos\\theta) \\approx 3.20\\,\\mathrm{m/s^2}$"
+      ]
+    }
+  ],
+
+  "exercises": [
+    {
+      "id": "E1", "type": "选择", "score": 3, "difficulty": "易", "objectives": ["O1", "O3"],
+      "stem": "物块静止在粗糙斜面上，斜面对物块的静摩擦力方向是",
+      "options": ["沿斜面向上", "沿斜面向下", "垂直斜面向上", "竖直向上"],
+      "answer": "A",
+      "solution": "物块有沿斜面下滑的趋势，静摩擦力阻碍这一趋势，所以沿斜面向上。"
+    },
+    {
+      "id": "E5", "type": "选择", "score": 3, "difficulty": "中", "objectives": ["O3"],
+      "stem": "物块恰好能沿倾角为 $\\theta$ 的斜面匀速下滑，则物块与斜面间的动摩擦因数 $\\mu$ 为",
+      "options": ["$\\sin\\theta$", "$\\tan\\theta$", "$\\cos\\theta$", "$\\cot\\theta$"],
+      "answer": "B",
+      "solution": "匀速下滑时 $mg\\sin\\theta = \\mu mg\\cos\\theta$，得 $\\mu = \\tan\\theta$。"
+    },
+    {
+      "id": "E2", "type": "判断", "score": 2, "difficulty": "易", "objectives": ["O2"],
+      "stem": "物块沿光滑斜面下滑时，加速度的大小与物块的质量无关。",
+      "answer": "对",
+      "solution": "由 $mg\\sin\\theta = ma$ 得 $a = g\\sin\\theta$，质量约掉了。"
+    },
+    {
+      "id": "E3", "type": "填空", "score": 4, "difficulty": "易", "objectives": ["O2"],
+      "stem": "倾角为 $\\theta$ 的光滑斜面上，物块下滑的加速度大小为 ____，方向 ____。",
+      "answer": ["$g\\sin\\theta$", "沿斜面向下"]
+    },
+    {
+      "id": "E4", "type": "计算", "score": 10, "difficulty": "中", "objectives": ["O2", "O3"],
+      "stem": "物块以初速度 $v_0 = 10\\,\\mathrm{m/s}$ 冲上倾角为 $37^\\circ$ 的粗糙斜面，物块与斜面间的动摩擦因数 $\\mu = 0.5$。取 $g = 10\\,\\mathrm{m/s^2}$，$\\sin 37^\\circ = 0.6$，$\\cos 37^\\circ = 0.8$。求物块沿斜面上滑的最大距离。",
+      "answer": "$s = 5.0\\,\\mathrm{m}$",
+      "solution": "上滑时摩擦力沿斜面向下，由牛顿第二定律\n$$mg\\sin\\theta + \\mu mg\\cos\\theta = ma$$\n得 $a = g(\\sin\\theta + \\mu\\cos\\theta) = 10\\,\\mathrm{m/s^2}$。\n由 $v_0^2 = 2as$ 得 $s = \\dfrac{v_0^2}{2a} = 5.0\\,\\mathrm{m}$。",
+      "check": "10**2/(2*10*(0.6+0.5*0.8))"
+    },
+    {
+      "id": "E6", "type": "计算", "score": 10, "difficulty": "中", "objectives": ["O1", "O2"],
+      "stem": "质量 $m = 5\\,\\mathrm{kg}$ 的物体放在倾角 $30^\\circ$ 的斜面上，用平行于斜面向上的拉力 $F$ 使它沿斜面匀速上滑，动摩擦因数 $\\mu = 0.2$，取 $g = 9.8\\,\\mathrm{m/s^2}$。求拉力 $F$ 的大小。",
+      "answer": "$F \\approx 33.0\\,\\mathrm{N}$",
+      "solution": "物体受重力、支持力、拉力和沿斜面向下的滑动摩擦力，匀速上滑合力为零：\n$$F = mg\\sin\\theta + \\mu mg\\cos\\theta$$\n代入数据得 $F \\approx 33.0\\,\\mathrm{N}$。",
+      "check": "5*9.8*(sin(radians(30))+0.2*cos(radians(30)))"
+    }
+  ]
+}

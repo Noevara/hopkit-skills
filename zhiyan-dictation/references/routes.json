@@ -1,0 +1,8 @@
+[
+{"stage": "英语", "need": "背单词计划、单词卡片", "say": ["背单词", "单词卡片", "艾宾浩斯", "单词本", "四六级", "考研单词"], "skill": "hopkit-vocab", "key": "none"},
+{"stage": "作业", "need": "拍照批改作业、整理错题本", "say": ["试卷", "错题", "数学", "作业照片", "月考", "同类题"], "skill": "hopkit-homework-review", "key": "some", "free": "错题本、薄弱点", "paid": "照片识别"},
+{"stage": "作业", "need": "口算题、计算题", "say": ["口算", "计算题", "竖式", "脱式", "解方程"], "skill": "hopkit-math-tutor", "key": "none"},
+{"stage": "作业", "need": "作文批改", "say": ["作文", "批改作文", "小学作文", "日记"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "老师", "need": "学生评语", "say": ["评语", "期末评语", "操行评语"], "skill": "hopkit-teacher-comment", "key": "none"},
+{"stage": "老师", "need": "家长会、班会、家长群通知", "say": ["家长会", "班会", "家长群", "通知"], "skill": "hopkit-class-teacher", "key": "none"}
+]

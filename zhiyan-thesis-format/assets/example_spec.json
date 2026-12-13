@@ -1,0 +1,29 @@
+{
+  "说明": "排版方案示例：按「XX大学硕士学位论文格式要求」排版。format 里只写与通用版不同的项；roles 纠正识别错的段落；tables 指定表格处理方式。",
+  "input": "../数字普惠金融与农户创业_初稿.docx",
+  "input_md5": "d37376e8ef96214f5b179532050ce93f",
+  "profile": "通用版",
+  "format": {
+    "_依据": "学校格式要求第 5、6、8、10 条与通用版不同，其余各条与通用版一致",
+    "caption": {
+      "separator": "-",
+      "space_after_word": true
+    },
+    "equation": {
+      "separator": "-"
+    },
+    "header": {
+      "text": "XX大学硕士学位论文",
+      "odd_pages": "章标题"
+    },
+    "toc": {
+      "heading1_bold": true
+    }
+  },
+  "roles": {
+    "_说明": "本例识别结果全部正确，不需要纠正。识别错时按结构概览.md 的编号写，如 \"P57\": \"heading2\""
+  },
+  "tables": {
+    "_说明": "不想改成三线表的表格写在这里，如 \"T3\": \"keep\""
+  }
+}

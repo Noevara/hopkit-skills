@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "出入库单、送货单、MSDS 纸质件拍照识别成表格", "say": ["出入库单", "送货单照片", "MSDS 照片", "纸质单", "拍照", "截图", "图片转表格", "扫描件", "识别表格", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别出入库单和 MSDS 扫描件"},
+{"stage": "整理表", "need": "出入库表加公式、按品名做透视、多个月的表合并", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "汇总表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"},
+{"stage": "做汇报", "need": "危化品库存、超量存放和风险整改做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "月报", "安全汇报", "整改报告", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

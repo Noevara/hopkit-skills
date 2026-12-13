@@ -1,0 +1,6 @@
+[
+{"stage": "做图", "need": "插图 AI 改图、换背景、补画", "say": ["改图", "换背景", "插图", "修图"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、加字", "paid": "AI 改图"},
+{"stage": "写作", "need": "故事续写、扩写", "say": ["续写", "扩写", "编故事"], "skill": "hopkit-continue-write", "key": "none"},
+{"stage": "文件", "need": "PDF 合并、压缩、加水印", "say": ["PDF合并", "PDF压缩", "水印"], "skill": "hopkit-pdf-tools", "key": "none"},
+{"stage": "养育", "need": "育儿问题、作息、哄睡", "say": ["育儿", "作息", "哄睡"], "skill": "hopkit-parenting-coach", "key": "none"}
+]

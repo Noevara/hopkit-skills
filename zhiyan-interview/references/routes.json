@@ -1,0 +1,8 @@
+[
+{"stage": "访谈", "need": "访谈稿做质性编码、主题分析、编码手册", "say": ["质性编码", "访谈编码", "主题分析", "扎根理论", "编码手册", "开放式编码"], "skill": "hopkit-qual-coding", "key": "none"},
+{"stage": "会议", "need": "会议、组会录音整理成会议纪要和待办", "say": ["会议纪要", "组会纪要", "会议记录", "整理纪要", "会议待办"], "skill": "hopkit-meeting-minutes", "key": "some", "free": "文字记录整理成纪要", "paid": "会议录音转写"},
+{"stage": "视频", "need": "采访视频、讲座录屏配字幕、剪成片", "say": ["加字幕", "视频字幕", "剪视频", "字幕文件", "srt"], "skill": "hopkit-video-subs", "key": "some", "free": "本机扫描剪辑", "paid": "字幕转写"},
+{"stage": "论文", "need": "问卷数据统计分析", "say": ["问卷分析", "问卷统计", "SPSS", "信效度", "交叉分析"], "skill": "hopkit-survey-stats", "key": "none"},
+{"stage": "论文", "need": "毕业论文排版、格式调整", "say": ["论文格式", "论文排版", "毕业论文格式", "附录格式"], "skill": "hopkit-thesis-format", "key": "none"},
+{"stage": "隐私", "need": "文档里的身份证号、手机号等个人信息检查和脱敏", "say": ["脱敏", "隐私检查", "个人信息", "打码"], "skill": "hopkit-privacy-check", "key": "none"}
+]

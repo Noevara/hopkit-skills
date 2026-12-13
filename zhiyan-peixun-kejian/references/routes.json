@@ -1,0 +1,5 @@
+[
+{"stage": "课件", "need": "把课程大纲做成 PPT 课件", "say": ["课件", "PPT", "幻灯片", "课件美化", "授课课件"], "skill": "hopkit-ppt-maker", "key": "all", "free": "课程大纲、讲师手册、互动设计", "paid": "生成和美化 PPT"},
+{"stage": "视频", "need": "把课件录成课程视频、微课", "say": ["课程视频", "微课", "录课", "讲课视频", "网课"], "skill": "hopkit-course-video", "key": "some", "free": "讲稿骨架、时长检查", "paid": "配音和合成"},
+{"stage": "配音", "need": "给课程配音、录旁白", "say": ["配音", "旁白", "朗读", "声音", "录音"], "skill": "hopkit-voiceover", "key": "all", "paid": "文字转配音"}
+]

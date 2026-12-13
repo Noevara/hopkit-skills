@@ -1,0 +1,5 @@
+[
+{"stage": "原型", "need": "界面原型、高保真图、页面设计稿", "say": ["原型", "高保真", "设计稿", "界面图", "UI图", "页面长什么样", "线框图"], "skill": "hopkit-imagegen", "key": "all", "paid": "按页面清单生成界面原型和高保真图"},
+{"stage": "流程图", "need": "把流程图排好看、导出成图", "say": ["流程图", "流程美化", "架构图", "状态图", "画个流程"], "skill": "hopkit-image-edit", "key": "some", "free": "本机出流程文字、分支和状态表", "paid": "AI 美化流程图"},
+{"stage": "评审", "need": "需求评审 PPT、汇报材料", "say": ["评审", "PPT", "汇报", "演示", "过会", "宣讲"], "skill": "hopkit-report-ppt", "key": "all", "paid": "把设计文档做成评审 PPT"}
+]

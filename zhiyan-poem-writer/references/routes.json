@@ -1,0 +1,7 @@
+[
+{"stage": "写对子", "need": "写春联、对联、嵌名联、寿联、婚联，查上下联平仄", "say": ["春联", "对联", "嵌名联", "上联", "下联", "横批"], "skill": "hopkit-spring-couplet", "key": "none"},
+{"stage": "送祝福", "need": "生日、节日、拜年的祝福语和电子贺卡", "say": ["祝福语", "贺卡", "拜年", "生日祝福"], "skill": "hopkit-greetings", "key": "none"},
+{"stage": "做成壁纸", "need": "把诗做成手机壁纸、电脑壁纸、头像", "say": ["壁纸", "锁屏", "头像"], "skill": "hopkit-wallpaper", "key": "none"},
+{"stage": "做成海报", "need": "节日海报、节气海报配诗", "say": ["海报", "节气", "节日图"], "skill": "hopkit-festival-poster", "key": "none"},
+{"stage": "落款签名", "need": "设计艺术签名、签名图片", "say": ["签名", "艺术签名", "签名设计"], "skill": "hopkit-signature", "key": "none"}
+]

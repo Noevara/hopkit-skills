@@ -1,0 +1,8 @@
+[
+{"stage": "名片", "need": "设计、制作自己的名片（印刷 PDF、电子名片、扫码存通讯录的二维码）", "say": ["名片设计", "设计名片", "设计一张", "自己的名片", "做名片", "印名片", "名片模板", "电子名片"], "skill": "hopkit-business-card", "key": "none"},
+{"stage": "客户", "need": "客户跟进话术、跟进消息、销售跟进表", "say": ["客户跟进", "跟进话术", "销售话术", "电销", "客户说太贵"], "skill": "hopkit-sales-script", "key": "none"},
+{"stage": "表格", "need": "拍的、截图的表格识别成 Excel", "say": ["图片转表格", "表格识别", "拍照转Excel", "截图转表格"], "skill": "hopkit-table-scan", "key": "some", "free": "电子版 PDF 抽表、核对合计", "paid": "图片表格识别"},
+{"stage": "表格", "need": "多个 Excel 合并、去重、匹配", "say": ["合并表格", "去重", "VLOOKUP", "数据清洗"], "skill": "hopkit-excel-batch", "key": "none"},
+{"stage": "文字", "need": "扫描件、文档照片识别成 Word", "say": ["图片转文字", "OCR", "扫描件转Word"], "skill": "hopkit-ocr-word", "key": "all"},
+{"stage": "邀请", "need": "按名单批量写请柬、邀请函", "say": ["邀请函", "请柬", "批量邀请函"], "skill": "hopkit-invitation", "key": "none"}
+]

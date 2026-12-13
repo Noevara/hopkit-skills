@@ -1,0 +1,5 @@
+[
+{"stage": "照片", "need": "证件照、职业形象照换底色裁剪", "say": ["证件照", "形象照", "职业照"], "skill": "hopkit-portrait-photo", "key": "none"},
+{"stage": "图片", "need": "衣服、穿搭图片抠图换背景", "say": ["抠图", "换背景"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、加字", "paid": "AI 抠图、改图"},
+{"stage": "发布", "need": "穿搭笔记发小红书", "say": ["小红书", "穿搭笔记", "发笔记"], "skill": "hopkit-xhs-copy", "key": "none"}
+]

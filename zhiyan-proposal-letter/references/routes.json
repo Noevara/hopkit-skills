@@ -1,0 +1,10 @@
+[
+{"stage": "公文", "need": "红头文件、请示、报告、函等正式公文", "say": ["写公文", "请示报告"], "skill": "hopkit-official-doc", "key": "none"},
+{"stage": "写作", "need": "其他文章、文案的写作和改稿", "say": ["帮我写", "改稿"], "skill": "hopkit-writing-assistant", "key": "none"},
+{"stage": "邀请", "need": "活动、会议、婚礼的邀请函", "say": ["邀请函", "请柬"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "活动", "need": "活动策划方案、流程、预算", "say": ["活动策划", "活动方案"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "演讲", "need": "动员大会、启动仪式上的讲话稿", "say": ["讲话稿", "发言稿"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "润色", "need": "错别字、病句、标点", "say": ["改错别字", "改病句"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "发布", "need": "发到公众号", "say": ["发公众号", "公众号排版"], "skill": "hopkit-gzh-writer", "key": "none"},
+{"stage": "发布", "need": "发布前查违规说法、敏感词", "say": ["发布前检查", "违禁词"], "skill": "hopkit-publish-check", "key": "none"}
+]

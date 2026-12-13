@@ -1,0 +1,5 @@
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10.0
+biopython>=1.83
+trimesh>=4.0

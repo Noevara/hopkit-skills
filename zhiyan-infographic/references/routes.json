@@ -1,0 +1,6 @@
+[
+{"stage": "写文案", "need": "小红书标题、正文、话题标签，核对违禁词", "say": ["小红书文案", "小红书标题", "违禁词"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "公众号", "need": "公众号文章排成能粘进编辑器的网页，核对标题摘要", "say": ["公众号排版", "公众号文章"], "skill": "hopkit-gzh-writer", "key": "none"},
+{"stage": "封面", "need": "视频封面、照片背景的大标题封面", "say": ["视频封面", "封面"], "skill": "hopkit-cover-maker", "key": "none"},
+{"stage": "打印", "need": "卡片合成 PDF、发给别人打印", "say": ["图片转PDF", "合并PDF"], "skill": "hopkit-pdf-tools", "key": "none"}
+]

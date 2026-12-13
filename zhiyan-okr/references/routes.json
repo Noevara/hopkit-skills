@@ -1,0 +1,7 @@
+[
+{"stage": "写总结", "need": "季度、年终工作总结、述职报告，从周报里汇总、核对数字出处", "say": ["工作总结", "述职报告", "年终总结"], "skill": "hopkit-work-summary", "key": "none"},
+{"stage": "写周报", "need": "每周进度写成周报", "say": ["周报", "日报"], "skill": "hopkit-weekly-report", "key": "none"},
+{"stage": "做汇报", "need": "OKR 复盘、述职做成 PPT", "say": ["述职 PPT", "汇报 PPT"], "skill": "hopkit-report-ppt", "key": "none"},
+{"stage": "做表格", "need": "OKR 表、绩效表里的 Excel 公式", "say": ["Excel 公式", "绩效表"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "定制度", "need": "公司的绩效考核、奖惩写进员工手册", "say": ["员工手册", "绩效制度"], "skill": "hopkit-rules-handbook", "key": "none"}
+]

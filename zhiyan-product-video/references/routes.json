@@ -1,0 +1,6 @@
+[
+{"stage": "视频", "need": "商品图变成会动的带货短视频", "say": ["产品视频", "带货视频", "商品视频", "图生视频"], "skill": "hopkit-video-clip", "key": "all", "free": "脚本骨架、卖点核对、商品图检查、分镜表、字幕", "paid": "生成视频"},
+{"stage": "声音", "need": "给带货视频配声音", "say": ["配音", "念一遍", "声音"], "skill": "hopkit-voiceover", "key": "all", "paid": "配音"},
+{"stage": "文案", "need": "商品详情页、主图文案、商品标题", "say": ["详情页", "商品标题", "主图文案", "卖点"], "skill": "hopkit-product-copy", "key": "none"},
+{"stage": "主图", "need": "多张商品图排版做主图、做海报", "say": ["主图", "海报", "排版"], "skill": "hopkit-imagegen", "key": "some", "free": "按文字排版出图", "paid": "AI 生成背景"}
+]

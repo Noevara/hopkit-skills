@@ -1,0 +1,7 @@
+[
+{"stage": "配音", "need": "讲稿配成配音、用自己的声音配", "say": ["配音", "AI配音", "声音克隆"], "skill": "hopkit-voiceover", "key": "some", "paid": "配音、声音克隆"},
+{"stage": "合成", "need": "每页图片配上配音和字幕合成视频", "say": ["合成视频", "PPT转视频", "图片做成视频"], "skill": "hopkit-slides-video", "key": "some", "free": "分镜、合成", "paid": "配音、背景音乐、开场画面"},
+{"stage": "课件", "need": "还没有课件，先做 PPT", "say": ["做PPT", "课件", "幻灯片"], "skill": "hopkit-ppt-maker", "key": "none"},
+{"stage": "字幕", "need": "录好的视频加字幕", "say": ["加字幕", "字幕"], "skill": "hopkit-video-subs", "key": "some", "free": "剪口播、拼接、烧字幕", "paid": "语音转字幕"},
+{"stage": "教案", "need": "写教案、说课稿", "say": ["教案", "说课稿", "教学设计"], "skill": "hopkit-teaching", "key": "some", "free": "大纲和检查", "paid": "配图"}
+]

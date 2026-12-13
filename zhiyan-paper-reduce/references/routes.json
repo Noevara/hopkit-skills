@@ -1,0 +1,10 @@
+[
+{"stage": "改稿", "need": "AI 痕迹自查", "say": ["aigc", "ai率", "ai味", "ai痕迹"], "skill": "hopkit-ai-trace", "key": "none"},
+{"stage": "改稿", "need": "论文润色", "say": ["润色", "语言", "改通顺"], "skill": "hopkit-paper-polish", "key": "all"},
+{"stage": "引用", "need": "参考文献核验", "say": ["参考文献", "文献真假", "文献核对", "引用格式"], "skill": "hopkit-ref-check", "key": "none"},
+{"stage": "引用", "need": "Zotero 文献库", "say": ["zotero"], "skill": "hopkit-zotero", "key": "none"},
+{"stage": "引用", "need": "EndNote 文献库", "say": ["endnote"], "skill": "hopkit-endnote", "key": "none"},
+{"stage": "引用", "need": "文献整理成表", "say": ["综述", "文献整理", "文献表"], "skill": "hopkit-lit-table", "key": "none"},
+{"stage": "定稿", "need": "毕业论文排版", "say": ["排版", "格式"], "skill": "hopkit-thesis-format", "key": "none"},
+{"stage": "定稿", "need": "投稿格式自查", "say": ["投稿", "投稿格式"], "skill": "hopkit-submit-check", "key": "none"}
+]

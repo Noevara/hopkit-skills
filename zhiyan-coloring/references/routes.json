@@ -1,0 +1,7 @@
+[
+{"stage": "手工", "need": "拼豆、十字绣图纸（照片变像素格子和色号）", "say": ["拼豆", "十字绣", "像素画", "拼豆图纸", "像素图"], "skill": "hopkit-perler-beads", "key": "none"},
+{"stage": "绘本", "need": "孩子的画、插图和故事排成能打印的绘本", "say": ["绘本", "自制绘本", "绘本排版", "故事书", "图画书"], "skill": "hopkit-picture-book", "key": "none"},
+{"stage": "表情", "need": "照片做表情包、动图表情", "say": ["表情包", "微信表情", "动图", "GIF"], "skill": "hopkit-sticker", "key": "none"},
+{"stage": "画图", "need": "画彩色插图、配图、封面图", "say": ["画图", "生成图片", "AI画图", "插图", "配图", "彩色"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "育儿", "need": "0～6 岁育儿：睡眠、辅食、情绪", "say": ["育儿", "带娃", "哄睡", "辅食", "宝宝"], "skill": "hopkit-parenting-coach", "key": "none"}
+]

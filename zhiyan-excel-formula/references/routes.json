@@ -1,0 +1,7 @@
+[
+{"stage": "整理表", "need": "多个表合并、清洗、去重、跨表匹配、拆分（不写公式直接出结果）", "say": ["合并表格", "去重", "数据清洗", "拆分表格", "批量处理"], "skill": "hopkit-excel-batch", "key": "none"},
+{"stage": "统计", "need": "t 检验、方差分析、回归，出三线表", "say": ["t检验", "方差分析", "回归", "显著性", "SPSS"], "skill": "hopkit-spss", "key": "none"},
+{"stage": "画图", "need": "把数据画成图表", "say": ["画图表", "柱状图", "折线图", "图表"], "skill": "hopkit-data-figure", "key": "none"},
+{"stage": "PDF", "need": "PDF 里的表格转 Excel、PDF 合并拆分", "say": ["PDF", "PDF转Excel", "PDF转Word"], "skill": "hopkit-pdf-tools", "key": "none"},
+{"stage": "对账", "need": "账单、流水对账，算利息", "say": ["对账", "账单", "流水", "利息"], "skill": "hopkit-bill-check", "key": "none"}
+]

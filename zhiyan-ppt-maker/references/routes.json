@@ -1,0 +1,9 @@
+[
+{"stage": "答辩", "need": "毕业答辩、开题答辩 PPT", "say": ["答辩", "毕业答辩", "开题"], "skill": "hopkit-defense-ppt", "key": "none"},
+{"stage": "汇报", "need": "读论文、报告做汇报 PPT", "say": ["组会", "论文汇报", "读书报告"], "skill": "hopkit-report-ppt", "key": "none"},
+{"stage": "上课", "need": "教案、课件", "say": ["教案", "课件", "上课"], "skill": "hopkit-teaching", "key": "some", "free": "大纲和检查", "paid": "配图"},
+{"stage": "海报", "need": "学术海报", "say": ["海报", "poster"], "skill": "hopkit-poster", "key": "none"},
+{"stage": "画图", "need": "数据画成图放进 PPT", "say": ["画图", "柱状图", "折线图"], "skill": "hopkit-data-figure", "key": "none"},
+{"stage": "写稿", "need": "稿子润色、压字数", "say": ["润色", "改稿", "精简"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "创业", "need": "商业计划书、财务测算", "say": ["商业计划书", "财务测算", "路演"], "skill": "hopkit-bp-writer", "key": "none"}
+]

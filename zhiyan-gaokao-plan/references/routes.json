@@ -1,0 +1,5 @@
+[
+{"stage": "了解自己", "need": "做性格测试，看看适合什么类型的专业、工作", "say": ["性格测试", "MBTI", "适合什么专业"], "skill": "hopkit-mbti", "key": "none"},
+{"stage": "整理表格", "need": "Excel 里查重、排序、筛选、写公式整理往年数据", "say": ["Excel公式", "筛选", "查重", "VLOOKUP"], "skill": "hopkit-excel-formula", "key": "none"},
+{"stage": "文档", "need": "把志愿方案整理成 Word、打印给家长看", "say": ["Word", "打印", "整理成文档"], "skill": "hopkit-office-assistant", "key": "none"}
+]

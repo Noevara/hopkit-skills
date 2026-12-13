@@ -1,0 +1,6 @@
+[
+{"stage": "吃饭", "need": "一周食谱、减脂餐、买菜清单", "say": ["食谱", "减脂餐", "菜谱", "一周三餐", "买菜清单", "带饭"], "skill": "hopkit-meal-plan", "key": "none"},
+{"stage": "体检", "need": "看体检报告、看病前整理症状和要问医生的话", "say": ["体检报告", "体检", "看病", "血脂", "血糖", "尿酸"], "skill": "hopkit-health-prep", "key": "none"},
+{"stage": "睡眠", "need": "助眠白噪音、雨声", "say": ["助眠", "白噪音", "睡不着"], "skill": "hopkit-sleep-sound", "key": "none"},
+{"stage": "花销", "need": "健身卡、私教课、会员这些花销记账对账", "say": ["记账", "账单", "健身卡", "私教课费用"], "skill": "hopkit-bill-check", "key": "none"}
+]

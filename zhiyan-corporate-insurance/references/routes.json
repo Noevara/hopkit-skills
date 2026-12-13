@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "纸质保单、保险公司报价单、扫描件和照片批量识别成保单清单", "say": ["纸质保单", "保单照片", "扫描件", "报价单", "识别表格", "图片转表格", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别纸质保单和报价单"},
+{"stage": "做汇报", "need": "险种结构、保障缺口和续保节奏做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "月报", "保险汇报", "保障缺口", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "多个部门的保单表合并成一张、加公式、做透视", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "汇总表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"}
+]

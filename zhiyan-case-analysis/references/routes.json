@@ -1,0 +1,5 @@
+[
+{"stage": "审合同", "need": "把案件里的合同条款逐条检查（效力、违约、管辖、风险条款）", "say": ["合同条款", "审合同", "合同检查", "条款检查", "合同风险", "违约条款", "管辖条款"], "skill": "hopkit-contract-check", "key": "none", "free": "本机逐条检查合同条款，不用 Key"},
+{"stage": "做汇报", "need": "把案件分析做成给客户、管理层看的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "演示", "幻灯片", "案件汇报"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机生成汇报 PPT，不用 Key"},
+{"stage": "整理证据", "need": "把证据扫描件、照片识别成可检索的文字和表格", "say": ["扫描件", "OCR", "识别", "图片转文字", "证据扫描", "拍照识别"], "skill": "hopkit-table-scan", "key": "all", "paid": "AI 识别扫描件和照片，按量扣费"}
+]

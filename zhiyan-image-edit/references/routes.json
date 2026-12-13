@@ -1,0 +1,9 @@
+[
+{"stage": "出图", "need": "从文字画图", "say": ["画图", "生图", "画一张", "插图", "配图"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "出图", "need": "封面和卡片", "say": ["封面", "卡片", "小红书图", "首图"], "skill": "hopkit-cover-card", "key": "some"},
+{"stage": "出图", "need": "学术海报", "say": ["学术海报", "会议海报", "墙报"], "skill": "hopkit-poster", "key": "none"},
+{"stage": "出图", "need": "人物形象设定", "say": ["IP形象", "卡通形象", "头像形象"], "skill": "hopkit-ip-avatar", "key": "all"},
+{"stage": "动起来", "need": "照片动起来", "say": ["动起来", "照片动", "会动"], "skill": "hopkit-photo-motion", "key": "none"},
+{"stage": "文字", "need": "图片里的字变 Word", "say": ["识别文字", "图片转文字", "扫描件", "OCR"], "skill": "hopkit-ocr-word", "key": "all"},
+{"stage": "文字", "need": "图改成矢量", "say": ["矢量", "svg"], "skill": "hopkit-fig-vectorize", "key": "none"}
+]

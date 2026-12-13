@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把训练计划做成给教练、健身房或家人看的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "训练计划配动作示意图、封面图、周报插图", "say": ["配图", "动作图", "示意图", "封面图", "插图", "海报"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成动作示意图和封面"},
+{"stage": "排饮食", "need": "训练之外再排一周三餐、算热量和采购清单", "say": ["饮食", "食谱", "三餐", "热量", "采买", "吃什么"], "skill": "hopkit-diet-week", "key": "none", "free": "本机排一周食谱和采购清单"}
+]

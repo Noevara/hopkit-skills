@@ -1,0 +1,6 @@
+[
+{"stage": "核验", "need": "查参考文献是不是真有、DOI 对不对、正文引用和列表对不对得上", "say": ["参考文献核验", "假文献", "引用核验"], "skill": "hopkit-ref-check", "key": "none"},
+{"stage": "排版", "need": "毕业论文按学校格式整体排版", "say": ["毕业论文排版", "论文格式"], "skill": "hopkit-thesis-format", "key": "none"},
+{"stage": "文献库", "need": "EndNote 文献库导出、插引用", "say": ["endnote"], "skill": "hopkit-endnote", "key": "none"},
+{"stage": "文献库", "need": "Zotero 文献库导出、插引用", "say": ["zotero"], "skill": "hopkit-zotero", "key": "none"}
+]

@@ -1,0 +1,8 @@
+[
+{"stage": "上学", "need": "拍照批改作业、整理错题本", "say": ["拍照", "批改", "错题本", "作业照片", "语文", "英语"], "skill": "hopkit-homework-review", "key": "some", "free": "错题本、薄弱点", "paid": "照片识别"},
+{"stage": "上学", "need": "单元试卷、组卷、答题卡", "say": ["试卷", "组卷", "答题卡", "单元测试", "出题"], "skill": "hopkit-quiz-maker", "key": "none"},
+{"stage": "上学", "need": "教案、课件", "say": ["教案", "课件", "上课", "PPT"], "skill": "hopkit-teaching", "key": "some", "free": "大纲和检查", "paid": "配图"},
+{"stage": "上学", "need": "背单词", "say": ["单词", "背单词", "默写"], "skill": "hopkit-vocab", "key": "none"},
+{"stage": "上学", "need": "英语作文批改", "say": ["作文", "英语作文"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "上学", "need": "孩子不爱写作业、亲子沟通", "say": ["拖拉", "不写作业", "沟通", "叛逆", "育儿"], "skill": "hopkit-parenting-coach", "key": "none"}
+]

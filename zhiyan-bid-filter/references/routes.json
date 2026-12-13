@@ -1,0 +1,5 @@
+[
+{"stage": "识别公告", "need": "把采购平台的公告截图或 PDF 转成能筛的表", "say": ["截图", "PDF", "pdf", "识别", "图片", "扫描", "公告截图", "转表格", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "AI 识别公告截图 / PDF 里的项目、预算、截止时间"},
+{"stage": "做汇报", "need": "把精选标讯做成投标决策会、部门汇报的 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "ppt", "汇报", "演示", "幻灯片", "投标决策"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "在公告表里加公式、做透视表、多表合并", "say": ["Excel 公式", "公式", "透视表", "合并表格", "筛选函数", "去重公式", "excel"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机写公式、做透视"}
+]

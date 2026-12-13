@@ -1,0 +1,7 @@
+[
+{"stage": "睡眠", "need": "睡不好、想听雨声白噪音助眠", "say": ["白噪音", "助眠音乐", "雨声", "睡不着"], "skill": "hopkit-sleep-sound", "key": "none", "free": "全部"},
+{"stage": "做图", "need": "把梦画成一张图、做梦境插画", "say": ["画出来", "梦境插画", "AI 画图"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、加字", "paid": "AI 画图"},
+{"stage": "写作", "need": "把梦写成故事、小说开头", "say": ["写成故事", "续写", "编故事"], "skill": "hopkit-continue-write", "key": "none"},
+{"stage": "分享", "need": "发小红书、朋友圈的文案", "say": ["小红书文案", "朋友圈文案"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "做图", "need": "做手机壁纸", "say": ["壁纸", "手机壁纸"], "skill": "hopkit-wallpaper", "key": "none"}
+]

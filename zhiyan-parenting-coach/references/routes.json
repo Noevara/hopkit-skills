@@ -1,0 +1,9 @@
+[
+{"stage": "记录", "need": "成长曲线、疫苗、活动", "say": ["身高", "体重", "曲线", "疫苗", "儿保", "绘本", "活动", "入园", "成长手册"], "skill": "hopkit-parenting", "key": "none"},
+{"stage": "记录", "need": "看病前准备", "say": ["看病", "病历", "医院"], "skill": "hopkit-health-prep", "key": "none"},
+{"stage": "上学", "need": "错题和试卷", "say": ["作业", "错题", "试卷"], "skill": "hopkit-homework-review", "key": "some", "free": "错题本、薄弱点", "paid": "照片识别"},
+{"stage": "上学", "need": "作文批改", "say": ["作文"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "家里", "need": "家庭菜谱", "say": ["菜谱", "吃什么", "做饭"], "skill": "hopkit-meal-plan", "key": "none"},
+{"stage": "家里", "need": "家长情绪记录", "say": ["情绪记录", "焦虑", "睡不着"], "skill": "hopkit-mood-log", "key": "none"},
+{"stage": "家里", "need": "旅行计划", "say": ["旅行", "出游"], "skill": "hopkit-travel-plan", "key": "none"}
+]

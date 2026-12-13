@@ -1,0 +1,5 @@
+[
+{"stage": "录入门店数据", "need": "纸质销售日报、POS 截图、手写台账拍照识别成门店表", "say": ["拍照", "照片", "截图", "扫描件", "识别表格", "图片转表格", "销售日报", "POS 导出", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别门店销售日报和截图"},
+{"stage": "整理表", "need": "效率表加公式、按月做透视、多个月多门店的表合并", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "汇总表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"},
+{"stage": "做汇报", "need": "门店效率复盘、区域排名做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "月报", "复盘", "门店汇报", "区域排名", "幻灯"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

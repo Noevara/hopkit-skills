@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#000000">
+<title>提词器 · __TITLE__</title>
+<style>
+:root{--bg:#000;--fg:#f4f4f4;--dim:#777;--acc:#ffd54a;--note:#7fa7c9;--bar:rgba(28,28,30,.94);--btn:#3a3a3c;--fs:48px;--w:820px;--eye:30vh}
+body.light{--bg:#fbfbf8;--fg:#141414;--dim:#9a9a9a;--acc:#c2410c;--note:#3f6b91;--bar:rgba(242,242,240,.96);--btn:#dcdcd8}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#stage{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:pointer}
+#flip{position:absolute;inset:0}
+body.mirror #flip{transform:scaleX(-1)}
+#roll{position:absolute;top:0;left:50%;width:min(var(--w),94vw);margin-left:calc(min(var(--w),94vw)/-2);will-change:transform;padding-bottom:80vh}
+.l{font-size:var(--fs);line-height:1.45;margin:0 0 .3em;opacity:.6;transition:opacity .25s;word-break:break-all;line-break:strict}
+.l.past{opacity:.28}
+.l.cur{opacity:1}
+.l b{color:var(--acc);font-weight:700}
+.g{height:calc(var(--fs)*.55)}
+.h{font-size:max(14px,calc(var(--fs)*.36));color:var(--dim);letter-spacing:.25em;margin:.4em 0 .5em;display:flex;align-items:center;gap:.8em}
+.h:after{content:"";flex:1;border-top:1px solid var(--dim);opacity:.45}
+.n{font-size:max(13px,calc(var(--fs)*.4));color:var(--note);margin:0 0 .45em;line-height:1.4}
+body.nonotes .n{display:none}
+#eye{position:fixed;left:0;right:0;top:var(--eye);height:0;pointer-events:none;z-index:2}
+#eye:before,#eye:after{content:"";position:absolute;top:-10px;border:10px solid transparent}
+#eye:before{left:2px;border-left:14px solid var(--acc)}
+#eye:after{right:2px;border-right:14px solid var(--acc)}
+#top{position:fixed;left:0;right:0;top:0;z-index:5;background:var(--bar);padding:10px 14px calc(10px);padding-top:max(10px,env(safe-area-inset-top));display:none;font-size:15px;backdrop-filter:blur(8px)}
+body.paused #top{display:block}
+#top .t{font-weight:600;font-size:16px;margin-bottom:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#top .t span{font-weight:400;color:var(--dim);font-size:14px;margin-left:.6em}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;font-size:15px;color:var(--fg);background:var(--btn);border:0;border-radius:8px;padding:7px 12px;cursor:pointer;min-height:36px}
+button.go{background:var(--acc);color:#000;font-weight:700;padding:7px 18px}
+button.on{outline:2px solid var(--acc)}
+.grp{display:inline-flex;align-items:center;gap:4px}
+.grp em{font-style:normal;min-width:4.6em;text-align:center;font-size:14px}
+#keys{margin-top:8px;font-size:12px;color:var(--dim)}
+#keys .tc{display:none}
+@media (pointer:coarse){#keys .kb{display:none}#keys .tc{display:inline}}
+#hud{position:fixed;left:0;right:0;bottom:0;z-index:4;padding:8px 14px;padding-bottom:max(8px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums;background:linear-gradient(transparent,var(--bg) 60%)}
+body.running #hud{opacity:.55}
+#bar{flex:1;height:4px;background:var(--btn);border-radius:2px;overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:var(--acc)}
+#count{position:fixed;inset:0;z-index:6;display:none;align-items:center;justify-content:center;font-size:30vmin;font-weight:700;color:var(--acc);background:rgba(0,0,0,.35);pointer-events:none}
+#toast{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);z-index:7;background:var(--bar);color:var(--fg);padding:10px 16px;border-radius:10px;font-size:14px;max-width:86vw;display:none;text-align:center}
+#start{position:fixed;left:50%;bottom:56px;transform:translateX(-50%);z-index:3;background:var(--bar);color:var(--fg);padding:10px 18px;border-radius:999px;font-size:15px;white-space:nowrap;pointer-events:none}
+body:not(.idle) #start{display:none}
+</style>
+</head>
+<body class="paused idle">
+<div id="stage"><div id="flip"><div id="roll"></div></div></div>
+<div id="eye"></div>
+<div id="start">点屏幕或按空格开始 · 3 秒倒数</div>
+<div id="top">
+  <div class="t" id="ttl"></div>
+  <div class="row">
+    <button class="go" data-act="toggle" id="goBtn">▶ 开始</button>
+    <button data-act="restart">⟲ 从头</button>
+    <span class="grp"><button data-act="slower">−</button><em id="cpmv"></em><button data-act="faster">＋</button></span>
+    <span class="grp"><button data-act="smaller">A−</button><button data-act="bigger">A＋</button></span>
+    <button data-act="width" id="wBtn">行宽</button>
+    <button data-act="mirror" id="mBtn">镜像</button>
+    <button data-act="theme" id="thBtn">浅色</button>
+    <button data-act="notes" id="nBtn">画面提示</button>
+    <button data-act="full" id="fBtn">全屏</button>
+  </div>
+  <div id="keys"><span class="kb">空格 / 点屏幕：开始、暂停 · ↑↓ 或翻页笔：上一句、下一句 · ＋/−：速度 · 暂停时上下拖动调位置 · M 镜像 · F 全屏</span><span class="tc">点屏幕：开始、暂停 · 暂停时上下拖动调位置</span></div>
+</div>
+<div id="hud"><span id="el">0:00</span><span id="bar"><i id="barI"></i></span><span id="rem"></span></div>
+<div id="count"></div>
+<div id="toast"></div>
+<script id="data" type="application/json">/*__DATA__*/null</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("data").textContent);
+  var GAP_SEC = 0.6, KEY = "zy-prompter-v1", WIDTHS = [640, 820, 1040, 1600];
+  var narrow = Math.min(innerWidth, innerHeight) < 700;
+  var S = {fs: narrow ? 30 : 48, w: 820, cpm: D.cpm, light: false, mirror: false, notes: true};
+  try { var saved = JSON.parse(localStorage.getItem(KEY) || "{}"); for (var k in saved) S[k] = saved[k]; } catch (e) {}
+  if (D.cpmGiven) S.cpm = D.cpm;
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var roll = $("roll"), body = document.body;
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+  function chars(s) { return s.replace(/\*\*/g, "").replace(/\s/g, "").length; }
+
+  // 条目 → DOM；能念的行和空行（停顿）进时间线，单位是「字」
+  var segs = [], lines = [], gapU = GAP_SEC * D.cpm / 60, total = 0;
+  D.items.forEach(function (it) {
+    var el = document.createElement("div");
+    if (it.t === "l") {
+      el.className = "l";
+      el.innerHTML = esc(it.s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*\*/g, "");
+      var u = Math.max(1, chars(it.s));
+      var sg = {el: el, u0: total, u: u, line: lines.length};
+      segs.push(sg); lines.push(sg); total += u;
+    } else if (it.t === "g") {
+      el.className = "g";
+      segs.push({el: el, u0: total, u: gapU, line: -1}); total += gapU;
+    } else if (it.t === "h") {
+      el.className = "h"; el.textContent = it.s;
+    } else {
+      el.className = "n"; el.textContent = it.s;
+    }
+    roll.appendChild(el);
+  });
+  var lineChars = lines.reduce(function (a, s) { return a + s.u; }, 0);
+
+  var pos = 0, elapsed = 0, state = "idle", last = 0, curLine = -2, eyePx = 0, timers = [];
+
+  function layout() {
+    var cs = document.documentElement.style;
+    cs.setProperty("--fs", S.fs + "px");
+    cs.setProperty("--w", S.w + "px");
+    body.classList.toggle("light", !!S.light);
+    body.classList.toggle("mirror", !!S.mirror);
+    body.classList.toggle("nonotes", !S.notes);
+    document.querySelector('meta[name="theme-color"]').content = S.light ? "#fbfbf8" : "#000000";
+    segs.forEach(function (s) { s.y = s.el.offsetTop; s.h = s.el.offsetHeight; });
+    eyePx = $("eye").getBoundingClientRect().top;
+    $("cpmv").textContent = S.cpm + " 字/分";
+    $("mBtn").classList.toggle("on", !!S.mirror);
+    $("thBtn").textContent = S.light ? "深色" : "浅色";
+    $("nBtn").classList.toggle("on", !!S.notes);
+    $("ttl").innerHTML = esc(D.title) + "<span>" + lineChars + " 字 · 按现在的速度约 " + mmss(lineChars / S.cpm * 60) +
+      (D.target ? " · 目标 " + mmss(D.target) : "") + "</span>";
+    render(true);
+  }
+
+  function segAt(p) {
+    var lo = 0, hi = segs.length - 1;
+    while (lo < hi) { var mid = (lo + hi + 1) >> 1; if (segs[mid].u0 <= p) lo = mid; else hi = mid - 1; }
+    return lo;
+  }
+  function nextY(i) { return i + 1 < segs.length ? segs[i + 1].y : segs[i].y + segs[i].h; }
+  function yAt(p) {
+    if (!segs.length) return 0;
+    var i = segAt(p), s = segs[i], f = Math.min(1, Math.max(0, (p - s.u0) / s.u));
+    return s.y + f * (nextY(i) - s.y);
+  }
+  function posAtY(y) {
+    for (var i = 0; i < segs.length; i++) {
+      var a = segs[i].y, b = nextY(i);
+      if (y < b || i === segs.length - 1) {
+        var f = b > a ? (y - a) / (b - a) : 0;
+        return clamp(segs[i].u0 + Math.min(1, Math.max(0, f)) * segs[i].u);
+      }
+    }
+    return 0;
+  }
+  function clamp(p) { return Math.max(0, Math.min(total, p)); }
+  function mmss(sec) { sec = Math.max(0, Math.round(sec)); return Math.floor(sec / 60) + ":" + ("0" + sec % 60).slice(-2); }
+
+  function render(force) {
+    if (!segs.length) return;
+    // 念一句的过程中，这一句从箭头下沿慢慢上移到箭头上方，平均正对箭头
+    roll.style.transform = "translateY(" + (eyePx - yAt(pos)).toFixed(1) + "px)";
+    var i = segAt(pos), cl = segs[i].line;
+    for (var j = i; cl < 0 && j >= 0; j--) cl = segs[j].line;
+    if (cl !== curLine || force) {
+      curLine = cl;
+      lines.forEach(function (s, k) { s.el.className = "l" + (k < cl ? " past" : k === cl ? " cur" : ""); });
+    }
+    var left = (total - pos) / (S.cpm / 60);
+    $("el").textContent = mmss(elapsed);
+    $("barI").style.width = (total ? pos / total * 100 : 0) + "%";
+    $("rem").textContent = state === "done" ? "念完了 · 用时 " + mmss(elapsed) : "还剩约 " + mmss(left) + " · " + S.cpm + " 字/分";
+  }
+
+  function frame(ts) {
+    if (state === "run") {
+      var dt = last ? Math.min(0.25, (ts - last) / 1000) : 0;
+      pos = clamp(pos + dt * S.cpm / 60);
+      elapsed += dt;
+      if (pos >= total) setState("done");
+      render();
+    }
+    last = ts;
+    requestAnimationFrame(frame);
+  }
+
+  function setState(s) {
+    state = s;
+    body.classList.toggle("paused", s !== "run" && s !== "count");
+    body.classList.toggle("running", s === "run");
+    body.classList.toggle("idle", s === "idle");
+    $("goBtn").textContent = s === "done" ? "⟲ 再来一遍" : pos > 0.5 ? "▶ 继续" : "▶ 开始";
+    if (s === "run") { last = 0; wake(); }
+    render(true);
+  }
+
+  function countdown() {
+    var n = 3, c = $("count");
+    setState("count");
+    c.style.display = "flex"; c.textContent = n;
+    (function tick() {
+      timers.push(setTimeout(function () {
+        n -= 1;
+        if (state !== "count") return;
+        if (n > 0) { c.textContent = n; tick(); } else { c.style.display = "none"; setState("run"); }
+      }, 800));
+    })();
+  }
+  function cancelCount() { timers.forEach(clearTimeout); timers = []; $("count").style.display = "none"; }
+
+  function toggle() {
+    if (state === "run") return setState("pause");
+    if (state === "count") { cancelCount(); return setState(pos > 0.5 ? "pause" : "idle"); }
+    if (state === "done") { pos = 0; elapsed = 0; }
+    if (pos < 0.5) countdown(); else setState("run");
+  }
+  function restart() { cancelCount(); pos = 0; elapsed = 0; setState("idle"); }
+
+  function jump(dir) {
+    if (!lines.length) return;
+    var cur = lines[Math.max(0, curLine)];
+    if (dir > 0) {
+      var nx = lines.filter(function (s) { return s.u0 > pos + 0.01; })[0];
+      pos = nx ? nx.u0 : total;
+    } else {
+      var k = Math.max(0, curLine);
+      pos = (pos - cur.u0 > 1.5 || k === 0) ? cur.u0 : lines[k - 1].u0;
+    }
+    if (state === "done" && pos < total) setState("pause");
+    render();
+  }
+
+  function speed(d) { S.cpm = Math.max(60, Math.min(600, S.cpm + d)); save(); layout(); toast(S.cpm + " 字/分"); }
+  function font(d) { S.fs = Math.max(18, Math.min(140, S.fs + d)); save(); layout(); }
+
+  var toastT;
+  function toast(msg, ms) {
+    var t = $("toast"); t.textContent = msg; t.style.display = "block";
+    clearTimeout(toastT); toastT = setTimeout(function () { t.style.display = "none"; }, ms || 1200);
+  }
+
+  var lock = null, warned = false;
+  function wake() {
+    if ("wakeLock" in navigator && window.isSecureContext) {
+      navigator.wakeLock.request("screen").then(function (l) { lock = l; }).catch(function () {});
+    } else if (!warned && "ontouchstart" in window) {
+      warned = true;
+      toast("手机可能会自动锁屏：设置里把「自动锁定 / 息屏」调长一点", 4000);
+    }
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible" && state === "run") wake();
+    if (document.visibilityState === "hidden" && state === "run") setState("pause");
+  });
+
+  var acts = {
+    toggle: toggle, restart: restart,
+    slower: function () { speed(-10); }, faster: function () { speed(10); },
+    smaller: function () { font(-4); }, bigger: function () { font(4); },
+    width: function () { var i = WIDTHS.indexOf(S.w); S.w = WIDTHS[(i + 1) % WIDTHS.length]; save(); layout(); toast(S.w >= 1600 ? "行宽：满屏" : "行宽：" + S.w); },
+    mirror: function () { S.mirror = !S.mirror; save(); layout(); toast(S.mirror ? "镜像：开（提词器玻璃用）" : "镜像：关"); },
+    theme: function () { S.light = !S.light; save(); layout(); },
+    notes: function () { S.notes = !S.notes; save(); layout(); toast(S.notes ? "显示画面提示" : "隐藏画面提示"); },
+    full: function () {
+      var d = document.documentElement;
+      if (document.fullscreenElement) document.exitFullscreen();
+      else if (d.requestFullscreen) d.requestFullscreen().catch(function () {});
+      else if (d.webkitRequestFullscreen) d.webkitRequestFullscreen();
+    }
+  };
+  if (!document.documentElement.requestFullscreen && !document.documentElement.webkitRequestFullscreen) $("fBtn").style.display = "none";
+  $("top").addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (b && acts[b.dataset.act]) acts[b.dataset.act]();
+    e.stopPropagation();
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    var k = e.key, done = true;
+    if (k === " " || k === "Enter" || k === "k" || k === "b" || k === "." || k === "F5") toggle();
+    else if (k === "Escape") { if (state === "run" || state === "count") toggle(); else done = false; }
+    else if (k === "ArrowDown" || k === "PageDown" || k === "ArrowRight") jump(1);
+    else if (k === "ArrowUp" || k === "PageUp" || k === "ArrowLeft") jump(-1);
+    else if (k === "+" || k === "=") speed(10);
+    else if (k === "-" || k === "_") speed(-10);
+    else if (k === "]") font(4);
+    else if (k === "[") font(-4);
+    else if (k === "m" || k === "M") acts.mirror();
+    else if (k === "t" || k === "T") acts.theme();
+    else if (k === "h" || k === "H") acts.notes();
+    else if (k === "f" || k === "F") acts.full();
+    else if (k === "Home" || k === "r" || k === "R") restart();
+    else done = false;
+    if (done) e.preventDefault();
+  });
+
+  // 点屏幕 = 开始 / 暂停；暂停时拖动调位置
+  var drag = null, stage = $("stage");
+  stage.addEventListener("pointerdown", function (e) { drag = {y: e.clientY, p: pos, moved: false}; });
+  stage.addEventListener("pointermove", function (e) {
+    if (!drag) return;
+    var dy = e.clientY - drag.y;
+    if (Math.abs(dy) > 8) drag.moved = true;
+    if (drag.moved && state !== "run" && state !== "count") {
+      pos = posAtY(yAt(drag.p) - dy);
+      if (state === "done" && pos < total) setState("pause"); else if (state === "idle" && pos > 0.5) setState("pause");
+      render();
+    }
+  });
+  stage.addEventListener("pointerup", function () { if (drag && !drag.moved) toggle(); drag = null; });
+  stage.addEventListener("pointercancel", function () { drag = null; });
+  stage.addEventListener("wheel", function (e) {
+    e.preventDefault();
+    pos = posAtY(yAt(pos) + e.deltaY);
+    if (state === "idle" && pos > 0.5) setState("pause");
+    render();
+  }, {passive: false});
+  addEventListener("resize", layout);
+
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+  layout();
+  setState("idle");
+  requestAnimationFrame(frame);
+  window.__zy = {get pos() { return pos; }, get total() { return total; }, get state() { return state; }, get elapsed() { return elapsed; }, S: S, curLine: function () { return curLine; }};
+})();
+</script>
+</body>
+</html>

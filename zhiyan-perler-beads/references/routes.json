@@ -1,0 +1,6 @@
+[
+{"stage": "改图", "need": "先抠图、去背景、换颜色再出图纸", "say": ["抠图", "去背景", "换颜色"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、抠白底", "paid": "AI 改图"},
+{"stage": "壁纸", "need": "把像素画做成手机壁纸", "say": ["手机壁纸", "锁屏壁纸"], "skill": "hopkit-wallpaper", "key": "none"},
+{"stage": "印制", "need": "印到班服、文化衫上", "say": ["班服", "文化衫", "T恤印字"], "skill": "hopkit-tshirt", "key": "none"},
+{"stage": "分享", "need": "晒作品的小红书文案", "say": ["小红书文案", "晒图文案"], "skill": "hopkit-xhs-copy", "key": "none"}
+]

@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把拜访结果、客户情况做成绩效会或领导看的汇报 PPT", "say": ["汇报 PPT", "汇报PPT", "PPT", "汇报", "演示", "幻灯片", "成果汇报"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "录客户", "need": "把名片、微信截图、营业执照照片识别成客户档案", "say": ["名片", "拍照", "截图", "识别", "扫描", "照片转文字", "OCR"], "skill": "hopkit-card-scan", "key": "all", "paid": "AI 识别名片和截图，按量扣费，先报价"},
+{"stage": "写话术", "need": "把拜访记录润色成跟进话术、微信消息、邮件", "say": ["话术", "跟进消息", "微信话术", "邮件", "润色", "怎么说", "催一下"], "skill": "hopkit-sales-script", "key": "none", "free": "本机写跟进话术，不用 Key"}
+]

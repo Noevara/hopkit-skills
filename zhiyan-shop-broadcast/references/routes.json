@@ -1,0 +1,10 @@
+[
+{"stage": "声音", "need": "短视频、课件配音，出字幕", "say": ["配音", "口播", "字幕", "声音克隆", "旁白", "有声"], "skill": "hopkit-voiceover", "key": "all"},
+{"stage": "声音", "need": "背景音乐、配乐", "say": ["背景音乐", "配乐", "BGM", "纯音乐"], "skill": "hopkit-bgm", "key": "all"},
+{"stage": "店铺", "need": "价目表、团购文案、差评回复、满减算账", "say": ["价目表", "团购", "差评", "满减", "朋友圈文案", "毛利"], "skill": "hopkit-shop-kit", "key": "none"},
+{"stage": "店铺", "need": "活动海报、朋友圈宣传图", "say": ["海报", "宣传图", "活动海报", "开业海报", "朋友圈图"], "skill": "hopkit-social-poster", "key": "some", "free": "模板排版出海报", "paid": "AI 背景图"},
+{"stage": "店铺", "need": "节日海报、放假通知图", "say": ["节日海报", "放假通知", "节气", "春节海报"], "skill": "hopkit-festival-poster", "key": "none"},
+{"stage": "店铺", "need": "菜单设计", "say": ["菜单", "菜品", "餐牌"], "skill": "hopkit-menu-design", "key": "none"},
+{"stage": "店铺", "need": "商品详情页文案、卖点", "say": ["详情页", "卖点", "商品文案", "主图文案"], "skill": "hopkit-product-copy", "key": "none"},
+{"stage": "店铺", "need": "直播带货话术", "say": ["直播", "带货", "话术", "直播间"], "skill": "hopkit-live-script", "key": "none"}
+]

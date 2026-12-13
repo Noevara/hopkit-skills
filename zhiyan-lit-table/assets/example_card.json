@@ -1,0 +1,110 @@
+{
+  "编号": "P04",
+  "文件": "Biswas - mobile financial services.pdf",
+  "题录": {
+    "题名": "Effect of mobile financial services on financial behavior in developing economies-Evidence from India",
+    "作者": [
+      "Shreya Biswas"
+    ],
+    "年份": 2021,
+    "来源": "arXiv",
+    "卷": "",
+    "期": "",
+    "页码": "",
+    "DOI": "",
+    "arXiv": "2109.07077",
+    "类型": "预印本",
+    "题录来源": "arXiv",
+    "题录备注": ""
+  },
+  "分类层": "核心",
+  "分类理由": "直接研究移动金融服务对个人金融行为（投资、保险、正规借贷）的影响，并用工具变量处理内生性，和我的研究问题最接近。",
+  "研究问题": {
+    "概括": "在仍有大量人口未被金融覆盖的印度，使用移动金融服务（MFS）是否改变个人的金融行为。",
+    "原文": [
+      {
+        "页": 2,
+        "摘录": "The study examines the relationship between mobile financial services and individual financial behavior in India wherein a sizeable population is yet to be financially included."
+      }
+    ]
+  },
+  "方法": {
+    "概括": "结果变量都是 0/1，先用 probit；为处理内生性，再用 IV-2SLS（两阶段都是线性概率模型），工具变量是自报的技术使用能力和所在村镇受过高中以上教育的人数。",
+    "原文": [
+      {
+        "页": 6,
+        "摘录": "The study employs an instrumental variable approach to address the endogeneity."
+      },
+      {
+        "页": 6,
+        "摘录": "The two instruments considered for the analysis are self-reported ability to adapt to technology and the share of higher education in the town/ village."
+      },
+      {
+        "页": 7,
+        "摘录": "Next, Table 3 reports the IV-2SLS output wherein the linear probability model is estimated in both first and second stages (equations 1 and 2)."
+      }
+    ]
+  },
+  "数据与样本": {
+    "概括": "Kantar 的 Financial Inclusion Insights（FII）印度第六轮全国代表性调查，覆盖 48,027 名 15 岁及以上个人；结果变量为是否投资、是否有寿险、是否从正规机构借款。",
+    "原文": [
+      {
+        "页": 4,
+        "摘录": "Our analysis is based on the most recent sixth wave of FII program in India. The survey was conducted between September to December 2018, covering 48,027 individuals aged 15 years and above"
+      },
+      {
+        "页": 5,
+        "摘录": "The study considers three financial outcomes to reflect the investment, credit behavior and risk management practices of individuals."
+      }
+    ]
+  },
+  "核心结论": {
+    "概括": "使用 MFS 使投资概率提高 5.4 个百分点，寿险持有提高 7.2%，正规借贷提高 7.8%（借贷结果只含借过款的人，作者提示要谨慎解读）；这一关系在性别和年龄组之间基本一致。",
+    "原文": [
+      {
+        "页": 7,
+        "摘录": "Specifically, we find that using MFS increases the probability of investment by 5.4 percentage points (column 1)."
+      },
+      {
+        "页": 7,
+        "摘录": "Also, MFS improves insurance uptake and borrowing from formal financial institutions by 7.2% (column 3) and7.8%"
+      },
+      {
+        "页": 7,
+        "摘录": "The results of formal finance outcome need to be interpreted with caution as this pertains to only individuals who borrowed during the period and excludes non-borrowers from the analysis."
+      },
+      {
+        "页": 9,
+        "摘录": "The study finds that the use of mobile financial services improves the financial outcomes of individuals in the form of a higher likelihood of investment, borrowing from formal financial institutions, and having insurance and this relationship appears to be consistent across gender and age groups."
+      }
+    ]
+  },
+  "局限": {
+    "概括": "没有追踪数据，无法判断 MFS 可得性随时间改善的边际效应是否不同；没有考虑网速、费用、电力等供给侧因素。",
+    "原文": [
+      {
+        "页": 9,
+        "摘录": "In the absence of longitudinal data, the paper is unable to comment on whether overtime improvements in access to mobile financial services have a differential marginal effect on financial behavior."
+      },
+      {
+        "页": 9,
+        "摘录": "Secondly, accounting for other supply-side factors, including internet speed, cost, and access to electricity, remain another important dimension to identify the additional vulnerabilities and devise targeted policies for attaining the twin objectives of greater outreach of digital financial services and make financial inclusion pro-poor."
+      }
+    ]
+  },
+  "与我的关系": "和我的问题最接近：同样是移动金融、同样用工具变量。它看的是个人金融行为而不是创业，也没有单独看农村，这正好是我可以补的地方；它的两个工具变量可以拿来参考，但要论证在农村样本里是否依然成立。",
+  "证据": {
+    "设计": "因果识别",
+    "分析单位": "个人",
+    "地区": "印度",
+    "观点": [
+      {
+        "编号": "C1",
+        "方向": "支持",
+        "出处": "核心结论 1",
+        "说明": "IV-2SLS：投资概率提高 5.4 个百分点"
+      }
+    ]
+  },
+  "状态": "已填写"
+}

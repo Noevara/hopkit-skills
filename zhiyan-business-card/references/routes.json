@@ -1,0 +1,7 @@
+[
+{"stage": "标志", "need": "还没有标志，先设计一个", "say": ["Logo设计", "做个标志"], "skill": "hopkit-logo", "key": "none"},
+{"stage": "照片", "need": "名片上要放证件照、形象照", "say": ["证件照", "形象照"], "skill": "hopkit-portrait-photo", "key": "none"},
+{"stage": "邀请", "need": "做请柬、邀请函", "say": ["邀请函", "请柬"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "宣传", "need": "做开业、节日海报", "say": ["海报", "朋友圈海报"], "skill": "hopkit-festival-poster", "key": "none"},
+{"stage": "起名", "need": "公司、店铺还没定名字", "say": ["公司起名", "店名"], "skill": "hopkit-company-name", "key": "none"}
+]

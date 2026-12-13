@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "纸质真题、驾考错题截图识别成题库表", "say": ["真题照片", "错题截图", "拍照", "截图", "识别表格", "图片转表格", "扫描件", "题库图片", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别真题和错题截图"},
+{"stage": "整理表", "need": "题库表加公式、几个科目的记录合并成一张", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格合并", "汇总表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机加公式、做透视，不用 Key"},
+{"stage": "做汇报", "need": "备考计划、学习复盘做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "备考计划", "学习复盘", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

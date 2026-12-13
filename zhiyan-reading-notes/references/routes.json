@@ -1,0 +1,7 @@
+[
+{"stage": "写读后感", "need": "读完要交读后感、读书报告、心得体会", "say": ["读后感", "读书报告", "心得体会"], "skill": "hopkit-review-essay", "key": "none"},
+{"stage": "发小红书", "need": "读书笔记写成小红书文案、起标题", "say": ["小红书文案", "读书分享"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "做长图", "need": "整篇读书笔记做成长图、知识卡片", "say": ["长图", "知识卡片"], "skill": "hopkit-infographic", "key": "none"},
+{"stage": "画别的导图", "need": "不是读书笔记的思维导图、组织架构图、甘特图", "say": ["思维导图", "组织架构图", "甘特图"], "skill": "hopkit-org-chart", "key": "none"},
+{"stage": "做有声书", "need": "把书或文章读出来、配音", "say": ["有声书", "朗读"], "skill": "hopkit-audiobook", "key": "none"}
+]

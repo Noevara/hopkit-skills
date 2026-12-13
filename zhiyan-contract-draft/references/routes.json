@@ -1,0 +1,6 @@
+[
+{"stage": "打官司", "need": "对方到期不还钱、房东不退押金、被拖欠工资：算时效、列证据清单、出起诉状或仲裁申请书", "say": ["不还钱", "起诉", "退押金", "劳动仲裁"], "skill": "hopkit-legal-qa", "key": "none"},
+{"stage": "整理证据", "need": "把借条照片、转账截图、聊天记录合成一个 PDF、加页码", "say": ["合并PDF", "图片转PDF", "证据整理"], "skill": "hopkit-pdf-tools", "key": "none"},
+{"stage": "防骗", "need": "有人要先交「手续费」「保证金」才放款，查是不是网贷骗局", "say": ["是不是骗子", "网贷", "先交钱"], "skill": "hopkit-anti-fraud", "key": "none"},
+{"stage": "改文档", "need": "合同 Word 排版、改格式、打印", "say": ["Word 排版", "改格式"], "skill": "hopkit-office-assistant", "key": "none"}
+]

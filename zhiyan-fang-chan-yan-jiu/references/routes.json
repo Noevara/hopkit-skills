@@ -1,0 +1,6 @@
+[
+{"stage": "识别房源", "need": "房源表、看房记录是照片、截图或 PDF，要转成能算的表", "say": ["房源表照片", "房源截图", "看房记录", "PDF", "pdf", "识别表格", "图片转表格", "扫描件", "OCR", "转成表格"], "skill": "hopkit-table-scan", "key": "all", "paid": "AI 识别房源表、看房记录里的面积、总价、租金"},
+{"stage": "算月供", "need": "逐月还款计划、等额本金、提前还款、组合贷、公积金贷款", "say": ["还款计划", "等额本金", "提前还款", "组合贷", "公积金贷款", "LPR", "月供明细", "房贷计算器"], "skill": "hopkit-mortgage-calc", "key": "none", "free": "本机算逐月月供和提前还款对比，不用 Key"},
+{"stage": "整理表", "need": "多套房、多个城市的表合并对比，加公式做透视", "say": ["合并表格", "对比表", "Excel 公式", "公式", "透视表", "表格合并"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机合并房源表、写公式，不用 Key"},
+{"stage": "做汇报", "need": "测算结果做成给家人、合伙人看的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "买房方案", "汇报", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

@@ -1,0 +1,5 @@
+[
+{"stage": "识别报表", "need": "财报是照片、扫描件或 PDF，先转成能算的 Excel", "say": ["图片", "照片", "扫描件", "PDF", "截图", "拍照", "识别报表", "转成Excel", "扫描的财报"], "skill": "hopkit-table-scan", "key": "all", "paid": "识别图片、PDF 里的表格，转成 Excel"},
+{"stage": "做汇报", "need": "把体检结论和问题清单做成上会用的 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "上会", "幻灯片", "演示", "汇报材料"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "画图", "need": "把收入、利润、现金流、资产负债率画成趋势图", "say": ["画图", "趋势图", "柱状图", "折线图", "图表", "可视化", "财务图表"], "skill": "hopkit-data-figure", "key": "none", "free": "本机出图，直接吃本技能导出的表"}
+]

@@ -1,0 +1,6 @@
+[
+{"stage": "上色", "need": "黑白照片变成彩色", "say": ["上色", "黑白变彩色", "老照片上色"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 上色修复"},
+{"stage": "动起来", "need": "老照片做成怀旧视频", "say": ["动起来", "老照片视频", "怀旧视频"], "skill": "hopkit-old-photo-alive", "key": "none"},
+{"stage": "证件照", "need": "换底色、报名照片", "say": ["证件照", "换底色", "报名照片"], "skill": "hopkit-portrait-photo", "key": "none"},
+{"stage": "修图", "need": "去掉多余的人、换背景", "say": ["修图", "换背景", "去路人"], "skill": "hopkit-image-edit", "key": "some", "free": "本机裁切、调色、加字", "paid": "AI 改图"}
+]

@@ -1,0 +1,7 @@
+[
+{"stage": "签合同", "need": "购车合同、贷款合同逐条看有没有坑", "say": ["合同", "购车合同", "贷款合同", "协议"], "skill": "hopkit-contract-check", "key": "none"},
+{"stage": "维权", "need": "被乱收费、交车有问题，写投诉和维权信", "say": ["维权", "投诉", "退款", "12315", "乱收费"], "skill": "hopkit-rights-letter", "key": "none"},
+{"stage": "还贷", "need": "账单、贷款利息、提前还款对账", "say": ["账单", "提前还款", "信用卡分期"], "skill": "hopkit-bill-check", "key": "none"},
+{"stage": "防骗", "need": "二手车、低价车、代办上牌的骗局识别", "say": ["骗局", "被骗", "定金不退", "低价车"], "skill": "hopkit-anti-fraud", "key": "none"},
+{"stage": "出行", "need": "提车后自驾游路线", "say": ["自驾", "自驾游", "旅行"], "skill": "hopkit-travel-plan", "key": "none"}
+]

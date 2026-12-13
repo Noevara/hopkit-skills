@@ -1,0 +1,6 @@
+[
+{"stage": "单词", "need": "背单词计划、单词卡片", "say": ["背单词", "单词卡片"], "skill": "hopkit-vocab", "key": "none"},
+{"stage": "听力", "need": "听力材料、精听跟读", "say": ["听力", "精听", "跟读"], "skill": "hopkit-listening", "key": "some", "free": "听力试题纸、切句跟读", "paid": "原文念成听力音频"},
+{"stage": "英文邮件", "need": "写英文邮件", "say": ["英文邮件"], "skill": "hopkit-biz-email", "key": "none"},
+{"stage": "英文摘要", "need": "论文英文摘要", "say": ["英文摘要", "Abstract"], "skill": "hopkit-abstract-en", "key": "none"}
+]

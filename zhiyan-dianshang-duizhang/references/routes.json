@@ -1,0 +1,5 @@
+[
+{"stage": "识别表格", "need": "把结算截图、结算 PDF 认成能对账的表", "say": ["结算截图", "结算PDF", "结算 PDF", "截图识别", "PDF识别", "图片转表", "表格识别", "扫描件"], "skill": "hopkit-table-scan", "key": "all", "paid": "OCR 识别结算截图和 PDF，按量扣费"},
+{"stage": "做汇报", "need": "把对账差异和回款情况做成给老板、财务的汇报", "say": ["汇报PPT", "汇报 PPT", "PPT", "做汇报", "对账汇报", "月度经营会", "回款汇报"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "多张结算单合并、差异表加公式、做透视", "say": ["合并表格", "多表合并", "Excel 公式", "公式", "透视表", "透视", "汇总多张表"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机处理 Excel，不用 Key"}
+]

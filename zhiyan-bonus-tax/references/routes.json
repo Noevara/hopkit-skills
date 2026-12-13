@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把年终奖测算结果做成给管理层、HR 的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "演示", "说明会", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "做工资条图、临界点示意图、发群里的说明长图", "say": ["配图", "工资条", "说明图", "示意图", "长图", "插图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成工资条图、临界点示意图"},
+{"stage": "整理表", "need": "工资表里加个税公式、做多表合并、批量套算", "say": ["Excel 公式", "公式", "工资表", "透视表", "合并表格", "批量算"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机写公式、做透视"}
+]

@@ -1,0 +1,7 @@
+[
+{"stage": "降重", "need": "自己的新稿和旧稿、文献比，逐处说怎么加引号、补引用、重写", "say": ["降重", "论文降重", "标红怎么改", "重复率高"], "skill": "hopkit-paper-reduce", "key": "none"},
+{"stage": "AI 痕迹", "need": "查文章里像 AI 写的地方", "say": ["aigc", "ai率", "ai痕迹", "ai写的"], "skill": "hopkit-ai-trace", "key": "none"},
+{"stage": "引用", "need": "参考文献是不是真的、格式对不对", "say": ["参考文献", "文献真假", "引用格式"], "skill": "hopkit-ref-check", "key": "none"},
+{"stage": "评语", "need": "给学生写期末评语", "say": ["评语", "学生评语", "期末评语"], "skill": "hopkit-teacher-comment", "key": "none"},
+{"stage": "扫描件", "need": "扫描版 PDF、图片转成文字", "say": ["扫描件", "图片转文字", "pdf转word", "识别文字"], "skill": "hopkit-ocr-word", "key": "all"}
+]

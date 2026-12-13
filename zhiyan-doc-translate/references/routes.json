@@ -1,0 +1,8 @@
+[
+{"stage": "翻译", "need": "PDF 论文、外文文献翻译成中英对照", "say": ["PDF翻译", "论文翻译", "文献翻译"], "skill": "hopkit-paper-translate", "key": "all"},
+{"stage": "转换", "need": "PDF 转 Word 再翻译", "say": ["PDF转Word", "PDF翻译"], "skill": "hopkit-pdf-tools", "key": "none"},
+{"stage": "转换", "need": "扫描件、图片里的文字先转成 Word", "say": ["扫描件", "图片转文字", "OCR"], "skill": "hopkit-ocr-word", "key": "some"},
+{"stage": "论文", "need": "论文英文摘要的写法和核对", "say": ["英文摘要", "摘要翻译", "Abstract"], "skill": "hopkit-abstract-en", "key": "none"},
+{"stage": "校对", "need": "中文译稿查错别字、病句，出修订稿", "say": ["校对", "润色", "错别字"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "PPT", "need": "PPT 检查字体字号、溢出，一键统一字体", "say": ["PPT美化", "统一字体", "PPT排版"], "skill": "hopkit-ppt-maker", "key": "none"}
+]

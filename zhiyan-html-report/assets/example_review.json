@@ -1,0 +1,83 @@
+{
+  "kind": "文献综述",
+  "title": "反式钙钛矿电池界面钝化：本周精读的三篇文献",
+  "subtitle": "表面钝化与埋底界面两条路线的对照",
+  "author": "王雨萌",
+  "group": "反式钙钛矿太阳能电池界面钝化",
+  "date": "2026-09-29",
+  "summary": "本周精读 3 篇：Zhang 2025（表面钝化）、Liu 2024（SAM 空穴传输层）、Chen 2025（埋底界面应力）。三篇作用在不同界面，**不能混在一起排名**，后续对比表按「作用界面」分维度。Wang 2025 只读到第 3 节，没有放进来。",
+  "materials": "../weekly_work",
+  "sections": [
+    {
+      "type": "text",
+      "title": "为什么读这几篇",
+      "paragraphs": [
+        "batch 3 要确定 PEAI 表面钝化的浓度梯度，先读了 Zhang 2025；为了改进数据统计方式读了 Liu 2024；Chen 2025 是埋底界面方向，用来判断表面钝化和埋底改性能不能叠加。",
+        "三篇都只读了笔记里记下的部分，下面的结论以阅读笔记为准，引用前还要回到原文核对页码。"
+      ],
+      "source": ["阅读笔记/笔记-随手记.txt"]
+    },
+    {
+      "type": "literature",
+      "title": "逐篇精读",
+      "items": [
+        {
+          "title": "Ammonium halide surface passivation for stable perovskite solar cells",
+          "authors": "Zhang Y. 等", "year": "2025", "tag": "表面钝化",
+          "question": "表面缺陷（未配位 Pb、卤素空位）导致的非辐射复合与离子迁移，能否用卤化铵后处理同时抑制？",
+          "method": "PEAI 异丙醇溶液旋涂后处理（浓度梯度 1–5 mg/mL），XPS + PL/TRPL + 85 ℃ 老化追踪",
+          "findings": "2 mg/mL 处理组 PCE 从 **22.1%** 提至 **23.4%**，TRPL 寿命翻倍；过量（5 mg/mL）生成绝缘 2D 层反而拉低 FF",
+          "relation": "浓度窗口直接决定了 batch 3 的 1 / 2 / 3 mg/mL 分组；「过量反噬」要在对比表里单独一列",
+          "source": "阅读笔记/笔记-Zhang2025-钝化策略.md"
+        },
+        {
+          "title": "Self-assembled monolayer hole-transport layers with tunable interfacial dipoles",
+          "authors": "Liu H. 等", "year": "2024", "tag": "SAM / 埋底界面",
+          "question": "SAM 分子的锚定基团与偶极矩如何影响埋底界面的能级对齐与浸润性？",
+          "method": "三种膦酸类 SAM（MeO-2PACz / 2PACz / Br-2PACz）对比，UPS 测功函数 + 接触角 + 器件统计（每组 20 片）",
+          "findings": "功函数可调 0.4 eV；浸润性差的 SAM 导致成膜针孔，统计分布方差显著变大——均值好看不等于工艺稳",
+          "relation": "数据整理要看统计分布，不只看冠军器件；batch 3 对比图改成按组画箱线图",
+          "source": "阅读笔记/笔记-Liu2024-SAM自组装单分子层.md"
+        },
+        {
+          "title": "Buried interface strain and dark defects in inverted perovskite solar cells",
+          "authors": "Chen J. 等", "year": "2025", "tag": "埋底界面",
+          "question": "埋底界面（钙钛矿/HTL）的残留应力是否是暗态缺陷的主要来源？",
+          "method": "GIWAXS 深度剖析 + 剥离面 KPFM；引入应力释放层做对照",
+          "findings": "应力释放后 Voc 平均 **+18 mV**",
+          "limits": "该文对照组工艺与我们差异较大，结论迁移需谨慎",
+          "relation": "和 Zhang 2025 的表面钝化互补：一个治表面、一个治埋底",
+          "source": "阅读笔记/笔记-Chen2025-埋底界面.md"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "三篇对照（按作用界面）",
+      "columns": ["文献", "作用界面", "手段", "主要提升", "对我的启发"],
+      "rows": [
+        ["Zhang 2025", "钙钛矿上表面", "PEAI 后处理", "PCE 22.1% → 23.4%", "浓度窗口；过量拉低 FF"],
+        ["Liu 2024", "埋底界面（HTL）", "SAM 偶极调控", "功函数可调 0.4 eV", "看分布，不只看冠军器件"],
+        ["Chen 2025", "埋底界面", "应力释放层", "Voc 平均 +18 mV", "可与表面钝化叠加，待验证"]
+      ],
+      "source": ["阅读笔记/笔记-Zhang2025-钝化策略.md", "阅读笔记/笔记-Liu2024-SAM自组装单分子层.md", "阅读笔记/笔记-Chen2025-埋底界面.md"],
+      "points": ["三篇的对照组工艺不同，提升幅度不能直接横向比较"]
+    },
+    {
+      "type": "bullets",
+      "title": "还没读完 / 还没找到",
+      "points": [
+        {"text": "Wang 2025（2D/3D 异质结构）：读到第 3 节（结果部分），下周补完", "source": "阅读笔记/笔记-随手记.txt"},
+        {"text": "师兄提到的 buried interface 综述：PDF 还没找到，出处也还没确认", "source": "阅读笔记/笔记-随手记.txt"}
+      ]
+    },
+    {
+      "type": "next",
+      "title": "下一步",
+      "items": [
+        {"task": "读完 Wang 2025；找到 buried interface 综述", "when": "10/2", "output": "两份阅读笔记"},
+        {"task": "钝化策略对比表扩到至少 8 篇", "when": "10/3", "output": "Excel 对比表，含表面 / 埋底两个维度"}
+      ]
+    }
+  ]
+}

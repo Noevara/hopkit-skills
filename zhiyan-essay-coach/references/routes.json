@@ -1,0 +1,7 @@
+[
+{"stage": "家长", "need": "错题和试卷", "say": ["错题", "试卷", "数学", "同类题", "月考"], "skill": "hopkit-homework-review", "key": "some", "free": "错题本、薄弱点", "paid": "照片识别"},
+{"stage": "家长", "need": "0～6 岁育儿", "say": ["育儿", "幼儿", "绘本"], "skill": "hopkit-parenting", "key": "none"},
+{"stage": "家长", "need": "成人考试", "say": ["考研", "考公", "教资", "备考"], "skill": "hopkit-exam-prep", "key": "none"},
+{"stage": "老师", "need": "课件教案", "say": ["教案", "课件", "备课"], "skill": "hopkit-teaching", "key": "some", "free": "大纲和检查", "paid": "配图"},
+{"stage": "工具", "need": "照片、扫描件转文字", "say": ["照片", "拍照", "扫描", "手写"], "skill": "hopkit-ocr-word", "key": "all"}
+]

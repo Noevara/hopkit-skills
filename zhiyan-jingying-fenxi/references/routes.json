@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把经营分析报告做成月度经营会、季度复盘的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "经营会", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "报告里放增长趋势图、封面图、信息图", "say": ["配图", "趋势图", "封面图", "信息图", "插图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成配图和封面"},
+{"stage": "整理表", "need": "指标表里加公式、做透视、多表合并、口径对照", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "表格清洗", "指标表"], "skill": "hopkit-excel-formula", "key": "none"}
+]

@@ -1,0 +1,7 @@
+[
+{"stage": "设计", "need": "心理学实验的样本量（重复测量、混合设计，偏 η²）和实验数据分析", "say": ["重复测量", "混合设计", "被试内", "偏η²", "反应时", "心理学实验", "被试"], "skill": "hopkit-psych-exp", "key": "none"},
+{"stage": "分析", "need": "问卷数据分析（信效度、中介、调节）", "say": ["问卷", "量表", "信效度", "中介", "调节", "结构方程"], "skill": "hopkit-survey-stats", "key": "none"},
+{"stage": "写作", "need": "国自然申请书的研究方案", "say": ["国自然", "申请书", "基金", "青基", "面上"], "skill": "hopkit-grant-draft", "key": "none"},
+{"stage": "投稿", "need": "投稿前复算 p 值、核对统计结果", "say": ["p值", "复算", "统计自查", "核对结果", "审稿意见"], "skill": "hopkit-results-check", "key": "none"},
+{"stage": "作图", "need": "论文配图", "say": ["配图", "作图", "画图", "期刊图"], "skill": "hopkit-data-figure", "key": "none"}
+]

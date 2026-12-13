@@ -1,0 +1,10 @@
+[
+{"stage": "起草", "need": "从技术方案写专利交底书", "say": ["交底书", "专利交底书"], "skill": "hopkit-patent-disclosure", "key": "all"},
+{"stage": "查新", "need": "申请前查有没有人申请过", "say": ["专利查新", "新颖性检索"], "skill": "hopkit-patent-check", "key": "all"},
+{"stage": "查新", "need": "技术想法快速查一下撞没撞车", "say": ["技术想法", "撞车"], "skill": "hopkit-patent-idea", "key": "all"},
+{"stage": "答复", "need": "审查意见答复、修改权利要求", "say": ["审查意见", "OA 答复", "意见陈述书"], "skill": "hopkit-patent-oa", "key": "all"},
+{"stage": "侵权", "need": "产品上市前查会不会侵权", "say": ["FTO", "防侵权"], "skill": "hopkit-patent-fto", "key": "all"},
+{"stage": "无效", "need": "找证据无效别人的专利", "say": ["专利无效", "无效宣告"], "skill": "hopkit-patent-invalid", "key": "all"},
+{"stage": "软著", "need": "软件著作权申请材料", "say": ["软著", "软件著作权"], "skill": "hopkit-soft-copyright", "key": "none"},
+{"stage": "专利", "need": "其他专利问题", "say": ["专利", "专利申请"], "skill": "hopkit-patent-assistant", "key": "some"}
+]

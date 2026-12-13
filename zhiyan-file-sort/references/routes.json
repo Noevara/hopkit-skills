@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把整理报告做成给领导看的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "幻灯片", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "配图", "need": "整理前后对比图、分类占比图、封面图", "say": ["配图", "对比图", "占比图", "封面图", "信息图", "插图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成配图和封面"},
+{"stage": "整理表", "need": "文件索引做透视表、加公式、多表合并", "say": ["Excel 公式", "公式", "透视表", "透视", "合并表格", "索引表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none"}
+]

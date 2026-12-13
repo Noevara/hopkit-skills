@@ -1,0 +1,7 @@
+[
+{"stage": "统计检验", "need": "问卷、实验数据做 t 检验、方差分析、卡方、Logistic 回归（SPSS 口径）", "say": ["SPSS", "t检验", "方差分析", "卡方", "Logistic"], "skill": "hopkit-spss", "key": "none"},
+{"stage": "文献", "need": "写文献综述、整理参考文献", "say": ["文献综述", "综述", "参考文献"], "skill": "hopkit-lit-review", "key": "none"},
+{"stage": "合并研究", "need": "Meta 分析、森林图", "say": ["Meta分析", "荟萃分析", "森林图"], "skill": "hopkit-meta-analysis", "key": "none"},
+{"stage": "排版", "need": "把论文 Word 统一字体、行距、目录、三线表格式", "say": ["排版", "格式", "目录", "行距"], "skill": "hopkit-word-format", "key": "none"},
+{"stage": "论文", "need": "选题、写作、投稿的其他环节", "say": ["选题", "论文写作", "投稿"], "skill": "hopkit-academic-assistant", "key": "none"}
+]

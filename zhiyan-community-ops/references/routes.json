@@ -1,0 +1,8 @@
+[
+{"stage": "活动海报", "need": "群里发的活动海报、节日海报", "say": ["活动海报", "节日海报"], "skill": "hopkit-social-poster", "key": "none"},
+{"stage": "节日祝福", "need": "节日群发祝福语、贺卡", "say": ["祝福语", "群发祝福"], "skill": "hopkit-greetings", "key": "none"},
+{"stage": "引流资料", "need": "引流用的资料包、关键词自动回复", "say": ["引流资料", "关键词回复"], "skill": "hopkit-private-kit", "key": "none"},
+{"stage": "直播", "need": "社群直播的脚本和话术", "say": ["直播脚本", "直播话术"], "skill": "hopkit-live-script", "key": "none"},
+{"stage": "小红书", "need": "小红书笔记文案、违禁词", "say": ["小红书文案"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "线下活动", "need": "线下活动方案、流程、预算", "say": ["活动方案", "活动策划"], "skill": "hopkit-event-plan", "key": "none"}
+]

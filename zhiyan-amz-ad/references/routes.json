@@ -1,0 +1,5 @@
+[
+{"stage": "整理表", "need": "广告报表是 PDF 或截图，要转成能算的 Excel 或 CSV", "say": ["PDF", "截图", "报表识别", "OCR", "图片转表", "表格识别", "扫描件"], "skill": "hopkit-table-scan", "key": "all", "paid": "把 PDF、截图识别成能读的表"},
+{"stage": "做汇报", "need": "把广告诊断做成周会、月会或给老板汇报的 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "幻灯片", "周会", "月会", "演示"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "做图", "need": "广告 ACOS 趋势图、词级对比图、封面图、信息图", "say": ["配图", "趋势图", "对比图", "封面图", "信息图", "柱状图", "折线图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成趋势图、对比图和封面"}
+]

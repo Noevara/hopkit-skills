@@ -1,0 +1,13 @@
+GeoNames geographical database
+https://www.geonames.org/
+
+The data in scripts/data/cities.json for Hong Kong, Macau, Taiwan and cities
+outside mainland China (names, coordinates, time zones, population) is derived
+from the GeoNames "cities15000" dump, licensed under the Creative Commons
+Attribution 4.0 License: https://creativecommons.org/licenses/by/4.0/
+
+Changes: kept cities with population >= 150000 (plus capitals and smaller
+cities in a few regions), kept only Chinese-script alternate names, added
+simplified-Chinese forms converted from traditional names, and added a few
+common Chinese names (e.g. 奥克兰 for Auckland). The data is provided "as is"
+without warranty of any kind.

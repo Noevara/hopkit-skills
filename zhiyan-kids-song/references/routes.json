@@ -1,0 +1,6 @@
+[
+{"stage": "歌", "need": "配上曲子、做成歌", "say": ["配曲", "做成歌", "唱出来", "写歌"], "skill": "hopkit-song-writer", "key": "some", "free": "歌词模板、查押韵", "paid": "歌词做成歌"},
+{"stage": "故事", "need": "睡前故事", "say": ["睡前故事", "儿童故事"], "skill": "hopkit-short-story", "key": "none"},
+{"stage": "绘本", "need": "做成绘本", "say": ["绘本"], "skill": "hopkit-picture-book", "key": "none"},
+{"stage": "口算", "need": "口算题、计算练习", "say": ["口算", "计算题"], "skill": "hopkit-math-tutor", "key": "none"}
+]

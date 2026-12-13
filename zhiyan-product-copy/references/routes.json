@@ -1,0 +1,10 @@
+[
+{"stage": "种草", "need": "小红书种草笔记", "say": ["小红书文案", "种草文案"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "直播", "need": "直播脚本、带货话术", "say": ["直播脚本", "直播话术"], "skill": "hopkit-live-script", "key": "none"},
+{"stage": "视频", "need": "带货短视频脚本、分镜", "say": ["短视频脚本", "带货视频脚本"], "skill": "hopkit-video-script", "key": "none"},
+{"stage": "做图", "need": "商品图换背景、修图", "say": ["商品图", "换背景", "主图"], "skill": "hopkit-image-edit", "key": "some"},
+{"stage": "做图", "need": "活动海报、促销海报", "say": ["促销海报", "活动海报"], "skill": "hopkit-social-poster", "key": "some"},
+{"stage": "开店", "need": "小店的价目表、团购文案、差评回复", "say": ["团购文案", "差评回复", "价目表"], "skill": "hopkit-shop-kit", "key": "none"},
+{"stage": "发布", "need": "发布前查违禁词、隐私", "say": ["违禁词", "广告法"], "skill": "hopkit-publish-check", "key": "none"},
+{"stage": "改稿", "need": "查错别字、病句", "say": ["错别字", "病句"], "skill": "hopkit-polish-cn", "key": "none"}
+]

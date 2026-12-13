@@ -1,0 +1,7 @@
+[
+{"stage": "配音", "need": "解说词配成配音", "say": ["配音", "AI配音", "旁白"], "skill": "hopkit-voiceover", "key": "some", "paid": "配音、声音克隆"},
+{"stage": "合成", "need": "图片配上配音和字幕，合成竖屏视频", "say": ["合成视频", "图片做成视频", "图文转视频"], "skill": "hopkit-slides-video", "key": "some", "free": "分镜、合成", "paid": "配音、背景音乐、开场画面"},
+{"stage": "画面", "need": "没有素材，用 AI 生成几秒的画面", "say": ["AI视频", "生成画面", "空镜"], "skill": "hopkit-video-clip", "key": "all", "paid": "AI 视频片段"},
+{"stage": "短视频", "need": "普通短视频口播稿、分镜", "say": ["短视频脚本", "口播稿"], "skill": "hopkit-video-script", "key": "none"},
+{"stage": "写小说", "need": "自己写网文", "say": ["写小说", "网文"], "skill": "hopkit-novel-writer", "key": "none"}
+]

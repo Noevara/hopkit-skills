@@ -1,0 +1,7 @@
+[
+{"stage": "公众号", "need": "公众号文章、排版", "say": ["公众号", "推文"], "skill": "hopkit-gzh-writer", "key": "none"},
+{"stage": "小红书", "need": "小红书笔记、标题", "say": ["小红书", "种草"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "标题", "need": "文章标题、爆款标题", "say": ["起标题", "标题"], "skill": "hopkit-title-maker", "key": "none"},
+{"stage": "去AI味", "need": "去AI味、降AIGC", "say": ["去AI味", "AI味"], "skill": "hopkit-de-aigc", "key": "none"},
+{"stage": "改稿", "need": "错别字、病句、润色", "say": ["校对", "润色"], "skill": "hopkit-polish-cn", "key": "none"}
+]

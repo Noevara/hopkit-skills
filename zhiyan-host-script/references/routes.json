@@ -1,0 +1,9 @@
+[
+{"stage": "上台前", "need": "领导致辞、婚礼致辞、证婚词、答谢词", "say": ["致辞", "发言稿", "证婚词", "答谢词", "讲话稿"], "skill": "hopkit-speech-writer", "key": "none"},
+{"stage": "活动", "need": "活动方案、预算、物料、分工", "say": ["活动方案", "策划", "预算", "物料", "分工"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "活动", "need": "请柬、邀请函", "say": ["请柬", "邀请函", "邀请"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "上台前", "need": "大屏 PPT、节目背景", "say": ["PPT", "大屏", "幻灯片", "背景"], "skill": "hopkit-ppt-maker", "key": "none"},
+{"stage": "上台前", "need": "短视频口播稿、手机提词器", "say": ["口播", "提词器", "短视频"], "skill": "hopkit-talk-script", "key": "none"},
+{"stage": "写作", "need": "通知、邮件、公文等其他文字", "say": ["通知", "邮件", "公文"], "skill": "hopkit-writing-assistant", "key": "none"},
+{"stage": "配音", "need": "开场白、旁白配成语音", "say": ["配音", "旁白", "语音"], "skill": "hopkit-voiceover", "key": "some", "paid": "配音"}
+]

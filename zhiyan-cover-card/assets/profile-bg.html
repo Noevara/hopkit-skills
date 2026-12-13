@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+:root { /*THEME*/ }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body { font-family: var(--font); -webkit-font-smoothing: antialiased; letter-spacing: .5px; }
+.page { position: relative; overflow: hidden; background: var(--hero-bg); color: var(--hero-fg); margin-bottom: 20px; }
+.page.grid::before { content: ""; position: absolute; inset: 0; background-size: 28px 28px;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); }
+.bgimg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shade { position: absolute; inset: 0; background: var(--veil); opacity: .55; }
+.ring { position: absolute; border-radius: 50%; border: 2px solid var(--primary2); opacity: .35; }
+.safe { position: absolute; padding: 0 6px; display: flex; flex-direction: column; justify-content: center; z-index: 1; }
+.safe.c { align-items: center; text-align: center; }
+.main { font-weight: 900; line-height: 1.3; text-wrap: balance; width: 100%; letter-spacing: 1px; }
+.sub { margin-top: 10px; font-weight: 600; line-height: 1.5; color: var(--hero-fg2); width: 100%; }
+.bar { width: 40px; height: 4px; border-radius: 2px; background: var(--accent); margin-bottom: 12px; }
+.ailabel { position: absolute; right: 8px; bottom: 6px; font-size: 9px; padding: 2px 6px; border-radius: 4px; background: rgba(0,0,0,.4); color: #fff; z-index: 2; }
+/* 看遮挡：安全区外盖一层灰 */
+.mask { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
+.mask div { position: absolute; background: rgba(40,40,40,.55); }
+.mask .box { background: none; border: 2px dashed #FFD54A; }
+.mask .lab { background: none; color: #fff; font-size: 11px; font-weight: 700; text-shadow: 0 1px 2px rgba(0,0,0,.6); white-space: nowrap; }
+</style></head>
+<body><div id="root"></div>
+<script>window.ZY = /*DATA*/;</script>
+<script>
+window.__zyReady = (async () => {
+  await document.fonts.ready;
+  const D = window.ZY, root = document.getElementById("root"), warn = [], shots = [];
+  const h = (tag, cls, parent) => { const e = document.createElement(tag); if (cls) e.className = cls; if (parent) parent.appendChild(e); return e; };
+  const fit = (el, max, min, lines, what) => {
+    for (let f = max; f >= min; f -= 1) {
+      el.style.fontSize = f + "px";
+      const lh = parseFloat(getComputedStyle(el).lineHeight) || f * 1.3;
+      if (el.scrollHeight <= lh * lines + 2 && el.scrollWidth <= el.clientWidth + 1) return f;
+    }
+    warn.push(["⚠", `${what}太长：缩到 ${min} 号字还超过 ${lines} 行，请改短`]);
+    return min;
+  };
+  const rect = (el) => { const r = el.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }; };
+  for (const P of D.items) {
+    for (const guide of [false, true]) {
+      const pg = h("div", "page", root);
+      pg.style.width = P.w + "px"; pg.style.height = P.h + "px";
+      if (D.bg) { const im = h("img", "bgimg", pg); im.src = D.bg; h("div", "shade", pg); }
+      else {
+        if (D.grid) pg.classList.add("grid");
+        const r = h("div", "ring", pg), d = Math.max(P.w, P.h) * 0.55;
+        Object.assign(r.style, { width: d + "px", height: d + "px", right: -d * 0.35 + "px", bottom: -d * 0.45 + "px" });
+      }
+      const [x0, y0, x1, y1] = P.safe;
+      const sf = h("div", "safe" + (P.align === "center" ? " c" : ""), pg);
+      Object.assign(sf.style, { left: x0 * P.w + "px", top: y0 * P.h + "px", width: (x1 - x0) * P.w + "px", height: (y1 - y0) * P.h + "px" });
+      if (P.lines > 1) h("div", "bar", sf);
+      const m = h("div", "main", sf); m.textContent = D.text;
+      fit(m, P.font[0], P.font[1], P.lines, `${P.name}背景图的主文字`);
+      if (D.sub) { const s = h("div", "sub", sf); s.textContent = D.sub; fit(s, P.font[2], 9, 1, `${P.name}背景图的小字`); }
+      if (sf.scrollHeight > sf.clientHeight + 1) warn.push(["✗", `${P.name}背景图安全区放不下：主文字或小字改短`]);
+      if (D.bg && D.aiLabel) h("div", "ailabel", pg).textContent = "AI 生成配图";
+      if (guide) {
+        const mk = h("div", "mask", pg);
+        const S = { l: x0 * P.w, t: y0 * P.h, r: x1 * P.w, b: y1 * P.h };
+        [[0, 0, P.w, S.t], [0, S.b, P.w, P.h - S.b], [0, S.t, S.l, S.b - S.t], [S.r, S.t, P.w - S.r, S.b - S.t]].forEach(([x, y, w, hh]) => {
+          if (w <= 0 || hh <= 0) return;
+          Object.assign(h("div", "", mk).style, { left: x + "px", top: y + "px", width: w + "px", height: hh + "px" });
+        });
+        Object.assign(h("div", "box", mk).style, { left: S.l + "px", top: S.t + "px", width: S.r - S.l + "px", height: S.b - S.t + "px" });
+        const lb = h("div", "lab", mk); lb.textContent = P.guide;
+        Object.assign(lb.style, { left: "8px", bottom: "6px" });
+      }
+      shots.push({ file: guide ? P.out_guide : P.out, ...rect(pg) });
+    }
+  }
+  for (const im of document.images) {
+    try { await im.decode(); } catch { warn.push(["✗", `图片打不开：${decodeURI(im.src).replace(/^file:\/\/\/?/, "")}`]); }
+  }
+  return { shots, warn, height: document.documentElement.scrollHeight };
+})();
+</script></body></html>

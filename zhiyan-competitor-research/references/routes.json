@@ -1,0 +1,5 @@
+[
+{"stage": "做汇报", "need": "把竞品调研结论做成给老板、产品会、销售会的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "演示", "幻灯片", "产品会", "评审"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "画定位图", "need": "把价格 × 功能覆盖率画成四象限定位图、功能矩阵图", "say": ["定位图", "矩阵图", "四象限", "坐标图", "竞品图", "配图", "示意图", "长图"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成定位图、矩阵图"},
+{"stage": "识别资料", "need": "从官网截图、竞品手册、PDF 里把功能和价格抠成竞品信息表", "say": ["官网", "截图", "手册", "PDF", "扫描件", "识别", "OCR", "竞品资料"], "skill": "hopkit-table-scan", "key": "all", "paid": "AI 识别截图、PDF，抠成竞品信息表"}
+]

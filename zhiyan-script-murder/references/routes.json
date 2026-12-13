@@ -1,0 +1,7 @@
+[
+{"stage": "画角色", "need": "用 AI 画角色立绘、封面、场景图", "say": ["角色立绘", "剧本封面", "AI 画图"], "skill": "hopkit-imagegen", "key": "all"},
+{"stage": "查错字", "need": "角色本查错别字、病句", "say": ["错别字", "病句", "校对"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "办活动", "need": "剧本杀团建、聚会的流程、预算、物料", "say": ["活动方案", "团建", "物料"], "skill": "hopkit-event-plan", "key": "none"},
+{"stage": "发邀请", "need": "做聚会邀请函", "say": ["邀请函", "请柬"], "skill": "hopkit-invitation", "key": "none"},
+{"stage": "改短剧", "need": "故事改成短剧剧本", "say": ["短剧", "剧本"], "skill": "hopkit-short-drama", "key": "none"}
+]

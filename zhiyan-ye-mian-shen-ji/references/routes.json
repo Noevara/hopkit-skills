@@ -1,0 +1,5 @@
+[
+{"stage": "录入", "need": "线上页面截图、后台导出截图和 PDF 整理成页面清单表", "say": ["页面截图", "网页截图", "截图", "PDF", "导出表", "爬虫", "识别表格", "图片转表格", "扫描件", "OCR"], "skill": "hopkit-table-scan", "key": "all", "paid": "批量识别页面截图和导出文件"},
+{"stage": "整理表", "need": "按模板批量拼标题描述、几百个页面加公式、多张清单合并", "say": ["Excel 公式", "公式", "批量生成", "拼标题", "合并表格", "表格合并", "透视表", "表格清洗"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机拼公式、合并清单，不用 Key"},
+{"stage": "做汇报", "need": "审计结果、改稿前后对比做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "月报", "审计汇报", "改稿对比", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"}
+]

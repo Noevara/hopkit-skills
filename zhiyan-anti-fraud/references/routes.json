@@ -1,0 +1,8 @@
+[
+{"stage": "维权", "need": "维权信和投诉", "say": ["维权", "投诉", "退款", "12315"], "skill": "hopkit-rights-letter", "key": "none"},
+{"stage": "维权", "need": "合同检查", "say": ["合同", "协议"], "skill": "hopkit-contract-check", "key": "none"},
+{"stage": "资料", "need": "隐私检查", "say": ["隐私", "泄露", "打码"], "skill": "hopkit-privacy-check", "key": "none"},
+{"stage": "生活", "need": "账单和贷款", "say": ["账单", "月供", "贷款利息"], "skill": "hopkit-bill-check", "key": "none"},
+{"stage": "生活", "need": "看病前准备", "say": ["看病", "医院"], "skill": "hopkit-health-prep", "key": "none"},
+{"stage": "生活", "need": "情绪记录", "say": ["难受", "睡不着", "情绪"], "skill": "hopkit-mood-log", "key": "none"}
+]

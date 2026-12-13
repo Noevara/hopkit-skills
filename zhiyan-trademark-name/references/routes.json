@@ -1,0 +1,8 @@
+[
+{"stage": "公司起名", "need": "公司名称、店名、营业执照上的名字", "say": ["公司起名", "店铺起名", "核名"], "skill": "hopkit-company-name", "key": "none"},
+{"stage": "做 Logo", "need": "名字定了做 Logo、标志", "say": ["Logo设计", "标志设计"], "skill": "hopkit-logo", "key": "none"},
+{"stage": "看合同", "need": "商标转让、授权、加盟合同逐条看", "say": ["商标转让合同", "加盟合同"], "skill": "hopkit-contract-check", "key": "none"},
+{"stage": "法律问题", "need": "商标被抢注、被投诉侵权怎么办", "say": ["商标侵权", "商标被抢注"], "skill": "hopkit-legal-qa", "key": "none"},
+{"stage": "申请专利", "need": "技术、产品申请专利", "say": ["专利申请", "专利检索"], "skill": "hopkit-patent-assistant", "key": "none"},
+{"stage": "软件著作权", "need": "软件、APP 申请软件著作权", "say": ["软著", "软件著作权"], "skill": "hopkit-soft-copyright", "key": "none"}
+]

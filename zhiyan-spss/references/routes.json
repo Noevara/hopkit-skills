@@ -1,0 +1,8 @@
+[
+{"stage": "问卷", "need": "问卷数据：信度效度、因子分析、中介调节", "say": ["问卷", "量表", "信度", "效度", "因子分析", "中介", "调节", "CFA"], "skill": "hopkit-survey-stats", "key": "none"},
+{"stage": "实验", "need": "心理学实验数据、重复测量方差分析", "say": ["实验数据", "反应时", "重复测量", "混合设计", "被试", "E-Prime", "PsychoPy"], "skill": "hopkit-psych-exp", "key": "none"},
+{"stage": "设计", "need": "算样本量、检验效能", "say": ["样本量", "要多少人", "检验效能", "G*Power"], "skill": "hopkit-sample-size", "key": "none"},
+{"stage": "画图", "need": "画论文图（柱状图、折线图、箱线图）", "say": ["画图", "柱状图", "折线图", "箱线图", "作图"], "skill": "hopkit-data-figure", "key": "none"},
+{"stage": "核对", "need": "核对论文里的统计结果写得对不对", "say": ["核对结果", "p值对不对", "统计报告", "检查结果"], "skill": "hopkit-results-check", "key": "none"},
+{"stage": "合并文献", "need": "Meta 分析", "say": ["Meta分析", "荟萃分析", "森林图"], "skill": "hopkit-meta-analysis", "key": "none"}
+]

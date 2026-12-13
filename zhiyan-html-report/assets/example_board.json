@@ -1,0 +1,71 @@
+{
+  "kind": "项目看板",
+  "title": "batch 3 · PEAI 表面钝化项目看板",
+  "subtitle": "截至 9/29 的任务、里程碑与数据",
+  "author": "王雨萌",
+  "group": "反式钙钛矿太阳能电池界面钝化",
+  "date": "2026-09-29",
+  "summary": "batch 3 的 24 片器件已全部测完；第三章方法部分还差 3.4 节；文献对比表还没开始。",
+  "materials": "../weekly_work",
+  "sections": [
+    {
+      "type": "metrics",
+      "title": "当前数字",
+      "items": [
+        {"value": "24", "unit": "片", "label": "batch 3 器件已测", "note": "2 片按记录剔除统计", "source": "数据/batch3_results.csv"},
+        {"value": "22.99", "unit": "%", "label": "PEAI-2mg 组平均 PCE", "note": "n = 5", "source": "计算记录.md"},
+        {"value": "3", "unit": "篇", "label": "本周精读文献", "note": "对比表目标至少 8 篇", "source": ["阅读笔记/笔记-Zhang2025-钝化策略.md", "阅读笔记/笔记-Liu2024-SAM自组装单分子层.md", "阅读笔记/笔记-Chen2025-埋底界面.md"]}
+      ]
+    },
+    {
+      "type": "kanban",
+      "title": "任务看板",
+      "cards": [
+        {"title": "钝化策略文献对比表（至少 8 篇）", "status": "待办", "due": "10/3", "output": "Excel 对比表", "source": "上周汇报.docx",
+         "note": "上周计划里的，本周没有开始"},
+        {"title": "读完 Wang 2025（2D/3D 异质结构）", "status": "待办", "due": "10/2", "source": "阅读笔记/笔记-随手记.txt"},
+        {"title": "第三章方法部分（3.2–3.4）", "status": "进行中", "due": "10/1", "output": "发师兄", "source": "论文草稿/chapter3_draft.docx",
+         "note": "3.2、3.3 已写完；3.4 GIWAXS 参数要翻 batch 2 记录本"},
+        {"title": "batch 3 对比图改成箱线图", "status": "进行中", "due": "9/30", "source": ["数据/fig_对比图_v2.png", "阅读笔记/笔记-随手记.txt"],
+         "note": "v2 只画了 3 组，3 mg 组还没加"},
+        {"title": "batch 3 器件制备与 J–V 测试", "status": "完成", "output": "24 片数据", "source": "数据/batch3_results.csv"}
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "里程碑",
+      "items": [
+        {"date": "9/22", "title": "组会定下 PEAI 浓度 1 / 2 / 3 mg/mL", "status": "完成", "source": "阅读笔记/笔记-随手记.txt"},
+        {"date": "9/24", "title": "手套箱水氧超标，当天 2 片剔除统计", "note": "B3-08、B3-14", "source": "数据/batch3_results.csv"},
+        {"date": "9/28", "title": "batch 3 全部测完", "status": "完成", "source": "数据/batch3_results.csv"},
+        {"date": "10/1", "title": "第三章方法部分发师兄", "status": "进行中", "source": "论文草稿/chapter3_draft.docx"},
+        {"date": "10/3", "title": "文献对比表完成", "status": "未开始", "source": "上周汇报.docx"}
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "batch 3 逐片：Voc 与 PCE",
+      "key": "Voc 高的器件 PCE 也高，两者大致同向",
+      "chart": {"data": "数据/batch3_results.csv", "type": "scatter", "x": "Voc(V)", "y": "PCE(%)",
+                "x_title": "Voc (V)", "y_title": "PCE (%)"},
+      "notes": ["散点没有按组区分颜色，只用来看整体趋势"]
+    },
+    {
+      "type": "image",
+      "title": "对比图 v2（半成品）",
+      "image": "数据/fig_对比图_v2.png",
+      "caption": "半成品：只画了对照、PEAI-1mg、PEAI-2mg 三组，3 mg 组还没加；纵轴缺单位（应为 PCE (%)）",
+      "points": ["下周补上 3 mg 组，改成四组箱线图"]
+    },
+    {
+      "type": "issues",
+      "title": "卡点",
+      "items": [
+        {"problem": "手套箱水氧两周内两次超标（9/18、9/24）", "tried": "受影响器件已标出并剔除", "ask": "是否需要报修或错开时段制备",
+         "source": ["阅读笔记/笔记-随手记.txt", "上周汇报.docx"]},
+        {"problem": "3.4 节 GIWAXS 参数缺失", "tried": "准备翻 batch 2 的实验记录本", "ask": "参数描述按哪篇论文的详细程度对标",
+         "source": "论文草稿/chapter3_draft.docx"}
+      ]
+    }
+  ]
+}

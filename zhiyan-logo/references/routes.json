@@ -1,0 +1,8 @@
+[
+{"stage": "做图", "need": "图形 Logo 要 AI 画、改图、抠图", "say": ["画图标", "AI 画 Logo", "抠图", "改图"], "skill": "hopkit-image-edit", "key": "some", "free": "裁剪、改尺寸、加字", "paid": "AI 改图"},
+{"stage": "起名", "need": "还没想好店名、公司名", "say": ["起名", "店名", "公司名字"], "skill": "hopkit-company-name", "key": "none"},
+{"stage": "做图", "need": "Logo 印到班服、文化衫上", "say": ["班服", "文化衫", "T恤印字"], "skill": "hopkit-tshirt", "key": "none"},
+{"stage": "做图", "need": "菜单、价目表", "say": ["菜单", "价目表"], "skill": "hopkit-menu-design", "key": "none"},
+{"stage": "做图", "need": "节日海报带上 Logo", "say": ["海报", "节日海报"], "skill": "hopkit-festival-poster", "key": "none"},
+{"stage": "做图", "need": "Logo 加到 PDF 水印", "say": ["水印", "PDF"], "skill": "hopkit-pdf-tools", "key": "none"}
+]

@@ -1,0 +1,5 @@
+[
+{"stage": "照片", "need": "证件照、形象照", "say": ["证件照", "形象照"], "skill": "hopkit-portrait-photo", "key": "none"},
+{"stage": "婚礼", "need": "婚礼筹备", "say": ["婚礼"], "skill": "hopkit-wedding", "key": "none"},
+{"stage": "健身", "need": "减肥、健身计划", "say": ["减肥", "健身"], "skill": "hopkit-fitness", "key": "none"}
+]

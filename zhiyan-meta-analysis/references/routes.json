@@ -1,0 +1,9 @@
+[
+{"stage": "找文献", "need": "把纳入的文献整理成表（作者、年份、样本、结局）", "say": ["文献表", "提取表", "整理文献", "文献整理", "pdf"], "skill": "hopkit-lit-table", "key": "none"},
+{"stage": "找文献", "need": "核对参考文献是不是真的", "say": ["参考文献", "引用核验", "文献真假"], "skill": "hopkit-ref-check", "key": "none"},
+{"stage": "设计", "need": "算样本量、统计功效", "say": ["样本量", "功效分析", "GPower", "检验效能"], "skill": "hopkit-sample-size", "key": "none"},
+{"stage": "写作", "need": "写综述正文", "say": ["综述", "文献综述", "写综述"], "skill": "hopkit-lit-review", "key": "some"},
+{"stage": "写作", "need": "英文论文润色", "say": ["润色", "英文润色", "改英文"], "skill": "hopkit-paper-polish", "key": "all"},
+{"stage": "投稿", "need": "投稿前复算 p 值、核对统计结果", "say": ["p值", "复算", "统计自查", "核对结果"], "skill": "hopkit-results-check", "key": "none"},
+{"stage": "投稿", "need": "选期刊", "say": ["选期刊", "投哪个期刊", "影响因子"], "skill": "hopkit-journal-select", "key": "none"}
+]

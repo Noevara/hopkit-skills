@@ -1,0 +1,11 @@
+[
+{"stage": "长篇", "need": "从大纲开始写一整本书、分章节写", "say": ["写小说", "写一本书", "章节大纲"], "skill": "hopkit-book-writer", "key": "none"},
+{"stage": "构思", "need": "情节卡住了，想故事、找灵感", "say": ["写不下去了", "故事灵感"], "skill": "hopkit-story-mine", "key": "some"},
+{"stage": "文风", "need": "照自己以前的文风写", "say": ["模仿我的文风", "照我的风格写"], "skill": "hopkit-style-writer", "key": "some"},
+{"stage": "润色", "need": "去掉 AI 味", "say": ["去 AI 味", "降 AIGC"], "skill": "hopkit-de-aigc", "key": "none"},
+{"stage": "润色", "need": "错别字、病句", "say": ["改错别字", "改病句"], "skill": "hopkit-polish-cn", "key": "none"},
+{"stage": "作文", "need": "学生作文批改、按评分标准打分", "say": ["作文批改", "作文怎么写"], "skill": "hopkit-essay-coach", "key": "none"},
+{"stage": "写作", "need": "其他文章、文案的写作和改稿", "say": ["帮我写", "改稿"], "skill": "hopkit-writing-assistant", "key": "none"},
+{"stage": "发布", "need": "扩写好的文章发公众号", "say": ["发公众号", "公众号排版"], "skill": "hopkit-gzh-writer", "key": "none"},
+{"stage": "改编", "need": "小说改成短剧剧本、拍成短剧", "say": ["改成短剧", "短剧剧本"], "skill": "hopkit-short-drama", "key": "all"}
+]

@@ -1,0 +1,2 @@
+# 天文计算用的 astronomy-engine 已内置在 vendor/；tzdata 给 Windows 提供历史时区和夏令时规则
+tzdata>=2024.1

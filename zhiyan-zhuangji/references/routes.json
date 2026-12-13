@@ -1,0 +1,5 @@
+[
+{"stage": "做图", "need": "把配置单做成一图流海报，发朋友圈、装机群、小红书", "say": ["海报", "一图流", "配图", "长图", "封面图", "发朋友圈"], "skill": "hopkit-imagegen", "key": "all", "paid": "AI 生成配置单海报"},
+{"stage": "做汇报", "need": "把三档配置对比做成汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "汇报", "幻灯片", "演示", "配置对比"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "整理表", "need": "预算表和价格表加公式、算总价和差价", "say": ["Excel 公式", "公式", "价格表", "预算表", "总价", "差价", "对比表"], "skill": "hopkit-excel-formula", "key": "none", "free": "本机算公式，不用 Key"}
+]

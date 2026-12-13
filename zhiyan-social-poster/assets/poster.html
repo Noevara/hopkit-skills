@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+:root { /*THEME*/ }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body { font-family: var(--font); color: var(--ink); -webkit-font-smoothing: antialiased; letter-spacing: .3px; }
+.page { position: relative; overflow: hidden; background: var(--hero-bg); color: var(--hero-fg); display: flex; flex-direction: column; }
+.page > * { position: relative; z-index: 1; }
+.page > .bgimg, .page > .shade, .page > .ring { position: absolute; z-index: 0; }
+.bgimg { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shade { inset: 0; background: linear-gradient(180deg, var(--veil) 0%, var(--veil) 55%, var(--veil0) 100%); }
+.sz-h .shade { background: linear-gradient(90deg, var(--veil) 0%, var(--veil) 50%, var(--veil0) 85%); }
+.grid::before { content: ""; position: absolute; inset: 0; background-size: 28px 28px; z-index: 0;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); }
+.ring { border-radius: 50%; border: 2px solid var(--primary2); opacity: .3; width: 360px; height: 360px; right: -150px; top: -150px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 30px; flex: none; }
+.pill { display: inline-block; font-weight: 800; font-size: 15px; line-height: 1; padding: 8px 14px; border-radius: 999px; background: var(--pill-bg); color: var(--pill-fg); white-space: nowrap; }
+.brand { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; white-space: nowrap; color: var(--hero-fg2); }
+.avatar { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; flex: none; }
+.dot { width: 14px; height: 14px; border-radius: 4px; flex: none; background: linear-gradient(135deg, var(--primary), var(--primary2)); }
+.main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.title { font-weight: 900; line-height: 1.22; letter-spacing: 1px; text-wrap: balance; width: 100%; }
+.title .hl { color: var(--accent); }
+.light .title .hl { background: linear-gradient(transparent 62%, var(--mark) 62%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.sub { margin-top: 14px; line-height: 1.55; color: var(--hero-fg2); font-weight: 600; }
+.rows { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+.row { display: flex; align-items: center; gap: 12px; background: #fff; color: var(--ink); border-radius: 12px; padding: 10px 16px; border: 1px solid var(--line); }
+.hasbg .row, .hasbg .info { background: rgba(255,255,255,.93); border-color: transparent; }
+.hasbg .foot, .hasbg .aside { background: rgba(255,255,255,.93); color: var(--ink); border-radius: 16px; padding: 12px 16px; margin-top: 14px; }
+.hasbg .aside { margin-top: 0; padding: 18px; align-self: center; }
+.hasbg .foot .note, .hasbg .aside .note, .hasbg .aside .was { color: var(--ink2); }
+.hasbg .qr { border-color: var(--line); }
+.num { flex: none; width: 28px; height: 28px; border-radius: 8px; background: var(--soft); color: var(--primary); font-weight: 900; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+.txt { font-weight: 700; white-space: nowrap; overflow: hidden; flex: 1; min-width: 0; font-size: 19px; }
+.info { margin-top: 20px; background: #fff; color: var(--ink); border-radius: 14px; border: 1px solid var(--line); padding: 6px 18px; }
+.kv { display: flex; gap: 14px; align-items: baseline; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 18px; line-height: 1.45; }
+.kv:last-child { border-bottom: 0; }
+.kv .k { flex: none; width: 3.2em; color: var(--primary); font-weight: 800; }
+.kv .v { font-weight: 700; min-width: 0; }
+.kv .ph { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; vertical-align: middle; margin-right: 8px; }
+.price { margin-top: 18px; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.price .now { font-size: 40px; font-weight: 900; color: var(--accent); line-height: 1; }
+.price .was { font-size: 18px; color: var(--hero-fg2); text-decoration: line-through; }
+.price .seats { font-size: 15px; font-weight: 800; padding: 6px 12px; border-radius: 999px; border: 2px solid var(--accent); color: var(--accent); }
+.foot { flex: none; display: flex; align-items: center; gap: 16px; padding-top: 16px; }
+.qr { flex: none; background: #fff; padding: 8px; border-radius: 12px; border: 1px solid var(--line); }
+.qr img { display: block; width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
+.cta { font-size: 22px; font-weight: 900; line-height: 1.3; }
+.note { margin-top: 6px; font-size: 13px; line-height: 1.5; color: var(--hero-fg2); }
+.ailabel { position: absolute; right: 10px; bottom: 8px; font-size: 11px; line-height: 1; padding: 4px 8px; border-radius: 6px; background: rgba(0,0,0,.45); color: #fff; z-index: 3; }
+.photo { object-fit: cover; display: block; }
+.bare .main { justify-content: center; padding-bottom: 6%; }
+.bare .title { margin-top: 0 !important; }
+
+/* 9:16 竖版 540×960 */
+.sz-v { width: 540px; height: 960px; padding: 44px 40px 34px; }
+.sz-v .title { margin-top: 56px; }
+.sz-v .qr { width: 132px; height: 132px; }
+.sz-v.cover .photo { margin-top: auto; width: 100%; height: 400px; border-radius: 20px; }
+/* 3:4 540×720 */
+.sz-p { width: 540px; height: 720px; padding: 40px 38px 30px; }
+.sz-p .title { margin-top: 40px; }
+.sz-p.cover .photo { margin-top: auto; width: 100%; height: 280px; border-radius: 18px; }
+/* 1:1 540×540 */
+.sz-s { width: 540px; height: 540px; padding: 34px 36px 28px; }
+.sz-s .title { margin-top: 26px; }
+.sz-s .qr { width: 104px; height: 104px; }
+.sz-s .info { margin-top: 14px; padding: 2px 14px; }
+.sz-s .kv { font-size: 16px; padding: 6px 0; }
+.sz-s .price .now { font-size: 32px; }
+.sz-s.cover .photo { position: absolute; right: 30px; bottom: 30px; width: 170px; height: 170px; border-radius: 50%; border: 5px solid #fff; z-index: 2; }
+/* 16:9 960×540 */
+.sz-h { width: 960px; height: 540px; padding: 40px 48px 34px; flex-direction: row; gap: 40px; }
+.sz-h .left { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sz-h .title { margin-top: 22px; }
+.sz-h .rows { margin-top: 14px; gap: 8px; }
+.sz-h .row { padding: 6px 14px; }
+.sz-h .txt { font-size: 17px; }
+.sz-h .info { margin-top: 14px; padding: 2px 16px; }
+.sz-h .kv { font-size: 16px; padding: 6px 0; }
+.sz-h .aside .price { margin-top: 0; justify-content: center; }
+.sz-h .aside { flex: none; width: 300px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; text-align: center; }
+.sz-h .qr { width: 190px; height: 190px; }
+.sz-h .photo { width: 300px; height: 100%; border-radius: 20px; }
+.sz-h.cover .aside { width: 360px; }
+.sz-h.cover .photo { width: 360px; }
+</style></head>
+<body><div id="root"></div>
+<script>window.ZY = /*DATA*/;</script>
+<script>
+window.__zyReady = (async () => {
+  await document.fonts.ready;
+  const D = window.ZY, P = D.poster, root = document.getElementById("root"), warn = [], shots = [];
+  const h = (tag, cls, parent) => { const e = document.createElement(tag); if (cls) e.className = cls; if (parent) parent.appendChild(e); return e; };
+  const titleText = (el, s, hl) => {
+    String(s).replace(/(?<=[A-Za-z0-9%+.]) (?=[^\s|｜])|(?<=[^\s|｜]) (?=[A-Za-z0-9])/g, " ").split(/\s*[|｜]\s*/).forEach((seg, k) => {
+      if (k) h("br", "", el);
+      const i = hl ? seg.indexOf(hl.replace(/ /g, "\u00a0")) : -1;
+      if (i < 0) { el.append(seg); return; }
+      el.append(seg.slice(0, i)); h("span", "hl", el).textContent = seg.substr(i, hl.length); el.append(seg.slice(i + hl.length));
+    });
+  };
+  const fits = (el, lines) => {
+    const lh = parseFloat(getComputedStyle(el).lineHeight) || parseFloat(el.style.fontSize) * 1.25;
+    return el.scrollHeight < lh * (lines + 0.5) && el.scrollWidth <= el.clientWidth + 1;
+  };
+  const fit = (el, max, min, lines, what) => {
+    for (let f = max; f >= min; f -= 1) { el.style.fontSize = f + "px"; if (fits(el, lines)) return true; }
+    warn.push(["⚠", `${D.label}：${what}太长，缩到 ${min} 号字还超过 ${lines} 行，请改短`]);
+    return false;
+  };
+  const brand = (parent) => {
+    const b = h("div", "brand", parent);
+    if (!D.account && !D.avatar) return b;
+    if (D.avatar) { const a = h("img", "avatar", b); a.src = D.avatar; } else h("span", "dot", b);
+    h("span", "", b).textContent = D.account || "";
+    return b;
+  };
+  const over = (el) => el.scrollHeight > el.clientHeight + 1;
+
+  const S = D.size, cover = P.kind === "视频封面";
+  const pg = h("div", `page sz-${S} ${cover ? "cover" : ""} ${D.light && !P.bg ? "light" : ""}`, root);
+  if (P.bg) { const im = h("img", "bgimg", pg); im.src = P.bg; h("div", "shade", pg); pg.classList.add("hasbg"); }
+  else { if (D.grid) pg.classList.add("grid"); h("div", "ring", pg); }
+  const host = S === "h" ? h("div", "left", pg) : pg;
+  const top = h("div", "top", host);
+  if (P.tag) h("div", "pill", top).textContent = P.tag; else h("span", "", top);
+  brand(top);
+  const main = h("div", "main", host);
+  const title = h("div", "title", main); titleText(title, P.title, P.hl);
+  const kv = cover ? [] : [["时间", P.time], ["地点", P.place], ["主讲", P.speaker]].filter(([, v]) => v);
+  const qrOn = !cover && P.qr && S !== "p";
+  const bare = !cover && !kv.length && !P.price && !P.seats && !qrOn;
+  if (bare) pg.classList.add("bare");
+  const big = cover || bare;
+  const TS = { v: [big ? 72 : 60, 34, 4], p: [big ? 64 : 52, 30, 4], s: [big ? 56 : 44, 26, 3], h: [big ? 68 : 52, 30, 3] }[S];
+  let sub = null;
+  if (P.sub) { sub = h("div", "sub", main); sub.textContent = P.sub; }
+  const showInfo = !cover;
+  let priceEl = null;
+  let L = null;
+  if (P.points.length && (S !== "s" || bare)) {
+    L = h("div", "rows", main);
+    P.points.slice(0, S === "v" ? 4 : 3).forEach((p, i) => {
+      const r = h("div", "row", L); h("div", "num", r).textContent = i + 1;
+      const tx = h("div", "txt", r); tx.textContent = p; fit(tx, S === "h" ? 17 : 19, 14, 1, `要点「${p}」`);
+    });
+  }
+  if (showInfo) {
+    if (kv.length) {
+      const box = h("div", "info", main);
+      for (const [k, v] of kv) {
+        const r = h("div", "kv", box); h("span", "k", r).textContent = k; const vv = h("span", "v", r);
+        if (k === "主讲" && P.photo) { const im = h("img", "ph", vv); im.src = P.photo; }
+        vv.append(v);
+      }
+    }
+    if (P.price || P.seats) {
+      const pr = h("div", "price", S === "h" ? null : main);
+      priceEl = pr;
+      if (P.price) h("span", "now", pr).textContent = P.price;
+      if (P.price && P.orig) h("span", "was", pr).textContent = P.orig;
+      if (P.seats) h("span", "seats", pr).textContent = P.seats;
+    }
+  }
+  if (cover && P.photo && S !== "h") { const im = h("img", "photo", S === "s" ? pg : main); im.src = P.photo; }
+
+  // 行动和二维码：视频封面不放；小红书（3:4）不放二维码
+  const cta = cover ? "" : (S === "p" && P.qr && /扫码|二维码|长按|识别/.test(P.cta || "") ? "" : P.cta);
+  let aside = null;
+  if (S === "h") {
+    aside = h("div", "aside", pg);
+    if (cover && P.photo) { const im = h("img", "photo", aside); im.src = P.photo; }
+    if (priceEl) aside.appendChild(priceEl);
+    if (qrOn) { const q = h("div", "qr", aside); h("img", "", q).src = P.qr; }
+    if (cta) h("div", "cta", aside).textContent = cta;
+    if (P.note && !cover) h("div", "note", aside).textContent = P.note;
+    if (!aside.children.length) aside.remove();
+  } else if (qrOn || cta || (P.note && !cover)) {
+    const ft = h("div", "foot", pg);
+    if (qrOn) { const q = h("div", "qr", ft); h("img", "", q).src = P.qr; }
+    const t = h("div", "", ft);
+    if (cta) h("div", "cta", t).textContent = cta;
+    if (P.note) h("div", "note", t).textContent = P.note;
+  }
+  if (P.bg && D.aiLabel) h("div", "ailabel", pg).textContent = "AI 生成配图";
+
+  // 标题从大往小试，整块放得下为止；先求每段「|」各占一行，不行再放宽到 TS[2] 行；最小号还放不下就从后往前去掉要点
+  const segs = String(P.title).split(/\s*[|｜]\s*/).length;
+  const shrink = () => {
+    for (const lines of segs < TS[2] ? [segs, TS[2]] : [TS[2]]) {
+      for (let f = TS[0]; f >= TS[1]; f -= 2) {
+        title.style.fontSize = f + "px";
+        if (sub) sub.style.fontSize = Math.max(15, Math.min(24, Math.round(f * 0.4))) + "px";
+        if (fits(title, lines) && !over(main)) return true;
+      }
+    }
+    return false;
+  };
+  let ok = shrink();
+  const total = L ? L.children.length : 0;
+  while (!ok && L && L.children.length) {
+    L.lastChild.remove();
+    if (!L.children.length) L.remove();
+    ok = shrink();
+    if (!L.isConnected) break;
+  }
+  if (ok && L && L.children.length < total) warn.push(["⚠", `${D.label}：放不下全部要点，只放了前 ${L.children.length} 条`]);
+  if (ok && L && !L.isConnected && total) warn.push(["⚠", `${D.label}：放不下要点，这个尺寸没放要点`]);
+  if (!fits(title, TS[2])) warn.push(["⚠", `${D.label}：标题太长，缩到最小还超过 ${TS[2]} 行，请改短或在想换行的地方插「|」`]);
+  if (!ok && over(main)) warn.push(["✗", `${D.label}：内容太多放不下（标题已缩到最小）。删一两条要点、副标题改短，或少写一项信息`]);
+  if (aside && over(aside)) warn.push(["✗", `${D.label}：右侧放不下，行动或底部说明改短`]);
+
+  for (const im of document.images) {
+    try { await im.decode(); } catch { warn.push(["✗", `图片打不开：${decodeURI(im.src).replace(/^file:\/\/\/?/, "")}`]); continue; }
+    if (im.parentElement.classList.contains("qr")) {
+      const shown = im.getBoundingClientRect().width;
+      if (im.naturalWidth < shown * 1.5) warn.push(["⚠", `${D.label}：二维码图片只有 ${im.naturalWidth} 像素宽，放大后边缘会糊，可能扫不出来；从原处重新保存一张大一点的（400 像素以上）`]);
+    }
+  }
+  const r = pg.getBoundingClientRect();
+  shots.push({ file: D.out, x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height });
+  return { shots, warn, height: document.documentElement.scrollHeight };
+})();
+</script></body></html>

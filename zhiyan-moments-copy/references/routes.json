@@ -1,0 +1,8 @@
+[
+{"stage": "社群运营", "need": "微信群欢迎语、群规、社群活动日历", "say": ["社群运营", "群公告"], "skill": "hopkit-community-ops", "key": "none"},
+{"stage": "节日海报", "need": "朋友圈配的节日海报、活动海报", "say": ["节日海报", "活动海报"], "skill": "hopkit-festival-poster", "key": "none"},
+{"stage": "节日祝福", "need": "节日祝福语、群发祝福", "say": ["祝福语", "群发祝福"], "skill": "hopkit-greetings", "key": "none"},
+{"stage": "小红书", "need": "小红书笔记文案、违禁词", "say": ["小红书文案"], "skill": "hopkit-xhs-copy", "key": "none"},
+{"stage": "商品文案", "need": "淘宝商品标题、详情页卖点", "say": ["商品文案", "详情页"], "skill": "hopkit-product-copy", "key": "none"},
+{"stage": "标题", "need": "公众号、小红书、短视频标题", "say": ["起标题", "爆款标题"], "skill": "hopkit-title-maker", "key": "none"}
+]

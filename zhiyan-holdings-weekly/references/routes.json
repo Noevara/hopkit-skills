@@ -1,0 +1,5 @@
+[
+{"stage": "画图", "need": "把持仓做成行业饼图、个股走势图、仓位分布图", "say": ["走势图", "饼图", "画图", "图表", "行业饼图", "仓位图", "涨跌图", "可视化"], "skill": "hopkit-data-figure", "key": "none", "free": "本机出图，不用 Key"},
+{"stage": "做汇报", "need": "把持仓周报和盈亏情况做成给家人、投资小组的汇报 PPT", "say": ["汇报PPT", "汇报 PPT", "PPT", "做汇报", "演示", "投资汇报", "路演", "幻灯片"], "skill": "hopkit-report-ppt", "key": "none", "free": "本机出汇报 PPT，不用 Key"},
+{"stage": "识别表格", "need": "把券商 App 的持仓截图认成能算的表", "say": ["券商截图", "持仓截图", "截图识别", "图片转表", "表格识别", "OCR", "扫描件"], "skill": "hopkit-table-scan", "key": "all", "paid": "OCR 识别券商持仓截图，按量扣费"}
+]
